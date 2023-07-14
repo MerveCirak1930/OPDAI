@@ -4,6 +4,7 @@ import pandas as pd
 import random
 
 from PIL import Image
+import mindspore as ms
 import mindspore.dataset as ds
 import mindspore.dataset.vision as py_trans
 from mindspore.dataset.transforms import Compose
