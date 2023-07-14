@@ -28,7 +28,7 @@ logger = logging.getLogger('mindcv.train')
 
 def train():
 
-    set_logger(name="mindcv_test", output_dir=r'/hd2/sunxianyun/DFGC2023_re', color=False)
+    set_logger(name="mindcv_test", output_dir=r'/model', color=False)
     logger.info("test log, starting training scrip...")
 
     # create dataset
