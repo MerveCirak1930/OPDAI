@@ -32,7 +32,7 @@ def train():
     logger.info("test log, starting training scrip...")
 
     # create dataset
-    root_dir = r'/dataset/DFGCdataset/data'
+    root_dir = r'/dataset/data'
     label_dir = os.path.join(root_dir, 'label', 'train_set.csv')
     extra_data = os.path.join(root_dir, 'label', 'train_set_plus_img1.csv')
     #extra_data = None

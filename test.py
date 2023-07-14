@@ -16,7 +16,7 @@ from uilts.view import view_pred_result
 
 def predict():
     # create dataset
-    root_dir = r'/dataset/DFGCdataset/data'
+    root_dir = r'/dataset/data'
     label_dir = os.path.join(root_dir, 'label', 'test_set3.txt')
 
     dataset_generator = DFGCFrameTestDataset(root_dir, label_dir, seq=False, sample=20)
