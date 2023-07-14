@@ -25,6 +25,9 @@ data structure:
 --label_dir
     --train_set.csv
 '''
+MEAN=(0.485*255., 0.456*255., 0.406*255.)
+STD=(0.229*255., 0.224*255., 0.225*255.)
+
 def build_transform(input_size=(224,224), train=False):
     if train:
         transforms_list = [
@@ -32,11 +35,15 @@ def build_transform(input_size=(224,224), train=False):
             py_trans.HorizontalFlip(),
             py_trans.Affine(degrees=5, translate=[0.04, 0.04], scale=1.04, shear=0),
             py_trans.Rotate(degrees=90),
-            py_trans.ToTensor()]
+            py_trans.Normalize(mean=MEAN, std=STD),
+            py_trans.HWC2CHW(),
+            py_trans.ToType(ms.float32)]
     if not train:
         transforms_list = [
             py_trans.Resize(size=input_size),
-            py_trans.ToTensor()]
+            py_trans.Normalize(mean=MEAN, std=STD),
+            py_trans.HWC2CHW(),
+            py_trans.ToType(ms.float32)]
     return transforms_list
 
 def build_image_dataset(root_dir, video_list, mos_list=None, sample=5, seq=False):

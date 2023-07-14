@@ -1,4 +1,5 @@
 import logging
+import os
 
 import mindspore as ms
 import mindspore.nn as nn
@@ -31,9 +32,9 @@ def train():
     logger.info("test log, starting training scrip...")
 
     # create dataset
-    root_dir = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data'
-    label_dir = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/train_set.csv'
-    extra_data = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/train_set_plus_img1.csv'
+    root_dir = r'/dataset/DFGCdataset/data'
+    label_dir = os.path.join(root_dir, 'label', 'train_set.csv')
+    extra_data = os.path.join(root_dir, 'label', 'train_set_plus_img1.csv')
     #extra_data = None
 
     dataset_generator = DFGCFrameDataset(root_dir, label_dir, seq=False, sample=30, extra_data=extra_data)
@@ -82,7 +83,7 @@ def train():
                      amp_level="O0")
 
     # checkpoint settings
-    ckpt_save_dir = './ckpt/model1_384'
+    ckpt_save_dir = '/model'
     ckpt_config = ms.CheckpointConfig(save_checkpoint_steps=num_batches*300)
     ckpt_cb = ms.ModelCheckpoint(prefix='model1_384',
                             directory=ckpt_save_dir,

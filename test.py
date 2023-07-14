@@ -7,6 +7,7 @@ from mindcv.models import create_model
 
 import pandas as pd
 from tqdm import tqdm
+import os
 
 from datasets import DFGCFrameTestDataset, build_transform
 from uilts.view import view_pred_result
@@ -15,8 +16,8 @@ from uilts.view import view_pred_result
 
 def predict():
     # create dataset
-    root_dir = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data'
-    label_dir = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/test_set3.txt'
+    root_dir = r'/dataset/DFGCdataset/data'
+    label_dir = os.path.join(root_dir, 'label', 'test_set3.txt')
 
     dataset_generator = DFGCFrameTestDataset(root_dir, label_dir, seq=False, sample=20)
     dataset = ds.GeneratorDataset(dataset_generator, ['img', 'path'], shuffle=False, python_multiprocessing=True)
