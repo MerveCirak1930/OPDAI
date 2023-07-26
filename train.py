@@ -1,5 +1,6 @@
 import logging
 import os
+import argparse
 
 import mindspore as ms
 import mindspore.nn as nn
@@ -26,13 +27,13 @@ logging.basicConfig(level = logging.INFO,format = '%(asctime)s - %(name)s - %(le
 logger = logging.getLogger('mindcv.train')
 
 
-def train():
+def train(args):
 
     set_logger(name="mindcv_test", output_dir=r'/model', color=False)
     logger.info("test log, starting training scrip...")
 
     # create dataset
-    root_dir = r'/dataset/data'
+    root_dir = args.root_dir
     label_dir = os.path.join(root_dir, 'label', 'train_set.csv')
     extra_data = os.path.join(root_dir, 'label', 'train_set_plus_img1.csv')
     #extra_data = None
@@ -44,9 +45,9 @@ def train():
     train_transform = Compose(build_transform(input_size=(384,384), train=True))
     val_transform = Compose(build_transform(input_size=(384,384), train=False))
     train_set = train_set.map(operations=train_transform, input_columns=['img'])
-    train_set = train_set.batch(batch_size=32, drop_remainder=True)
+    train_set = train_set.batch(batch_size=args.batch_size, drop_remainder=True)
     val_set = val_set.map(operations=val_transform, input_columns=['img'])
-    val_set = val_set.batch(batch_size=32, drop_remainder=True)
+    val_set = val_set.batch(batch_size=args.batch_size, drop_remainder=True)
     
     
     num_batches = train_set.get_dataset_size()
@@ -60,11 +61,11 @@ def train():
         drop_rate=None,
         drop_path_rate=None,
         #pretrained=True,
-        checkpoint_path='/pretrainmodel/convnext_22k_ft1k_from_torch.ckpt',
+        checkpoint_path=args.ckpt_url,
         ema=False,
     )
 
-    logger.info('model loaded...')
+    logger.info('model loaded, checkpoint: %s' % args.ckpt_url)
 
     # create loss
     loss = L1RankLoss(l1_w=1.0, rank_w=1.0, use_plcc=0.5)
@@ -96,7 +97,7 @@ def train():
     early_stop_cb = EarlyStopCallback(-1)
 
     # training
-    model.train(18, train_set, 
+    model.train(args.epoch_size, train_set, 
                 callbacks=[ms.LossMonitor(num_batches//5), ms.TimeMonitor(num_batches//5), 
                            lr_scheduler, eval_cb, ckpt_cb, early_stop_cb], 
                 dataset_sink_mode=False)
@@ -107,4 +108,13 @@ def train():
 if __name__=='__main__':
     ms.set_seed(42)
     ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
-    train()
+
+    parser = argparse.ArgumentParser(description='PyTorch MNIST Example')
+    parser.add_argument('--root_dir', default="/dataset/data" ,help='path to train dataset')
+    parser.add_argument('--epoch_size', type=int, default=18, help='how much epoch to train')
+    parser.add_argument('--batch_size', type=int, default=32, help='how much batch_size in epoch')
+
+    parser.add_argument('--ckpt_url', default="", help='pretrain model path')
+    args = parser.parse_args()
+
+    train(args)
