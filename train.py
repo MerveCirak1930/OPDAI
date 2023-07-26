@@ -59,8 +59,8 @@ def train():
         in_channels=3,
         drop_rate=None,
         drop_path_rate=None,
-        pretrained=True,
-        #checkpoint_path=None,
+        #pretrained=True,
+        checkpoint_path='/pretrainmodel/convnext_22k_ft1k_from_torch.ckpt',
         ema=False,
     )
 
