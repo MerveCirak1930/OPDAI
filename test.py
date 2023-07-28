@@ -8,6 +8,7 @@ from mindcv.models import create_model
 import pandas as pd
 from tqdm import tqdm
 import os
+import argparse
 
 from datasets import DFGCFrameTestDataset, build_transform
 from uilts.view import view_pred_result
