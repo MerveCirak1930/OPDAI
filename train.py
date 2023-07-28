@@ -29,7 +29,7 @@ logger = logging.getLogger('mindcv.train')
 
 def train(args):
 
-    set_logger(name="mindcv_test", output_dir=r'/model', color=False)
+    set_logger(name="mindcv_test", output_dir=args.out_dir, color=False)
     logger.info("test log, starting training scrip...")
 
     # create dataset
@@ -109,8 +109,9 @@ if __name__=='__main__':
     ms.set_seed(42)
     ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
 
-    parser = argparse.ArgumentParser(description='PyTorch MNIST Example')
+    parser = argparse.ArgumentParser(description='DFGC training')
     parser.add_argument('--root_dir', default="/dataset/data" ,help='path to train dataset')
+    parser.add_argument('--out_dir', default="/result" ,help='path to output trained models')
     parser.add_argument('--epoch_size', type=int, default=18, help='how much epoch to train')
     parser.add_argument('--batch_size', type=int, default=32, help='how much batch_size in epoch')
 
