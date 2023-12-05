@@ -8,26 +8,27 @@ from mindcv.models import create_model
 import pandas as pd
 from tqdm import tqdm
 import os
+import argparse
 
 from datasets import DFGCFrameTestDataset, build_transform
 from uilts.view import view_pred_result
 
 
 
-def predict():
+def predict(args):
     # create dataset
-    root_dir = r'/dataset/data'
-    label_dir = os.path.join(root_dir, 'label', 'test_set3.txt')
+    root_dir = args.root_dir
+    label_dir = os.path.join(root_dir, 'label', 'test_set'+args.phase+'.txt')
 
     dataset_generator = DFGCFrameTestDataset(root_dir, label_dir, seq=False, sample=20)
     dataset = ds.GeneratorDataset(dataset_generator, ['img', 'path'], shuffle=False, python_multiprocessing=True)
 
     transform_list = Compose(build_transform(input_size=(384,384), train=False))
     dataset = dataset.map(operations=transform_list, input_columns=['img'])
-    dataset = dataset.batch(batch_size=32, drop_remainder=False)
+    dataset = dataset.batch(batch_size=args.batch_size, drop_remainder=False)
 
     num_batches = dataset.get_dataset_size()
-    print(f'test set size: {num_batches}, with batch size {32}')
+    print(f'test set size: {num_batches}, with batch size {args.batch_size}')
 
     # create model
     network = create_model(
@@ -37,7 +38,7 @@ def predict():
         drop_rate=None,
         drop_path_rate=None,
         pretrained=False,
-        checkpoint_path=r'/hd2/sunxianyun/convert/model1_from_torch_from_ms.ckpt',
+        checkpoint_path=args.ckpt_url,
         ema=False,
     )
 
@@ -52,11 +53,21 @@ def predict():
         pred_list += pred
         image_path_list += path
     
-    view_pred_result(image_path_list, pred_list, label_dir, root_dir, output_path='./pred/', phase='3')
+    view_pred_result(image_path_list, pred_list, label_dir, root_dir, output_path=args.out_dir, phase=args.phase)
     
 
 
 if __name__=='__main__':
     ms.set_seed(42)
     ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
-    predict()
+
+    parser = argparse.ArgumentParser(description='DFGC training')
+    parser.add_argument('--root_dir', default="/dataset/data" ,help='path to train dataset')
+    parser.add_argument('--out_dir', default="/result" ,help='path to output trained models')
+    parser.add_argument('--batch_size', type=int, default=32, help='how much batch_size in epoch')
+    parser.add_argument('--phase', type=str, default='1', help='test on testset 1, 2, or 3')    
+
+    parser.add_argument('--ckpt_url', default="", help='load model path')
+    args = parser.parse_args()
+    
+    predict(args)

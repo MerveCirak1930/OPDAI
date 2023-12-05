@@ -34,8 +34,8 @@ def build_transform(input_size=(224,224), train=False):
         transforms_list = [
             py_trans.Resize(size=input_size),
             py_trans.HorizontalFlip(),
-            py_trans.Affine(degrees=5, translate=[0.04, 0.04], scale=1.04, shear=0),
-            py_trans.Rotate(degrees=90),
+            #py_trans.Affine(degrees=5, translate=[0.04, 0.04], scale=1.04, shear=0),
+            #py_trans.Rotate(degrees=90),
             py_trans.Normalize(mean=MEAN, std=STD),
             py_trans.HWC2CHW(),
             py_trans.ToType(ms.float32)]

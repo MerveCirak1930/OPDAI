@@ -29,7 +29,7 @@ logger = logging.getLogger('mindcv.train')
 
 def train(args):
 
-    set_logger(name="mindcv_test", output_dir=r'/model', color=False)
+    set_logger(name="mindcv_test", output_dir=args.out_dir, color=False)
     logger.info("test log, starting training scrip...")
 
     # create dataset
@@ -84,8 +84,8 @@ def train(args):
                      amp_level="O0")
 
     # checkpoint settings
-    ckpt_save_dir = '/model'
-    ckpt_config = ms.CheckpointConfig(save_checkpoint_steps=num_batches*300)
+    ckpt_save_dir = args.out_dir
+    ckpt_config = ms.CheckpointConfig(save_checkpoint_steps=num_batches*args.save_per_epoch)
     ckpt_cb = ms.ModelCheckpoint(prefix='model1_384',
                             directory=ckpt_save_dir,
                             config=ckpt_config)
@@ -109,10 +109,12 @@ if __name__=='__main__':
     ms.set_seed(42)
     ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
 
-    parser = argparse.ArgumentParser(description='PyTorch MNIST Example')
+    parser = argparse.ArgumentParser(description='DFGC training')
     parser.add_argument('--root_dir', default="/dataset/data" ,help='path to train dataset')
+    parser.add_argument('--out_dir', default="/result" ,help='path to output trained models')
     parser.add_argument('--epoch_size', type=int, default=18, help='how much epoch to train')
     parser.add_argument('--batch_size', type=int, default=32, help='how much batch_size in epoch')
+    parser.add_argument('--save_per_epoch', type=int, default=1 ,help='save ckpt every x epochs')
 
     parser.add_argument('--ckpt_url', default="", help='pretrain model path')
     args = parser.parse_args()
