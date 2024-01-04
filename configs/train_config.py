@@ -18,7 +18,7 @@ def build_parser():
 
     ### env
     parser.add_argument('--logger_name', type=str, default='mindcv_test')
-    parser.add_argument('--log_output', type=str, default='/hd2/sunxianyun/DFGC2023_re')
+    parser.add_argument('--log_output', type=str, default='./')
 
     # data augmentation
     parser.add_argument('--image_size', default=(256,256))
