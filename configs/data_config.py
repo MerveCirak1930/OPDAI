@@ -16,9 +16,9 @@ def build_parser():
     parser = argparse.ArgumentParser(description='Training Config', add_help=False)
 
     ### data
-    parser.add_argument('--root_dir', type=str, default='/hd3/sunxianyun/DFGC2023_code/')
-    parser.add_argument('--label_file', type=str, default='/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/train_set.csv')
-    parser.add_argument('--crop_file', type=str, default='/hd2/sunxianyun/DFGC2023_re/crop')
+    parser.add_argument('--root_dir', type=str, default='')
+    parser.add_argument('--label_file', type=str, default='')
+    parser.add_argument('--crop_file', type=str, default='./crop')
     parser.add_argument('--extra_data', type=str, default=None)  
     
     #args = parser.parse_args()
