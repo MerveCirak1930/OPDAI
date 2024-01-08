@@ -9,4 +9,4 @@ Dataset now contains extracted frames at the original size without cropping, and
 
 Some pretrained parameters and training settings can be found [here](https://drive.google.com/drive/folders/1aQGIZaFAYf-azJ7P6Gt4w20J11-50QaN?usp=sharing), these are parameters converted from the submitted pytorch model of each team. More will be added.
 
-For ditailed information of the settings in the ```config``` files, please refer to the comments.
+For detailed information of the settings in the ```config``` files, please refer to the comments.
