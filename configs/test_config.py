@@ -26,6 +26,8 @@ def build_parser():
     parser.add_argument('--test_phase', type=str, default='1', choices=['1', '2', '3'])
     parser.add_argument('--image_size', default=(256,256))
     parser.add_argument('--sample', type=int, default=[0.25, 0.5, 0.75], help='# frames sampled from each video')
+    # if the input value for --sample is a int n, it will sample n frames.(e.g. sample=10 means to sample 10 frames for each video)
+    # if the input value is a list of floats, e.g. sample=[0.25] and there are a total of 20 frames, it will sample the int(0.25*20)=5 th frame.
     parser.add_argument('--augmentation', type=str, default='test', choices=['group1_test', 'test'])
     
     
