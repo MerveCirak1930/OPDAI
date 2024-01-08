@@ -13,7 +13,7 @@ def str2bool(v):
 
 # fmt: off
 def build_parser():
-    parser = argparse.ArgumentParser(description='Training Config', add_help=False)
+    parser = argparse.ArgumentParser(description='Dataset Config', add_help=False)
 
     ### data
     parser.add_argument('--root_dir', type=str, default='')
