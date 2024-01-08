@@ -27,8 +27,11 @@ def build_parser():
     parser.add_argument('--data_augmentation', type=str, default='group1', choices=['group1', 'group2', 'test'])
     
     # loss
-    parser.add_argument('--loss_list', type=list, default=['NormInNorm'])
+    parser.add_argument('--loss_list', type=list, default=['NormInNorm']) 
     parser.add_argument('--loss_weight', type=list, default=[1])
+    # choices for items in loss_list can be 'MSE', 'RankL1', 'NormInNorm', 'KLloss', 'NormInNorm+KL'.
+    # loss_weight should be list with the same length as loss_list, each item in this list is a weight for the corresponding loss term
+    # the total loss will be a weighted sum of loss_weight[i]*loss_list[i]
     
     # optimizer
     parser.add_argument('--opt', type=str, default='Adam', choices=['Adam', 'AdamW'])
