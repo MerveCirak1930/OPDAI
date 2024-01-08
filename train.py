@@ -10,7 +10,7 @@ from mindspore.dataset.transforms import Compose
 
 from mindcv.utils import set_logger
 
-from configs import train_config, data_config, model_swintransformerv2
+from configs import train_config, data_config, model_config
 from models import model_selection
 from datasets import DFGCFrameDataset, build_transform
 from loss import LossList
@@ -106,7 +106,7 @@ if __name__=='__main__':
 
     train_args = train_config.build_parser()
     data_args = data_config.build_parser()
-    model_args = model_swintransformerv2.build_parser()
+    model_args = model_config.build_parser()
     parser = argparse.ArgumentParser(parents=[train_args, data_args, model_args])
     args = parser.parse_args()
 
