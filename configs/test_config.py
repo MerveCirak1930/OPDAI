@@ -14,15 +14,15 @@ def str2bool(v):
 
 # fmt: off
 def build_parser():
-    parser = argparse.ArgumentParser(description='Training Config', add_help=False)
+    parser = argparse.ArgumentParser(description='Testing Config', add_help=False)
 
     ### env
     parser.add_argument('--logger_name', type=str, default='mindcv_test')
-    parser.add_argument('--log_output', type=str, default='/hd2/sunxianyun/DFGC2023_re')
+    parser.add_argument('--log_output', type=str, default='./')
 
     ### data
-    parser.add_argument('--root_dir', type=str, default='/hd3/sunxianyun/DFGC2023_code/1/DFGC-VRA-image/')
-    parser.add_argument('--label_dir', type=str, default='/hd3/sunxianyun/DFGC2023_code/1/DFGC-VRA-image/')
+    parser.add_argument('--root_dir', type=str, default='./')
+    parser.add_argument('--label_dir', type=str, default='./')
     parser.add_argument('--test_phase', type=str, default='1', choices=['1', '2', '3'])
     parser.add_argument('--image_size', default=(256,256))
     parser.add_argument('--sample', type=int, default=[0.25, 0.5, 0.75], help='# frames sampled from each video')
