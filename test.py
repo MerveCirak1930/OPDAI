@@ -10,7 +10,7 @@ from tqdm import tqdm
 import os
 import argparse
 
-from configs import test_config, data_config, model_swintransformerv2
+from configs import test_config, data_config, model_config
 from datasets import DFGCFrameTestDataset, build_transform
 from uilts.view import view_pred_result
 from models import model_selection
@@ -54,7 +54,7 @@ if __name__=='__main__':
     ms.set_seed(42)
     ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
     test_args = test_config.build_parser()
-    model_args = model_swintransformerv2.build_parser()
+    model_args = model_config.build_parser()
     parser = argparse.ArgumentParser(parents=[test_args, model_args])
     args = parser.parse_args()
     predict(args)
