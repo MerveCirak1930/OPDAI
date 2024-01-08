@@ -22,7 +22,7 @@ def build_parser():
 
     ### model
     parser.add_argument('--model_name', type=str, default='SwinTransformerV2', choices=['ConvNext', 'SwinTransformerV2'])
-    parser.add_argument('--ckpt', type=str, default='/hd2/sunxianyun/convert/swintransformerv2/swinv2_best_from_torch.ckpt')
+    parser.add_argument('--ckpt', type=str, default='./convert/swintransformerv2/swinv2_best_from_torch.ckpt')
 
     #args = parser.parse_args()
     return parser
