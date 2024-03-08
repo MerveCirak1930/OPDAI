@@ -18,11 +18,11 @@ def build_parser():
 
     ### env
     parser.add_argument('--logger_name', type=str, default='mindcv_test')
-    parser.add_argument('--log_output', type=str, default='/hd2/sunxianyun/DFGC2023_re')
+    parser.add_argument('--log_output', type=str, default='./')
 
     ### data
-    parser.add_argument('--root_dir', type=str, default='/hd2/sunxianyun/VRA')
-    parser.add_argument('--label_dir', type=str, default='/hd2/sunxianyun/DFGC2023_baseline/label/')
+    parser.add_argument('--root_dir', type=str, default='path to your data')
+    parser.add_argument('--label_dir', type=str, default='./label/')
     parser.add_argument('--test_phase', type=str, default='3', choices=['1', '2', '3'])
 
     parser.add_argument('--crop_file', type=str, default='./crop/')
@@ -38,7 +38,7 @@ def build_parser():
     parser.add_argument('--batch_size', type=int, default=128)
 
     # load model
-    parser.add_argument('--ckpt', type=str, default='/hd2/sunxianyun/DFGC2023_re_1/ckpt/testrun/epoch__1-1_163.ckpt')
+    parser.add_argument('--ckpt', type=str, default='path to your ckpt')
 
     # save results
     parser.add_argument('--output_path', type=str, default='./pred/1st')
