@@ -16,7 +16,7 @@ def build_parser():
     parser = argparse.ArgumentParser(description='Training Config', add_help=False)
 
     ### data
-    parser.add_argument('--root_dir', type=str, default='')
+    parser.add_argument('--root_dir', type=str, default='path to your data')
     parser.add_argument('--label_file', type=str, default='./label/train_set.csv')
     parser.add_argument('--crop_file', type=str, default='./crop/train_crop_frame.csv')
     parser.add_argument('--extra_data', type=str, default=None)  
