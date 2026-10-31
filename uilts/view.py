@@ -31,14 +31,13 @@ def view_pred_result(img_path_list, pred_list, test_csv, root_dir, output_path, 
 
 
 
-
-
-
 if __name__=='__main__':
-    root_dir = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data'
-    pred_file = r'/hd2/sunxianyun/DFGC2023_re/output.csv'
-    test_csv = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/test_set1.txt'
+    root_dir = r'/mnt/data_storage/commons'
+    pred_file = r'./output.csv'
+    test_csv = r'./label/test_set1.txt'  # Eğer etiketler proje içindeyse; ortak alandaysa /mnt/data_storage/commons/label/test_set1.txt yapabilirsiniz
+    
     pred_df = pd.read_csv(pred_file)
     img_path_list = list(pred_df['img'])
     pred_list = list(pred_df['pred'])
     view_pred_result(img_path_list, pred_list, test_csv, root_dir, output_path='./')
+

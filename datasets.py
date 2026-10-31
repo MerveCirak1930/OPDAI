@@ -277,16 +277,15 @@ class DFGCFrameTestDataset():
 # code test
 if __name__=='__main__':
 
-    root_dir = r"/hd2/sunxianyun/VRA"
-    label_dir = r'/hd2/sunxianyun/DFGC2023_baseline/label/train_set.csv'
-    crop_dir = r'/hd2/sunxianyun/DFGC2023_re/crop/train_crop_frame.csv'
-    extra_data = r'/hd2/sunxianyun/DFGC2023_code/2-achilles10/data/label/train_set_plus_img1.csv'
+    root_dir = r"/mnt/data_storage/commons"
+    label_dir = r'./label/train_set.csv'
+    crop_dir = r'./crop/train_crop_frame.csv'  # Varsa ilgili crop dosyanızın yolu
+    extra_data = None  # Eğer ekstra veri kullanmıyorsanız None bırakabilirsiniz
 
-    test_file = r"/hd2/sunxianyun/DFGC2023_baseline/label/test_set1.txt"
-    test_crop = r'/hd2/sunxianyun/DFGC2023_re/crop/test_set1_crop_frame.csv'
+    test_file = r"./label/test_set1.txt"
+    test_crop = r'./crop/test_set1_crop_frame.csv'
 
     dataset_generator = DFGCFrameTestDataset(root_dir, test_file, test_crop, crop_ratio=1.2, sample=[0.25, 0.5, 0.75])
-    #dataset_generator = DFGCFrameDataset(root_dir, label_dir, crop_dir, crop_ratio=1.0, sample=1)
     dataset = ds.GeneratorDataset(dataset_generator, ['img', 'path'], shuffle=True, python_multiprocessing=True)
 
     transform_list = Compose(build_transform(input_size=(224,224), aug='test'))
@@ -295,10 +294,8 @@ if __name__=='__main__':
 
     print('begin')
     for data, label in dataset.create_tuple_iterator():
-        #rint(data.shape)
-        #print(label)
-        #print(data[1].size())
         pass
 
-    # 打印数据条数
     print("data size:", dataset.get_dataset_size())
+
+

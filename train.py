@@ -1,7 +1,9 @@
 import logging
 import argparse
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] ="1" 
+
+# GPU 0 ı otomatik seçer
+# os.environ["CUDA_VISIBLE_DEVICES"] ="1" 
 
 import mindspore as ms
 import mindspore.nn as nn
@@ -112,7 +114,8 @@ def train(args):
 
 if __name__=='__main__':
     ms.set_seed(42)
-    ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
+    ms.set_context(mode=ms.GRAPH_MODE, device_target="GPU", device_id=0)
+    # ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
 
     train_args = train_config.build_parser()
     data_args = data_config.build_parser()
@@ -120,3 +123,13 @@ if __name__=='__main__':
     args = parser.parse_args()
 
     train(args)
+
+
+#     çalıştırma: 
+#     python train.py \
+#   --root_dir /mnt/data_storage/commons \
+#   --label_file /home/merve/projelerim/OPDAI/DFGC2023-1st/label/train_set.csv \
+#   --crop_file /home/merve/projelerim/OPDAI/DFGC2023-1st/label/train_crop_frame.csv \
+#   --save_path ./outputs \
+#   --batch_size 16 \
+#   --total_epoches 20

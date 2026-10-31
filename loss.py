@@ -158,5 +158,6 @@ if __name__=='__main__':
     pred = Tensor([1.1, 2.1, 3.2])
     gt = Tensor([2.1, 1.1, 4.3])
     loss = NormInNormKLLoss()
+    # ??loss = NormInNormKLLoss(batch_size=3)
     print(loss(pred, gt))
     #print('plcc = ', pearsonr(pred.asnumpy(), gt.asnumpy()))

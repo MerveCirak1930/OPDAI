@@ -103,6 +103,13 @@ class EvaluationCallback(ms.train.Callback):
             #ms.save_checkpoint(self.model.train_network.network.get_parameters(), self.save_path, append_dict=info)
             #print('sota model updated')
 
+        # YUKARIDAKI IF HATA VERİRSE
+        # if self.save_path is not None and eval_result.get('PLCC', -1) > self.sota_plcc:
+        # info = {'epoch': run_context.original_args()['cur_epoch_num'], 'PLCC': eval_result['PLCC']}
+        # ms.save_checkpoint(self.model.train_network.network.get_parameters(), self.save_path, append_dict=info)
+        # print('sota model updated')
+
+
         #print(run_context.original_args()['net_outputs'])
         #self.pearson_coef = ms.nn.pearson_corrcoef(pred, gt)[0][1]
         #self.spearman_coef = ms.nn.spearman_corrcoef(pred, gt)[0][1]
