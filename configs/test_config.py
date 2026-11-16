@@ -38,7 +38,7 @@ def build_parser():
     parser.add_argument('--batch_size', type=int, default=128)
 
     # load model
-    parser.add_argument('--ckpt', type=str, default='path to your ckpt')
+    parser.add_argument('--ckpt', type=str, default='./weights/swinv2_pytorch.pth')
 
     # save results
     parser.add_argument('--output_path', type=str, default='./pred/1st')

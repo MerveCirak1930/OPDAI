@@ -1,68 +1,95 @@
-import mindspore as ms
-import mindspore.nn as nn
-import mindspore.dataset as ds
-from mindspore.dataset.transforms import Compose
-
-import swintransformerv2 as sv2
-
-import pandas as pd
-from tqdm import tqdm
 import argparse
 import os
-os.environ["CUDA_VISIBLE_DEVICES"] ="1" 
 
+import torch
+from torch.utils.data import DataLoader
+from tqdm import tqdm
+
+import swintransformerv2 as sv2
 from configs import test_config
-from datasets import DFGCFrameTestDataset, build_transform
+from datasets import DFGCFrameTestDataset, TransformSubset, build_transform
 from uilts.view import view_pred_result
 
-import pdb
 
+def build_network(image_size):
+    if isinstance(image_size, (list, tuple)):
+        image_size = int(image_size[0])
+    return sv2.SwinTransformerV2(
+        image_size=image_size,
+        in_channels=3,
+        num_classes=1,
+        window_size=16,
+        embed_dim=192,
+        depths=[2, 2, 18, 2],
+        num_heads=[6, 12, 24, 48],
+    )
 
 
 def predict(args):
-    # create dataset
-    label_file = os.path.join(args.label_dir, 'test_set'+args.test_phase+'.txt')
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    label_file = os.path.join(args.label_dir, "test_set" + args.test_phase + ".txt")
     crop_file = None
     if args.crop_file is not None:
-        crop_file = os.path.join(args.crop_file, 'test_set'+args.test_phase+'_crop_'+args.crop_type+'.csv')
+        crop_file = os.path.join(args.crop_file, "test_set" + args.test_phase + "_crop_" + args.crop_type + ".csv")
 
-    dataset_generator = DFGCFrameTestDataset(args.root_dir, label_file, crop_file, crop_ratio=args.crop_ratio, sample=args.sample)
-    dataset = ds.GeneratorDataset(dataset_generator, ['img', 'path'], shuffle=False, python_multiprocessing=True)
+    dataset_generator = DFGCFrameTestDataset(
+        args.root_dir, label_file, crop_file, crop_ratio=args.crop_ratio, sample=args.sample
+    )
+    dataset = TransformSubset(
+        dataset_generator,
+        build_transform(input_size=args.image_size, aug=args.augmentation),
+        with_path=True,
+    )
 
-    transform_list = Compose(build_transform(input_size=args.image_size, aug=args.augmentation))
-    dataset = dataset.map(operations=transform_list, input_columns=['img'])
-    dataset = dataset.batch(batch_size=args.batch_size, drop_remainder=False)
+    def collate(batch):
+        imgs = torch.stack([item[0] for item in batch], dim=0)
+        paths = [item[1] for item in batch]
+        return imgs, paths
 
-    num_batches = dataset.get_dataset_size()
-    print(f'test set size: {num_batches}, with batch size {args.batch_size}')
+    loader = DataLoader(
+        dataset,
+        batch_size=args.batch_size,
+        shuffle=False,
+        drop_last=False,
+        num_workers=4,
+        collate_fn=collate,
+    )
+    print(f"test set size: {len(loader)}, with batch size {args.batch_size}")
 
-    # create model
-    network = sv2.SwinTransformerV2(in_channels=3, num_classes=1, window_size=16, embed_dim=192, depths=[2,2,18,2], 
-                                    num_heads=[6, 12, 24, 48])
+    network = build_network(args.image_size).to(device)
     if args.ckpt is not None:
-        ckpt = ms.load_checkpoint(args.ckpt)
-        _, _ = ms.load_param_into_net(network, ckpt)
-    print('model loaded...')
-
-    model = ms.Model(network)
+        state = torch.load(args.ckpt, map_location=device, weights_only=False)
+        if isinstance(state, dict) and "state_dict" in state:
+            state = state["state_dict"]
+        network.load_state_dict(state)
+    network.eval()
+    print("model loaded...")
 
     image_path_list = []
     pred_list = []
-    for batchdata in tqdm(dataset.create_tuple_iterator()):
-        pred = list(model.predict(batchdata[0]).asnumpy().squeeze())
-        path = list(batchdata[1].asnumpy())
-        
-        pred_list += pred
-        image_path_list += path
-    
-    view_pred_result(image_path_list, pred_list, label_file, output_path=args.output_path, phase=args.test_phase)
-    
+    with torch.no_grad():
+        for imgs, paths in tqdm(loader):
+            pred = network(imgs.to(device)).float().cpu().numpy().squeeze()
+            if pred.ndim == 0:
+                pred = [float(pred)]
+            else:
+                pred = list(pred)
+            pred_list += pred
+            image_path_list += list(paths)
+
+    os.makedirs(args.output_path, exist_ok=True)
+    view_pred_result(
+        image_path_list,
+        pred_list,
+        label_file,
+        args.root_dir,
+        output_path=args.output_path,
+        phase=args.test_phase,
+    )
 
 
-if __name__=='__main__':
-    ms.set_seed(42)
-    ms.set_context(mode=ms.GRAPH_MODE, device_target='GPU')
-    test_args = test_config.build_parser()
-    parser = argparse.ArgumentParser(parents=[test_args])
+if __name__ == "__main__":
+    torch.manual_seed(42)
+    parser = argparse.ArgumentParser(parents=[test_config.build_parser()])
     args = parser.parse_args()
     predict(args)

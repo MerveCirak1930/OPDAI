@@ -51,7 +51,7 @@ def build_parser():
     parser.add_argument('--total_epoches', type=int, default=200)
 
     # load pretrained
-    parser.add_argument('--ckpt', type=str, default='./weights/swinv2_pretrained_from_torch.ckpt')
+    parser.add_argument('--ckpt', type=str, default='./weights/swinv2_pytorch.pth')
 
     # save model
     parser.add_argument('--save_path', type=str, default='./ckpt/testrun')
