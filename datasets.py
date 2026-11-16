@@ -2,6 +2,7 @@ import os
 import random
 
 import albumentations as A
+import cv2
 import numpy as np
 import pandas as pd
 import torch
@@ -11,18 +12,11 @@ from uilts.aug import group1_aug_train, random_erasing
 
 ImageFile.LOAD_TRUNCATED_IMAGES = True
 
-
 MEAN = np.array((0.485 * 255.0, 0.456 * 255.0, 0.406 * 255.0), dtype=np.float32)
 STD = np.array((0.229 * 255.0, 0.224 * 255.0, 0.225 * 255.0), dtype=np.float32)
 
 
 class ImageTransform:
-    """Resize, optional augmentation, ImageNet normalization, HWC -> CHW float32.
-
-    Normalization stays on the 0-255 scale, matching the MindSpore pipeline
-    (mean/std were already multiplied by 255).
-    """
-
     def __init__(self, input_size=(224, 224), aug="test"):
         if isinstance(input_size, int):
             input_size = (input_size, input_size)
@@ -33,7 +27,6 @@ class ImageTransform:
         if not isinstance(img, Image.Image):
             img = Image.fromarray(np.asarray(img))
         img = img.convert("RGB")
-        # PIL size is (width, height); config size is (height, width).
         img = img.resize((self.input_size[1], self.input_size[0]), Image.Resampling.BILINEAR)
         arr = np.asarray(img)
         if self.aug == "group1":
@@ -72,32 +65,6 @@ def build_transform(input_size=(224, 224), aug="test"):
     return ImageTransform(input_size=input_size, aug=aug)
 
 
-def build_image_dataset(root_dir, video_list, mos_list=None, sample=5):
-    image_list = []
-    mos_list_image = []
-    for i, video in enumerate(video_list):
-        images = os.listdir(os.path.join(root_dir, video))
-        images = [img for img in images if (img[-4:] == ".png" or img[-4:] == ".jpg")]
-        images.sort()
-
-        if isinstance(sample, int):
-            if len(images) < sample:
-                sample = len(images)
-            image_sampled = random.sample(images, sample)
-            for image in image_sampled:
-                image_list.append(os.path.join(root_dir, video, image))
-                if mos_list is not None:
-                    mos_list_image.append(mos_list[i])
-        elif isinstance(sample, list):
-            for p in sample:
-                idx_sampled = int(len(images) * p)
-                image_list.append(os.path.join(root_dir, video, images[idx_sampled]))
-                if mos_list is not None:
-                    mos_list_image.append(mos_list[i])
-
-    return image_list, mos_list_image
-
-
 def _crop_box(img, x, y, w, h, crop_ratio):
     if not isinstance(crop_ratio, float):
         crop_ratio = random.uniform(crop_ratio[0], crop_ratio[1])
@@ -113,6 +80,72 @@ def _crop_box(img, x, y, w, h, crop_ratio):
     return bbox
 
 
+def _read_video_frame(video_path, frame_idx):
+    cap = cv2.VideoCapture(video_path)
+    if not cap.isOpened():
+        return Image.new("RGB", (256, 256))
+    total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    if total > 0 and frame_idx >= total:
+        frame_idx = max(0, total - 1)
+    cap.set(cv2.CAP_PROP_POS_FRAMES, frame_idx)
+    ret, frame = cap.read()
+    if not ret:
+        cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
+        ret, frame = cap.read()
+    cap.release()
+    if not ret or frame is None:
+        return Image.new("RGB", (256, 256))
+    frame_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+    return Image.fromarray(frame_rgb)
+
+
+def _build_from_mp4_and_crop(root_dir, video_files, mos_values=None, crop_df=None, sample=5):
+    samples = []
+    crop_by_video = {}
+    if crop_df is not None:
+        if "image_path" in crop_df.columns:
+            for row in crop_df.itertuples(index=False):
+                if row.x == -1:
+                    continue
+                parts = str(row.image_path).split("/")
+                vid_key = f"{parts[0]}/{parts[1]}.mp4"
+                frame_num = int(os.path.splitext(parts[2])[0])
+                crop_by_video.setdefault(vid_key, []).append((frame_num, str(row.image_path), (row.x, row.y, row.w, row.h)))
+        elif "video_path" in crop_df.columns:
+            for row in crop_df.itertuples(index=False):
+                if row.x == -1:
+                    continue
+                crop_by_video[str(row.video_path)] = (row.x, row.y, row.w, row.h)
+
+    for idx, v_rel in enumerate(video_files):
+        mp4_rel = v_rel.replace("/", "_frame/")
+        mp4_full = os.path.join(root_dir, mp4_rel)
+        if not os.path.exists(mp4_full):
+            continue
+        mos = mos_values[idx] if mos_values is not None else None
+
+        if crop_df is not None and "image_path" in crop_df.columns:
+            entries = crop_by_video.get(v_rel, [])
+            if not entries:
+                continue
+            if isinstance(sample, int):
+                chosen = random.sample(entries, min(sample, len(entries)))
+            elif isinstance(sample, list):
+                chosen = [entries[min(int(len(entries) * p), len(entries) - 1)] for p in sample]
+            else:
+                chosen = entries
+            for frame_num, rel_img_path, bbox in chosen:
+                samples.append((mp4_full, frame_num, rel_img_path, bbox, mos))
+        else:
+            bbox = crop_by_video.get(v_rel, None) if crop_df is not None else None
+            n = sample if isinstance(sample, int) else len(sample)
+            for k in range(n):
+                frame_num = k * 15
+                rel_img_path = f"{v_rel.replace('.mp4', '')}/{frame_num:03d}.png"
+                samples.append((mp4_full, frame_num, rel_img_path, bbox, mos))
+    return samples
+
+
 class DFGCFrameDataset(torch.utils.data.Dataset):
     def __init__(self, root_dir, label_file, crop_file=None, crop_ratio=1.0, sample=5, extra_data=None, aug="test"):
         self.aug = aug
@@ -121,137 +154,60 @@ class DFGCFrameDataset(torch.utils.data.Dataset):
         self.crop_ratio = crop_ratio
 
         label_dfgc = pd.read_csv(label_file)
-        video_list_dfgc = list(label_dfgc["file"])
-        video_list_dfgc = [v.replace(".mp4", "").replace("/", "_frame/") for v in video_list_dfgc]
-        mos_list_dfgc = list(label_dfgc["mos"])
-
-        self.img_list = []
-        self.mos_list = []
-
-        image_list_dfgc, mos_image_list_dfgc = build_image_dataset(root_dir, video_list_dfgc, mos_list_dfgc, sample=sample)
-
-        if self.crop_df is not None:
-            if "video_path" in self.crop_df.keys():
-                self.crop_type = "video"
-            elif "image_path" in self.crop_df.keys():
-                self.crop_type = "image"
-                crop_list = list(self.crop_df["image_path"])
-                keep = []
-                for i, img in enumerate(image_list_dfgc):
-                    img_ = img.replace("_frame", "").replace(self.root_dir + "/", "")
-                    if img_ not in crop_list:
-                        pass
-                    elif self.crop_df["x"][crop_list.index(img_)] == -1:
-                        pass
-                    else:
-                        keep.append(i)
-                image_list_dfgc = [image_list_dfgc[j] for j in keep]
-                mos_image_list_dfgc = [mos_image_list_dfgc[j] for j in keep]
-
-        self.img_list += image_list_dfgc
-        self.mos_list += mos_image_list_dfgc
+        self.samples = _build_from_mp4_and_crop(
+            root_dir, list(label_dfgc["file"]), list(label_dfgc["mos"]), self.crop_df, sample=sample
+        )
 
         if extra_data is not None:
             extra_file = pd.read_csv(extra_data)
-            video_list_extra = list(extra_file["file"])
-            mos_list_extra = list(extra_file["mos"])
-            image_list_extra, mos_image_list_extra = build_image_dataset(
-                root_dir, video_list_extra, mos_list_extra, sample=sample
+            self.samples += _build_from_mp4_and_crop(
+                root_dir, list(extra_file["file"]), list(extra_file["mos"]), self.crop_df, sample=sample
             )
-            self.img_list += image_list_extra
-            self.mos_list += mos_image_list_extra
 
     def __getitem__(self, index):
-        img_path = self.img_list[index]
-        img = Image.open(img_path)
+        mp4_full, frame_num, _, bbox, label = self.samples[index]
+        img = _read_video_frame(mp4_full, frame_num)
         if self.aug == "group1":
             img = group1_aug_train(img)
-
-        if self.crop_df is not None:
-            rel_path = img_path.replace("_frame", "").replace(self.root_dir + "/", "")
-            if self.crop_type == "video":
-                video_path = rel_path.split("/")[0] + "/" + rel_path.split("/")[1]
-                crop_idx = list(self.crop_df["video_path"]).index(video_path)
-            elif self.crop_type == "image":
-                crop_idx = list(self.crop_df["image_path"]).index(rel_path)
-            x = list(self.crop_df["x"])[crop_idx]
-            y = list(self.crop_df["y"])[crop_idx]
-            w = list(self.crop_df["w"])[crop_idx]
-            h = list(self.crop_df["h"])[crop_idx]
+        if bbox is not None:
+            x, y, w, h = bbox
             try:
                 img = img.crop(_crop_box(img, x, y, w, h, self.crop_ratio))
             except Exception:
-                print(rel_path)
-                print(x, y, w, h)
-
-        if len(self.mos_list) == len(self.img_list):
-            label = self.mos_list[index]
-        else:
-            label = None
+                pass
         return img, label
 
     def __len__(self):
-        return len(self.img_list)
+        return len(self.samples)
 
 
 class DFGCFrameTestDataset(torch.utils.data.Dataset):
     def __init__(self, root_dir, label_file, crop_file=None, crop_ratio=1.0, sample=5):
         self.root_dir = root_dir
-
-        label_dfgc = pd.read_csv(label_file, names=["file"])
-        video_list_dfgc = list(label_dfgc["file"])
-        video_list_dfgc = [v.replace("/", "_frame/").replace(".mp4", "") for v in video_list_dfgc]
-
-        image_list_dfgc, _ = build_image_dataset(root_dir, video_list_dfgc, None, sample=sample)
-
         self.crop_df = pd.read_csv(crop_file) if crop_file is not None else None
         self.crop_ratio = crop_ratio
-        if self.crop_df is not None:
-            if "video_path" in self.crop_df.keys():
-                self.crop_type = "video"
-            elif "image_path" in self.crop_df.keys():
-                self.crop_type = "image"
-                crop_list = list(self.crop_df["image_path"])
-                keep = []
-                for i, img in enumerate(image_list_dfgc):
-                    img_ = img.replace("_frame", "").replace(self.root_dir + "/", "")
-                    if img_ not in crop_list:
-                        pass
-                    elif self.crop_df["x"][crop_list.index(img_)] == -1:
-                        pass
-                    else:
-                        keep.append(i)
-                image_list_dfgc = [image_list_dfgc[j] for j in keep]
 
-        self.img_list = list(image_list_dfgc)
+        label_dfgc = pd.read_csv(label_file, names=["file"])
+        self.samples = _build_from_mp4_and_crop(
+            root_dir, list(label_dfgc["file"]), None, self.crop_df, sample=sample
+        )
 
     def __getitem__(self, index):
-        img_path = self.img_list[index]
-        img = Image.open(img_path)
-        returned_path = img_path
-
-        if self.crop_df is not None:
-            returned_path = img_path.replace("_frame", "").replace(self.root_dir + "/", "")
-            if "video_path" in self.crop_df.keys():
-                video_path = returned_path.split("/")[0] + "/" + returned_path.split("/")[1]
-                crop_idx = list(self.crop_df["video_path"]).index(video_path)
-            elif "image_path" in self.crop_df.keys():
-                crop_idx = list(self.crop_df["image_path"]).index(returned_path)
-            x = list(self.crop_df["x"])[crop_idx]
-            y = list(self.crop_df["y"])[crop_idx]
-            w = list(self.crop_df["w"])[crop_idx]
-            h = list(self.crop_df["h"])[crop_idx]
-            img = img.crop(_crop_box(img, x, y, w, h, self.crop_ratio))
-
-        return img, returned_path
+        mp4_full, frame_num, rel_img_path, bbox, _ = self.samples[index]
+        img = _read_video_frame(mp4_full, frame_num)
+        if bbox is not None:
+            x, y, w, h = bbox
+            try:
+                img = img.crop(_crop_box(img, x, y, w, h, self.crop_ratio))
+            except Exception:
+                pass
+        return img, rel_img_path
 
     def __len__(self):
-        return len(self.img_list)
+        return len(self.samples)
 
 
 class TransformSubset(torch.utils.data.Dataset):
-    """Apply a transform to a random_split subset. Labels become float32 tensors."""
-
     def __init__(self, subset, transform, with_path=False):
         self.subset = subset
         self.transform = transform
