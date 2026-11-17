@@ -301,7 +301,7 @@ class SwinTransformerBlock(nn.Module):
         else:
             shifted_x = x
 
-        x_windows = window_partition(shifted_x)
+        x_windows = window_partition(shifted_x, self.window_size)
         x_windows = x_windows.reshape(-1, self.window_size * self.window_size, c)
         attn_windows = self.attn(x_windows, mask=self.attn_mask)
         attn_windows = attn_windows.reshape(-1, self.window_size, self.window_size, c)
