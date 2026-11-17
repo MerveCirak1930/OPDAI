@@ -16,7 +16,7 @@ class LossList(nn.Module):
             elif name == "NormInNorm":
                 modules.append(NormInNormLoss(batch_size))
             elif name == "KLloss":
-                modules.append(nn.KLDivLoss(reduction="mean"))
+                modules.append(nn.KLDivLoss(reduction="batchmean"))
             elif name == "NormInNorm+KL":
                 modules.append(NormInNormKLLoss(batch_size))
             elif name == "MSE":
@@ -123,7 +123,7 @@ class NormInNormKLLoss(nn.Module):
     def __init__(self, batch_size):
         super().__init__()
         self.norm_in_norm = NormInNormLoss(batch_size)
-        self.kl = nn.KLDivLoss(reduction="mean")
+        self.kl = nn.KLDivLoss(reduction="batchmean")
 
     def forward(self, y_pred, y):
         loss = self.norm_in_norm(y_pred, y)
