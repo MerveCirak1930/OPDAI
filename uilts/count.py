@@ -35,9 +35,20 @@ class EarlyStop:
         return False
 
 
+def r2_score(pred: torch.Tensor, gt: torch.Tensor) -> float:
+    p = pred.view(-1).float()
+    g = gt.view(-1).float()
+    ss_res = torch.sum((g - p) ** 2)
+    ss_tot = torch.sum((g - torch.mean(g)) ** 2)
+    return float((1.0 - ss_res / (ss_tot + 1e-8)).detach().cpu())
+
 def correlation_from_batches(pred: torch.Tensor, gt: torch.Tensor):
-    plcc = PearsonCorrelation()(pred.view(-1).float(), gt.view(-1).float())
-    return {"PLCC": float(plcc.detach().cpu())}
+    p = pred.view(-1).float()
+    g = gt.view(-1).float()
+    plcc = float(PearsonCorrelation()(p, g).detach().cpu())
+    srcc = float(SpearmanCorrelation()(p, g))
+    r2 = r2_score(p, g)
+    return {"PLCC": plcc, "SRCC": srcc, "R2": r2}
 
 
 def mse_score(pred: torch.Tensor, gt: torch.Tensor) -> float:

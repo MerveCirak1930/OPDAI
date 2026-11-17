@@ -184,7 +184,14 @@ def train(args):
                 break
 
         eval_result = evaluate(network, val_loader, device)
-        print("this is evaluation result:", eval_result)
+        logger.info(
+            "Epoch %d Eval -> MSE: %.6f | R2: %.6f | PLCC: %.6f | SRCC: %.6f",
+            epoch + 1,
+            eval_result["MSE"],
+            eval_result["corr"]["R2"],
+            eval_result["corr"]["PLCC"],
+            eval_result["corr"]["SRCC"],
+        )
         plcc = eval_result["corr"]["PLCC"]
         if plcc == plcc and plcc > best_plcc:
             best_plcc = plcc
