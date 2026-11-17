@@ -1,4 +1,3 @@
-cat << 'EOF' > train_kfold.py
 import argparse
 import json
 import logging
@@ -111,7 +110,6 @@ def compute_raw_and_calibrated_metrics(train_true, train_pred, val_true, val_pre
     }
 
 
-cat << 'EOF' >> train_kfold.py
 
 
 def train_kfold(args):
