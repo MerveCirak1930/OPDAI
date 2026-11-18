@@ -36,7 +36,7 @@ def get_video_test_predictions(network, loader, csv_path, root_dir, device):
         imgs = imgs.to(device, non_blocking=True)
         preds = network(imgs).detach().float().cpu().view(-1).numpy()
         for p, score in zip(paths, preds):
-            rel = os.path.relpath(p, start=root_dir).replace("_frame", "").replace("\\", "/")
+            rel = p.replace("\\", "/")
             vid_key = os.path.dirname(rel) + ".mp4"
             vid_scores.setdefault(vid_key, []).append(float(score))
     df = pd.read_csv(csv_path)
