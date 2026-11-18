@@ -132,12 +132,19 @@ def train(args):
     log_every = max(1, num_batches // 5)
     kept = []
     best_plcc = -1.0
+    if args.ckpt and os.path.exists(args.ckpt):
+        try:
+            _ck = torch.load(args.ckpt, map_location="cpu", weights_only=False)
+            if isinstance(_ck, dict) and "PLCC" in _ck:
+                best_plcc = float(_ck["PLCC"])
+        except Exception:
+            pass
     global_step = 0
     early_stop_step = num_batches * args.earlystop if args.earlystop_type == "epoch" else args.earlystop
     early_stop = EarlyStop(early_stop_step)
     sota_path = os.path.join(args.save_path, "sota.pth")
 
-    for epoch in range(args.total_epoches):
+    for epoch in range(args.start_epoch, args.total_epoches):
         network.train()
         epoch_start = time.time()
         running = 0.0
