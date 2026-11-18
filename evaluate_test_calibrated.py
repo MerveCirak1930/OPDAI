@@ -74,7 +74,6 @@ def main():
         crop_ratio=args.crop_ratio,
         sample=args.sample,
         aug="test",
-        transform=val_transform,
     )
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=False, num_workers=4)
     tr_true, tr_pred = get_frame_predictions(network, train_loader, device)
@@ -94,7 +93,6 @@ def main():
             crop_ratio=args.crop_ratio,
             sample=args.sample,
             aug="test",
-            transform=val_transform,
         )
         test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False, num_workers=4)
         te_true, te_raw = get_frame_predictions(network, test_loader, device)
