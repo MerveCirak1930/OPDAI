@@ -9,7 +9,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 import swintransformerv2 as sv2
 from configs import data_config, train_config
-from datasets import DFGCFrameDataset, build_transform
+from datasets import DFGCFrameDataset, TransformSubset, build_transform
 
 
 def build_network(image_size):
@@ -75,6 +75,7 @@ def main():
         sample=args.sample,
         aug="test",
     )
+    train_ds = TransformSubset(train_ds, val_transform)
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=False, num_workers=4)
     tr_true, tr_pred = get_frame_predictions(network, train_loader, device)
 
@@ -94,6 +95,7 @@ def main():
             sample=args.sample,
             aug="test",
         )
+        test_ds = TransformSubset(test_ds, val_transform)
         test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False, num_workers=4)
         te_true, te_raw = get_frame_predictions(network, test_loader, device)
         te_cal = np.clip(a * te_raw + b, 1.0, 5.0)
