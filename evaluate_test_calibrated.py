@@ -29,15 +29,15 @@ def get_train_predictions(network, loader, device):
     return np.array(y_true, dtype=np.float64), np.array(y_pred, dtype=np.float64)
 
 @torch.no_grad()
-def get_video_test_predictions(network, loader, csv_path, device):
+def get_video_test_predictions(network, loader, csv_path, root_dir, device):
     network.eval()
     vid_scores = {}
     for imgs, paths in loader:
         imgs = imgs.to(device, non_blocking=True)
         preds = network(imgs).detach().float().cpu().view(-1).numpy()
         for p, score in zip(paths, preds):
-            parts = p.replace("\\", "/").split("/")
-            vid_key = next((f"{parts[i-1]}/{pt}" if i > 0 else pt for i, pt in enumerate(parts) if pt.endswith(".mp4")), "/".join(parts[-2:]))
+            rel = os.path.relpath(p, start=root_dir).replace("_frame", "").replace("\\", "/")
+            vid_key = os.path.dirname(rel) + ".mp4"
             vid_scores.setdefault(vid_key, []).append(float(score))
     df = pd.read_csv(csv_path)
     y_true, y_pred = [], []
@@ -72,7 +72,7 @@ def main():
     for phase in [1, 2, 3]:
         test_gen = DFGCFrameTestDataset(args.root_dir, f"label/test_set{phase}.txt", None, crop_ratio=args.crop_ratio, sample=args.sample)
         test_loader = DataLoader(TransformSubset(test_gen, val_transform, with_path=True), batch_size=args.batch_size, shuffle=False, num_workers=4, collate_fn=test_collate)
-        te_true, te_raw = get_video_test_predictions(network, test_loader, f"label/test_set{phase}.csv", device)
+        te_true, te_raw = get_video_test_predictions(network, test_loader, f"label/test_set{phase}.csv", args.root_dir, device)
         te_cal = np.clip(a * te_raw + b, 1.0, 5.0)
         results[phase] = {"y_true": te_true, "y_raw": te_raw, "y_cal": te_cal, "raw": calc_metrics(te_true, te_raw), "cal": calc_metrics(te_true, te_cal)}
     lines = [f"Kalibrasyon Formulu: y_cal = {a:.6f} * y_raw + ({b:.6f})"]
