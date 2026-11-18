@@ -115,11 +115,11 @@ def compute_raw_and_calibrated_metrics(train_true, train_pred, val_true, val_pre
 def train_kfold(args):
     os.makedirs(args.save_path, exist_ok=True)
 
-    raw_log_path = os.path.join(args.save_path, "raw_detailed.log")
-    cal_log_path = os.path.join(args.save_path, "calibrated_detailed.log")
-    raw_summary_path = os.path.join(args.save_path, "raw_summary.txt")
-    cal_summary_path = os.path.join(args.save_path, "calibrated_summary.txt")
-    json_path = os.path.join(args.save_path, "kfold_metrics.json")
+    raw_log_path = os.path.join(args.save_path, f"raw_detailed_folds_{chr(95).join(map(str, args.folds))}.log")
+    cal_log_path = os.path.join(args.save_path, f"calibrated_detailed_folds_{chr(95).join(map(str, args.folds))}.log")
+    raw_summary_path = os.path.join(args.save_path, f"raw_summary_folds_{chr(95).join(map(str, args.folds))}.txt")
+    cal_summary_path = os.path.join(args.save_path, f"calibrated_summary_folds_{chr(95).join(map(str, args.folds))}.txt")
+    json_path = os.path.join(args.save_path, f"kfold_metrics_folds_{chr(95).join(map(str, args.folds))}.json")
 
     raw_logger = create_file_logger("train.kfold.raw", raw_log_path, to_console=True)
     cal_logger = create_file_logger("train.kfold.cal", cal_log_path, to_console=False)
@@ -156,6 +156,8 @@ def train_kfold(args):
     )
 
     for fold, (train_idx, val_idx) in enumerate(kfold.split(indices), start=1):
+        if fold not in args.folds:
+            continue
         for lg, tag in [(raw_logger, "HAM TAHMIN"), (cal_logger, "KALIBRE EDILMIS (1-5 MOS)")]:
             lg.info("\n=================================================================================")
             lg.info("FOLD %d / %d - %s SKORLARI", fold, k_folds, tag)
@@ -341,5 +343,6 @@ def train_kfold(args):
 if __name__ == "__main__":
     set_seed(42)
     parser = argparse.ArgumentParser(parents=[train_config.build_parser(), data_config.build_parser()])
+    parser.add_argument("--folds", type=int, nargs="+", default=list(range(1, 6)))
     args = parser.parse_args()
     train_kfold(args)
