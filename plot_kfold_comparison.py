@@ -111,8 +111,8 @@ def plot_metrics(json_path, out_dir):
             mae = mean_absolute_error(all_true, preds)
             mse = mean_squared_error(all_true, preds)
             r2 = r2_score(all_true, preds)
-            plcc = pearsonr(all_true, preds)[0][0]
-            srcc = spearmanr(all_true, preds)[0][0]
+            plcc = pearsonr(all_true, preds)[0]
+            srcc = spearmanr(all_true, preds)[0]
 
             ax.scatter(all_true, preds, alpha=0.35, s=18, color=color, edgecolors="none", label="Doğrulama Örnekleri")
             ax.plot([1.0, 5.0], [1.0, 5.0], color="#222222", linestyle="--", linewidth=1.4, label="İdeal Doğru (y = x)")
