@@ -109,6 +109,7 @@ def compute_raw_and_calibrated_metrics(train_true, train_pred, val_true, val_pre
     raw_plcc = float(pearsonr(val_true, val_pred)[0]) if len(val_true) > 1 else 0.0
     raw_srcc = float(spearmanr(val_true, val_pred)[0]) if len(val_true) > 1 else 0.0
 
+    a, b = 1.0, 0.0
     if np.std(train_pred) > 1e-8:
         cal_pred = _fit_and_apply_logistic(train_pred, train_true, val_pred)
     else:
