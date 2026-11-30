@@ -81,7 +81,7 @@ def main():
     parser = argparse.ArgumentParser(parents=[train_config.build_parser(), data_config.build_parser()])
     parser.add_argument("--kfold_dir", type=str, default="./weights/kfold_5")
     parser.add_argument("--single_ckpt", type=str, default="./weights/finetuned_200ep/sota.pth")
-    parser.add_argument("--out_dir", type=str, default="./pred/kfold_ensemble_results")
+    parser.add_argument("--out_dir", type=str, default="./pred/kfold_linear_ensemble_results")
     args = parser.parse_args()
     os.makedirs(args.out_dir, exist_ok=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -174,7 +174,7 @@ def main():
     plt.suptitle("Tekli Model vs. 5-Fold Ensemble Test Performans Farki (3 Faz Ortalamasi)", fontweight="bold", fontsize=12)
     plt.tight_layout()
     plt.savefig(os.path.join(args.out_dir, "comparison_single_vs_ensemble.png"), dpi=300, bbox_inches="tight")
-    print("Grafik kaydedildi: pred/kfold_ensemble_results/comparison_single_vs_ensemble.png")
+    print("Grafik kaydedildi: pred/kfold_linear_ensemble_results/comparison_single_vs_ensemble.png")
 
 
 if __name__ == "__main__":
