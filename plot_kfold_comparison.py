@@ -1,6 +1,3 @@
-
-### 3. `plot_kfold_comparison.py` Dosyasının İçeriği (Kopyalayıp Yapıştırın)
-
 import argparse
 import json
 import os
