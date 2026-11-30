@@ -1,0 +1,2241 @@
+2026-11-17 20:57:30,876 - train - INFO - starting training script
+2026-11-17 20:57:30,876 - train - INFO - device: cuda
+2026-11-17 20:57:30,914 - train - INFO - dataset loaded, train set size:183, val set size:45
+2026-11-17 20:57:32,406 - train - INFO - model loaded
+2026-11-17 20:58:01,671 - train - INFO - epoch 1 step 36/183 loss 0.446165 lr 0.00000077
+2026-11-17 20:58:01,672 - train - INFO - time for last 36 steps: 28.53s
+2026-11-17 20:58:28,078 - train - INFO - epoch 1 step 72/183 loss 0.259787 lr 0.00000155
+2026-11-17 20:58:28,078 - train - INFO - time for last 36 steps: 26.41s
+2026-11-17 20:58:56,833 - train - INFO - epoch 1 step 108/183 loss 0.178564 lr 0.00000234
+2026-11-17 20:58:56,833 - train - INFO - time for last 36 steps: 28.75s
+2026-11-17 20:59:22,135 - train - INFO - epoch 1 step 144/183 loss 0.162486 lr 0.00000313
+2026-11-17 20:59:22,135 - train - INFO - time for last 36 steps: 25.30s
+2026-11-17 20:59:49,364 - train - INFO - epoch 1 step 180/183 loss 0.156805 lr 0.00000391
+2026-11-17 20:59:49,364 - train - INFO - time for last 36 steps: 27.23s
+2026-11-17 21:00:27,265 - train - INFO - Epoch 1 Eval -> MSE: 5.362114 | R2: -8.299018 | PLCC: 0.898810 | SRCC: 0.887249
+sota model updated
+2026-11-17 21:00:55,967 - train - INFO - epoch 2 step 36/183 loss 0.150909 lr 0.00000477
+2026-11-17 21:00:55,968 - train - INFO - time for last 36 steps: 28.28s
+2026-11-17 21:01:23,717 - train - INFO - epoch 2 step 72/183 loss 0.148584 lr 0.00000555
+2026-11-17 21:01:23,717 - train - INFO - time for last 36 steps: 27.75s
+2026-11-17 21:01:50,164 - train - INFO - epoch 2 step 108/183 loss 0.144609 lr 0.00000634
+2026-11-17 21:01:50,165 - train - INFO - time for last 36 steps: 26.45s
+2026-11-17 21:02:17,269 - train - INFO - epoch 2 step 144/183 loss 0.145458 lr 0.00000713
+2026-11-17 21:02:17,270 - train - INFO - time for last 36 steps: 27.10s
+2026-11-17 21:02:45,875 - train - INFO - epoch 2 step 180/183 loss 0.145239 lr 0.00000791
+2026-11-17 21:02:45,875 - train - INFO - time for last 36 steps: 28.61s
+2026-11-17 21:03:21,669 - train - INFO - Epoch 2 Eval -> MSE: 3.507419 | R2: -5.082593 | PLCC: 0.942625 | SRCC: 0.931572
+sota model updated
+2026-11-17 21:03:51,203 - train - INFO - epoch 3 step 36/183 loss 0.140780 lr 0.00000877
+2026-11-17 21:03:51,203 - train - INFO - time for last 36 steps: 28.88s
+2026-11-17 21:04:18,407 - train - INFO - epoch 3 step 72/183 loss 0.138178 lr 0.00000955
+2026-11-17 21:04:18,407 - train - INFO - time for last 36 steps: 27.20s
+2026-11-17 21:04:45,242 - train - INFO - epoch 3 step 108/183 loss 0.137495 lr 0.00001034
+2026-11-17 21:04:45,242 - train - INFO - time for last 36 steps: 26.83s
+2026-11-17 21:05:12,642 - train - INFO - epoch 3 step 144/183 loss 0.139214 lr 0.00001113
+2026-11-17 21:05:12,643 - train - INFO - time for last 36 steps: 27.40s
+2026-11-17 21:05:39,123 - train - INFO - epoch 3 step 180/183 loss 0.135947 lr 0.00001191
+2026-11-17 21:05:39,124 - train - INFO - time for last 36 steps: 26.48s
+2026-11-17 21:06:16,978 - train - INFO - Epoch 3 Eval -> MSE: 1.787624 | R2: -2.100110 | PLCC: 0.959571 | SRCC: 0.948363
+sota model updated
+2026-11-17 21:06:45,764 - train - INFO - epoch 4 step 36/183 loss 0.136191 lr 0.00001277
+2026-11-17 21:06:45,765 - train - INFO - time for last 36 steps: 28.20s
+2026-11-17 21:07:13,828 - train - INFO - epoch 4 step 72/183 loss 0.134041 lr 0.00001355
+2026-11-17 21:07:13,828 - train - INFO - time for last 36 steps: 28.06s
+2026-11-17 21:07:41,364 - train - INFO - epoch 4 step 108/183 loss 0.134408 lr 0.00001434
+2026-11-17 21:07:41,364 - train - INFO - time for last 36 steps: 27.54s
+2026-11-17 21:08:08,400 - train - INFO - epoch 4 step 144/183 loss 0.134018 lr 0.00001513
+2026-11-17 21:08:08,401 - train - INFO - time for last 36 steps: 27.04s
+2026-11-17 21:08:36,232 - train - INFO - epoch 4 step 180/183 loss 0.135168 lr 0.00001591
+2026-11-17 21:08:36,232 - train - INFO - time for last 36 steps: 27.83s
+2026-11-17 21:09:13,559 - train - INFO - Epoch 4 Eval -> MSE: 0.260002 | R2: 0.549102 | PLCC: 0.960659 | SRCC: 0.955109
+sota model updated
+2026-11-17 21:09:41,900 - train - INFO - epoch 5 step 36/183 loss 0.134678 lr 0.00001677
+2026-11-17 21:09:41,901 - train - INFO - time for last 36 steps: 27.75s
+2026-11-17 21:10:10,213 - train - INFO - epoch 5 step 72/183 loss 0.133191 lr 0.00001755
+2026-11-17 21:10:10,214 - train - INFO - time for last 36 steps: 28.31s
+2026-11-17 21:10:38,290 - train - INFO - epoch 5 step 108/183 loss 0.131653 lr 0.00001834
+2026-11-17 21:10:38,291 - train - INFO - time for last 36 steps: 28.08s
+2026-11-17 21:11:04,371 - train - INFO - epoch 5 step 144/183 loss 0.133198 lr 0.00001913
+2026-11-17 21:11:04,372 - train - INFO - time for last 36 steps: 26.08s
+2026-11-17 21:11:31,669 - train - INFO - epoch 5 step 180/183 loss 0.132682 lr 0.00001991
+2026-11-17 21:11:31,669 - train - INFO - time for last 36 steps: 27.30s
+2026-11-17 21:12:08,079 - train - INFO - Epoch 5 Eval -> MSE: 0.164786 | R2: 0.714227 | PLCC: 0.974730 | SRCC: 0.968637
+sota model updated
+2026-11-17 21:12:37,240 - train - INFO - epoch 6 step 36/183 loss 0.130809 lr 0.00002077
+2026-11-17 21:12:37,241 - train - INFO - time for last 36 steps: 28.62s
+2026-11-17 21:13:06,610 - train - INFO - epoch 6 step 72/183 loss 0.130155 lr 0.00002155
+2026-11-17 21:13:06,610 - train - INFO - time for last 36 steps: 29.37s
+2026-11-17 21:13:33,720 - train - INFO - epoch 6 step 108/183 loss 0.130153 lr 0.00002234
+2026-11-17 21:13:33,721 - train - INFO - time for last 36 steps: 27.11s
+2026-11-17 21:14:00,775 - train - INFO - epoch 6 step 144/183 loss 0.134228 lr 0.00002313
+2026-11-17 21:14:00,775 - train - INFO - time for last 36 steps: 27.05s
+2026-11-17 21:14:27,148 - train - INFO - epoch 6 step 180/183 loss 0.131899 lr 0.00002391
+2026-11-17 21:14:27,149 - train - INFO - time for last 36 steps: 26.37s
+2026-11-17 21:15:03,929 - train - INFO - Epoch 6 Eval -> MSE: 1.004089 | R2: -0.741298 | PLCC: 0.972006 | SRCC: 0.968238
+2026-11-17 21:15:31,950 - train - INFO - epoch 7 step 36/183 loss 0.130145 lr 0.00002477
+2026-11-17 21:15:31,950 - train - INFO - time for last 36 steps: 28.02s
+2026-11-17 21:15:58,914 - train - INFO - epoch 7 step 72/183 loss 0.131775 lr 0.00002555
+2026-11-17 21:15:58,914 - train - INFO - time for last 36 steps: 26.96s
+2026-11-17 21:16:28,114 - train - INFO - epoch 7 step 108/183 loss 0.131571 lr 0.00002634
+2026-11-17 21:16:28,115 - train - INFO - time for last 36 steps: 29.20s
+2026-11-17 21:16:54,729 - train - INFO - epoch 7 step 144/183 loss 0.131029 lr 0.00002713
+2026-11-17 21:16:54,729 - train - INFO - time for last 36 steps: 26.61s
+2026-11-17 21:17:21,395 - train - INFO - epoch 7 step 180/183 loss 0.131286 lr 0.00002791
+2026-11-17 21:17:21,396 - train - INFO - time for last 36 steps: 26.67s
+2026-11-17 21:17:58,461 - train - INFO - Epoch 7 Eval -> MSE: 3.112254 | R2: -4.397295 | PLCC: 0.972684 | SRCC: 0.970217
+2026-11-17 21:18:26,945 - train - INFO - epoch 8 step 36/183 loss 0.131268 lr 0.00002877
+2026-11-17 21:18:26,945 - train - INFO - time for last 36 steps: 28.48s
+2026-11-17 21:18:53,648 - train - INFO - epoch 8 step 72/183 loss 0.130893 lr 0.00002955
+2026-11-17 21:18:53,649 - train - INFO - time for last 36 steps: 26.70s
+2026-11-17 21:19:20,358 - train - INFO - epoch 8 step 108/183 loss 0.130741 lr 0.00003034
+2026-11-17 21:19:20,358 - train - INFO - time for last 36 steps: 26.71s
+2026-11-17 21:19:47,947 - train - INFO - epoch 8 step 144/183 loss 0.130151 lr 0.00003113
+2026-11-17 21:19:47,947 - train - INFO - time for last 36 steps: 27.59s
+2026-11-17 21:20:16,687 - train - INFO - epoch 8 step 180/183 loss 0.131605 lr 0.00003191
+2026-11-17 21:20:16,688 - train - INFO - time for last 36 steps: 28.74s
+2026-11-17 21:20:54,003 - train - INFO - Epoch 8 Eval -> MSE: 5.853019 | R2: -9.150351 | PLCC: 0.970727 | SRCC: 0.965079
+2026-11-17 21:21:22,101 - train - INFO - epoch 9 step 36/183 loss 0.129679 lr 0.00003277
+2026-11-17 21:21:22,102 - train - INFO - time for last 36 steps: 28.10s
+2026-11-17 21:21:49,357 - train - INFO - epoch 9 step 72/183 loss 0.128806 lr 0.00003355
+2026-11-17 21:21:49,358 - train - INFO - time for last 36 steps: 27.26s
+2026-11-17 21:22:16,184 - train - INFO - epoch 9 step 108/183 loss 0.128302 lr 0.00003434
+2026-11-17 21:22:16,185 - train - INFO - time for last 36 steps: 26.83s
+2026-11-17 21:22:43,186 - train - INFO - epoch 9 step 144/183 loss 0.130860 lr 0.00003513
+2026-11-17 21:22:43,187 - train - INFO - time for last 36 steps: 27.00s
+2026-11-17 21:23:10,394 - train - INFO - epoch 9 step 180/183 loss 0.130663 lr 0.00003591
+2026-11-17 21:23:10,395 - train - INFO - time for last 36 steps: 27.21s
+2026-11-17 21:23:47,652 - train - INFO - Epoch 9 Eval -> MSE: 10.735547 | R2: -17.617666 | PLCC: 0.977368 | SRCC: 0.973679
+sota model updated
+2026-11-17 21:24:16,561 - train - INFO - epoch 10 step 36/183 loss 0.129435 lr 0.00003677
+2026-11-17 21:24:16,562 - train - INFO - time for last 36 steps: 28.26s
+2026-11-17 21:24:43,866 - train - INFO - epoch 10 step 72/183 loss 0.129716 lr 0.00003755
+2026-11-17 21:24:43,866 - train - INFO - time for last 36 steps: 27.30s
+2026-11-17 21:25:10,020 - train - INFO - epoch 10 step 108/183 loss 0.129004 lr 0.00003834
+2026-11-17 21:25:10,021 - train - INFO - time for last 36 steps: 26.15s
+2026-11-17 21:25:38,060 - train - INFO - epoch 10 step 144/183 loss 0.129817 lr 0.00003913
+2026-11-17 21:25:38,061 - train - INFO - time for last 36 steps: 28.04s
+2026-11-17 21:26:04,794 - train - INFO - epoch 10 step 180/183 loss 0.130293 lr 0.00003991
+2026-11-17 21:26:04,794 - train - INFO - time for last 36 steps: 26.73s
+2026-11-17 21:26:41,789 - train - INFO - Epoch 10 Eval -> MSE: 17.095999 | R2: -28.648010 | PLCC: 0.974214 | SRCC: 0.965939
+2026-11-17 21:27:09,454 - train - INFO - epoch 11 step 36/183 loss 0.129226 lr 0.00004077
+2026-11-17 21:27:09,454 - train - INFO - time for last 36 steps: 27.66s
+2026-11-17 21:27:36,896 - train - INFO - epoch 11 step 72/183 loss 0.128661 lr 0.00004155
+2026-11-17 21:27:36,896 - train - INFO - time for last 36 steps: 27.44s
+2026-11-17 21:28:04,938 - train - INFO - epoch 11 step 108/183 loss 0.128778 lr 0.00004234
+2026-11-17 21:28:04,939 - train - INFO - time for last 36 steps: 28.04s
+2026-11-17 21:28:33,078 - train - INFO - epoch 11 step 144/183 loss 0.129546 lr 0.00004313
+2026-11-17 21:28:33,078 - train - INFO - time for last 36 steps: 28.14s
+2026-11-17 21:29:00,800 - train - INFO - epoch 11 step 180/183 loss 0.130460 lr 0.00004391
+2026-11-17 21:29:00,800 - train - INFO - time for last 36 steps: 27.72s
+2026-11-17 21:29:38,909 - train - INFO - Epoch 11 Eval -> MSE: 23.041845 | R2: -38.959339 | PLCC: 0.966412 | SRCC: 0.970391
+2026-11-17 21:30:08,019 - train - INFO - epoch 12 step 36/183 loss 0.130801 lr 0.00004477
+2026-11-17 21:30:08,020 - train - INFO - time for last 36 steps: 29.11s
+2026-11-17 21:30:36,977 - train - INFO - epoch 12 step 72/183 loss 0.129475 lr 0.00004555
+2026-11-17 21:30:36,977 - train - INFO - time for last 36 steps: 28.96s
+2026-11-17 21:31:04,127 - train - INFO - epoch 12 step 108/183 loss 0.128498 lr 0.00004634
+2026-11-17 21:31:04,128 - train - INFO - time for last 36 steps: 27.15s
+2026-11-17 21:31:31,471 - train - INFO - epoch 12 step 144/183 loss 0.127949 lr 0.00004713
+2026-11-17 21:31:31,472 - train - INFO - time for last 36 steps: 27.34s
+2026-11-17 21:31:57,586 - train - INFO - epoch 12 step 180/183 loss 0.128497 lr 0.00004791
+2026-11-17 21:31:57,586 - train - INFO - time for last 36 steps: 26.11s
+2026-11-17 21:32:34,737 - train - INFO - Epoch 12 Eval -> MSE: 32.389568 | R2: -55.170235 | PLCC: 0.979058 | SRCC: 0.979008
+sota model updated
+2026-11-17 21:33:03,952 - train - INFO - epoch 13 step 36/183 loss 0.128275 lr 0.00004877
+2026-11-17 21:33:03,953 - train - INFO - time for last 36 steps: 28.68s
+2026-11-17 21:33:30,222 - train - INFO - epoch 13 step 72/183 loss 0.128460 lr 0.00004955
+2026-11-17 21:33:30,223 - train - INFO - time for last 36 steps: 26.27s
+2026-11-17 21:33:58,828 - train - INFO - epoch 13 step 108/183 loss 0.128489 lr 0.00005034
+2026-11-17 21:33:58,828 - train - INFO - time for last 36 steps: 28.61s
+2026-11-17 21:34:24,993 - train - INFO - epoch 13 step 144/183 loss 0.129281 lr 0.00005113
+2026-11-17 21:34:24,994 - train - INFO - time for last 36 steps: 26.17s
+2026-11-17 21:34:52,107 - train - INFO - epoch 13 step 180/183 loss 0.131266 lr 0.00005191
+2026-11-17 21:34:52,108 - train - INFO - time for last 36 steps: 27.11s
+2026-11-17 21:35:29,765 - train - INFO - Epoch 13 Eval -> MSE: 40.504314 | R2: -69.242889 | PLCC: 0.971722 | SRCC: 0.964946
+2026-11-17 21:35:58,632 - train - INFO - epoch 14 step 36/183 loss 0.129695 lr 0.00005277
+2026-11-17 21:35:58,633 - train - INFO - time for last 36 steps: 28.87s
+2026-11-17 21:36:26,034 - train - INFO - epoch 14 step 72/183 loss 0.127943 lr 0.00005355
+2026-11-17 21:36:26,035 - train - INFO - time for last 36 steps: 27.40s
+2026-11-17 21:36:52,609 - train - INFO - epoch 14 step 108/183 loss 0.130192 lr 0.00005434
+2026-11-17 21:36:52,610 - train - INFO - time for last 36 steps: 26.57s
+2026-11-17 21:37:20,384 - train - INFO - epoch 14 step 144/183 loss 0.131390 lr 0.00005513
+2026-11-17 21:37:20,384 - train - INFO - time for last 36 steps: 27.77s
+2026-11-17 21:37:47,333 - train - INFO - epoch 14 step 180/183 loss 0.131758 lr 0.00005591
+2026-11-17 21:37:47,334 - train - INFO - time for last 36 steps: 26.95s
+2026-11-17 21:38:23,587 - train - INFO - Epoch 14 Eval -> MSE: 50.366360 | R2: -86.345718 | PLCC: 0.963926 | SRCC: 0.966846
+2026-11-17 21:38:51,724 - train - INFO - epoch 15 step 36/183 loss 0.134259 lr 0.00005677
+2026-11-17 21:38:51,724 - train - INFO - time for last 36 steps: 28.14s
+2026-11-17 21:39:18,775 - train - INFO - epoch 15 step 72/183 loss 0.129254 lr 0.00005755
+2026-11-17 21:39:18,776 - train - INFO - time for last 36 steps: 27.05s
+2026-11-17 21:39:46,584 - train - INFO - epoch 15 step 108/183 loss 0.127937 lr 0.00005834
+2026-11-17 21:39:46,584 - train - INFO - time for last 36 steps: 27.81s
+2026-11-17 21:40:13,568 - train - INFO - epoch 15 step 144/183 loss 0.127562 lr 0.00005913
+2026-11-17 21:40:13,568 - train - INFO - time for last 36 steps: 26.98s
+2026-11-17 21:40:40,747 - train - INFO - epoch 15 step 180/183 loss 0.128152 lr 0.00005991
+2026-11-17 21:40:40,748 - train - INFO - time for last 36 steps: 27.18s
+2026-11-17 21:41:17,926 - train - INFO - Epoch 15 Eval -> MSE: 59.083176 | R2: -101.462486 | PLCC: 0.974684 | SRCC: 0.970138
+2026-11-17 21:41:46,808 - train - INFO - epoch 16 step 36/183 loss 0.128676 lr 0.00006077
+2026-11-17 21:41:46,808 - train - INFO - time for last 36 steps: 28.88s
+2026-11-17 21:42:14,766 - train - INFO - epoch 16 step 72/183 loss 0.128193 lr 0.00006155
+2026-11-17 21:42:14,766 - train - INFO - time for last 36 steps: 27.96s
+2026-11-17 21:42:40,732 - train - INFO - epoch 16 step 108/183 loss 0.128303 lr 0.00006234
+2026-11-17 21:42:40,732 - train - INFO - time for last 36 steps: 25.97s
+2026-11-17 21:43:07,902 - train - INFO - epoch 16 step 144/183 loss 0.133840 lr 0.00006313
+2026-11-17 21:43:07,903 - train - INFO - time for last 36 steps: 27.17s
+2026-11-17 21:43:35,009 - train - INFO - epoch 16 step 180/183 loss 0.132768 lr 0.00006391
+2026-11-17 21:43:35,010 - train - INFO - time for last 36 steps: 27.11s
+2026-11-17 21:44:12,189 - train - INFO - Epoch 16 Eval -> MSE: 62.213165 | R2: -106.890541 | PLCC: 0.972488 | SRCC: 0.966877
+2026-11-17 21:44:41,959 - train - INFO - epoch 17 step 36/183 loss 0.128226 lr 0.00006477
+2026-11-17 21:44:41,960 - train - INFO - time for last 36 steps: 29.77s
+2026-11-17 21:45:09,543 - train - INFO - epoch 17 step 72/183 loss 0.127592 lr 0.00006555
+2026-11-17 21:45:09,544 - train - INFO - time for last 36 steps: 27.58s
+2026-11-17 21:45:38,039 - train - INFO - epoch 17 step 108/183 loss 0.128078 lr 0.00006634
+2026-11-17 21:45:38,040 - train - INFO - time for last 36 steps: 28.50s
+2026-11-17 21:46:05,934 - train - INFO - epoch 17 step 144/183 loss 0.127446 lr 0.00006713
+2026-11-17 21:46:05,935 - train - INFO - time for last 36 steps: 27.90s
+2026-11-17 21:46:31,394 - train - INFO - epoch 17 step 180/183 loss 0.127076 lr 0.00006791
+2026-11-17 21:46:31,394 - train - INFO - time for last 36 steps: 25.46s
+2026-11-17 21:47:08,062 - train - INFO - Epoch 17 Eval -> MSE: 87.477676 | R2: -150.704437 | PLCC: 0.981090 | SRCC: 0.978452
+sota model updated
+2026-11-17 21:47:38,164 - train - INFO - epoch 18 step 36/183 loss 0.126828 lr 0.00006877
+2026-11-17 21:47:38,165 - train - INFO - time for last 36 steps: 29.44s
+2026-11-17 21:48:05,910 - train - INFO - epoch 18 step 72/183 loss 0.127447 lr 0.00006955
+2026-11-17 21:48:05,911 - train - INFO - time for last 36 steps: 27.75s
+2026-11-17 21:48:32,794 - train - INFO - epoch 18 step 108/183 loss 0.127604 lr 0.00007034
+2026-11-17 21:48:32,794 - train - INFO - time for last 36 steps: 26.88s
+2026-11-17 21:48:58,787 - train - INFO - epoch 18 step 144/183 loss 0.129001 lr 0.00007113
+2026-11-17 21:48:58,788 - train - INFO - time for last 36 steps: 25.99s
+2026-11-17 21:49:27,005 - train - INFO - epoch 18 step 180/183 loss 0.129121 lr 0.00007191
+2026-11-17 21:49:27,006 - train - INFO - time for last 36 steps: 28.22s
+2026-11-17 21:50:03,998 - train - INFO - Epoch 18 Eval -> MSE: 86.554451 | R2: -149.103378 | PLCC: 0.963512 | SRCC: 0.962987
+2026-11-17 21:50:32,504 - train - INFO - epoch 19 step 36/183 loss 0.131452 lr 0.00007277
+2026-11-17 21:50:32,504 - train - INFO - time for last 36 steps: 28.50s
+2026-11-17 21:50:59,281 - train - INFO - epoch 19 step 72/183 loss 0.133127 lr 0.00007355
+2026-11-17 21:50:59,281 - train - INFO - time for last 36 steps: 26.78s
+2026-11-17 21:51:27,176 - train - INFO - epoch 19 step 108/183 loss 0.130934 lr 0.00007434
+2026-11-17 21:51:27,176 - train - INFO - time for last 36 steps: 27.89s
+2026-11-17 21:51:54,586 - train - INFO - epoch 19 step 144/183 loss 0.132871 lr 0.00007513
+2026-11-17 21:51:54,587 - train - INFO - time for last 36 steps: 27.41s
+2026-11-17 21:52:21,517 - train - INFO - epoch 19 step 180/183 loss 0.133878 lr 0.00007591
+2026-11-17 21:52:21,518 - train - INFO - time for last 36 steps: 26.93s
+2026-11-17 21:52:58,511 - train - INFO - Epoch 19 Eval -> MSE: 110.998474 | R2: -191.494385 | PLCC: 0.964661 | SRCC: 0.965650
+2026-11-17 21:53:27,226 - train - INFO - epoch 20 step 36/183 loss 0.130540 lr 0.00007677
+2026-11-17 21:53:27,226 - train - INFO - time for last 36 steps: 28.71s
+2026-11-17 21:53:54,940 - train - INFO - epoch 20 step 72/183 loss 0.129343 lr 0.00007755
+2026-11-17 21:53:54,940 - train - INFO - time for last 36 steps: 27.71s
+2026-11-17 21:54:23,369 - train - INFO - epoch 20 step 108/183 loss 0.128394 lr 0.00007834
+2026-11-17 21:54:23,370 - train - INFO - time for last 36 steps: 28.43s
+2026-11-17 21:54:48,511 - train - INFO - epoch 20 step 144/183 loss 0.132184 lr 0.00007913
+2026-11-17 21:54:48,512 - train - INFO - time for last 36 steps: 25.14s
+2026-11-17 21:55:15,427 - train - INFO - epoch 20 step 180/183 loss 0.130288 lr 0.00007991
+2026-11-17 21:55:15,427 - train - INFO - time for last 36 steps: 26.91s
+2026-11-17 21:55:52,151 - train - INFO - Epoch 20 Eval -> MSE: 138.813583 | R2: -239.731567 | PLCC: 0.969146 | SRCC: 0.963765
+2026-11-17 21:56:19,711 - train - INFO - epoch 21 step 36/183 loss 0.130228 lr 0.00008000
+2026-11-17 21:56:19,712 - train - INFO - time for last 36 steps: 27.56s
+2026-11-17 21:56:47,292 - train - INFO - epoch 21 step 72/183 loss 0.129197 lr 0.00008000
+2026-11-17 21:56:47,293 - train - INFO - time for last 36 steps: 27.58s
+2026-11-17 21:57:14,590 - train - INFO - epoch 21 step 108/183 loss 0.128985 lr 0.00008000
+2026-11-17 21:57:14,590 - train - INFO - time for last 36 steps: 27.30s
+2026-11-17 21:57:42,094 - train - INFO - epoch 21 step 144/183 loss 0.128693 lr 0.00008000
+2026-11-17 21:57:42,094 - train - INFO - time for last 36 steps: 27.50s
+2026-11-17 21:58:10,180 - train - INFO - epoch 21 step 180/183 loss 0.130216 lr 0.00007999
+2026-11-17 21:58:10,180 - train - INFO - time for last 36 steps: 28.09s
+2026-11-17 21:58:45,573 - train - INFO - Epoch 21 Eval -> MSE: 140.662109 | R2: -242.937286 | PLCC: 0.975907 | SRCC: 0.974274
+2026-11-17 21:59:14,869 - train - INFO - epoch 22 step 36/183 loss 0.128343 lr 0.00007999
+2026-11-17 21:59:14,870 - train - INFO - time for last 36 steps: 29.30s
+2026-11-17 21:59:44,475 - train - INFO - epoch 22 step 72/183 loss 0.129171 lr 0.00007999
+2026-11-17 21:59:44,475 - train - INFO - time for last 36 steps: 29.61s
+2026-11-17 22:00:11,862 - train - INFO - epoch 22 step 108/183 loss 0.128337 lr 0.00007998
+2026-11-17 22:00:11,863 - train - INFO - time for last 36 steps: 27.39s
+2026-11-17 22:00:38,430 - train - INFO - epoch 22 step 144/183 loss 0.127574 lr 0.00007998
+2026-11-17 22:00:38,430 - train - INFO - time for last 36 steps: 26.57s
+2026-11-17 22:01:04,232 - train - INFO - epoch 22 step 180/183 loss 0.127998 lr 0.00007998
+2026-11-17 22:01:04,232 - train - INFO - time for last 36 steps: 25.80s
+2026-11-17 22:01:41,524 - train - INFO - Epoch 22 Eval -> MSE: 166.341049 | R2: -287.469910 | PLCC: 0.967596 | SRCC: 0.971318
+2026-11-17 22:02:10,672 - train - INFO - epoch 23 step 36/183 loss 0.127659 lr 0.00007997
+2026-11-17 22:02:10,673 - train - INFO - time for last 36 steps: 29.15s
+2026-11-17 22:02:37,767 - train - INFO - epoch 23 step 72/183 loss 0.127421 lr 0.00007997
+2026-11-17 22:02:37,768 - train - INFO - time for last 36 steps: 27.10s
+2026-11-17 22:03:04,871 - train - INFO - epoch 23 step 108/183 loss 0.127180 lr 0.00007996
+2026-11-17 22:03:04,872 - train - INFO - time for last 36 steps: 27.10s
+2026-11-17 22:03:32,655 - train - INFO - epoch 23 step 144/183 loss 0.127432 lr 0.00007995
+2026-11-17 22:03:32,655 - train - INFO - time for last 36 steps: 27.78s
+2026-11-17 22:03:58,950 - train - INFO - epoch 23 step 180/183 loss 0.128143 lr 0.00007995
+2026-11-17 22:03:58,950 - train - INFO - time for last 36 steps: 26.29s
+2026-11-17 22:04:35,128 - train - INFO - Epoch 23 Eval -> MSE: 143.935196 | R2: -248.613495 | PLCC: 0.980278 | SRCC: 0.976735
+2026-11-17 22:05:04,448 - train - INFO - epoch 24 step 36/183 loss 0.127691 lr 0.00007994
+2026-11-17 22:05:04,449 - train - INFO - time for last 36 steps: 29.32s
+2026-11-17 22:05:31,381 - train - INFO - epoch 24 step 72/183 loss 0.127264 lr 0.00007993
+2026-11-17 22:05:31,382 - train - INFO - time for last 36 steps: 26.93s
+2026-11-17 22:05:58,269 - train - INFO - epoch 24 step 108/183 loss 0.127642 lr 0.00007992
+2026-11-17 22:05:58,270 - train - INFO - time for last 36 steps: 26.89s
+2026-11-17 22:06:26,108 - train - INFO - epoch 24 step 144/183 loss 0.131782 lr 0.00007991
+2026-11-17 22:06:26,109 - train - INFO - time for last 36 steps: 27.84s
+2026-11-17 22:06:52,316 - train - INFO - epoch 24 step 180/183 loss 0.130575 lr 0.00007990
+2026-11-17 22:06:52,316 - train - INFO - time for last 36 steps: 26.21s
+2026-11-17 22:07:29,061 - train - INFO - Epoch 24 Eval -> MSE: 165.966476 | R2: -286.820312 | PLCC: 0.958861 | SRCC: 0.959454
+2026-11-17 22:07:57,833 - train - INFO - epoch 25 step 36/183 loss 0.132752 lr 0.00007989
+2026-11-17 22:07:57,833 - train - INFO - time for last 36 steps: 28.77s
+2026-11-17 22:08:24,838 - train - INFO - epoch 25 step 72/183 loss 0.132459 lr 0.00007988
+2026-11-17 22:08:24,839 - train - INFO - time for last 36 steps: 27.01s
+2026-11-17 22:08:51,457 - train - INFO - epoch 25 step 108/183 loss 0.128760 lr 0.00007987
+2026-11-17 22:08:51,458 - train - INFO - time for last 36 steps: 26.62s
+2026-11-17 22:09:18,172 - train - INFO - epoch 25 step 144/183 loss 0.127356 lr 0.00007986
+2026-11-17 22:09:18,173 - train - INFO - time for last 36 steps: 26.71s
+2026-11-17 22:09:45,233 - train - INFO - epoch 25 step 180/183 loss 0.126909 lr 0.00007985
+2026-11-17 22:09:45,233 - train - INFO - time for last 36 steps: 27.06s
+2026-11-17 22:10:22,372 - train - INFO - Epoch 25 Eval -> MSE: 167.743408 | R2: -289.901886 | PLCC: 0.985073 | SRCC: 0.982918
+sota model updated
+2026-11-17 22:10:51,739 - train - INFO - epoch 26 step 36/183 loss 0.126920 lr 0.00007984
+2026-11-17 22:10:51,739 - train - INFO - time for last 36 steps: 28.68s
+2026-11-17 22:11:18,393 - train - INFO - epoch 26 step 72/183 loss 0.126736 lr 0.00007982
+2026-11-17 22:11:18,394 - train - INFO - time for last 36 steps: 26.65s
+2026-11-17 22:11:46,583 - train - INFO - epoch 26 step 108/183 loss 0.126270 lr 0.00007981
+2026-11-17 22:11:46,584 - train - INFO - time for last 36 steps: 28.19s
+2026-11-17 22:12:13,143 - train - INFO - epoch 26 step 144/183 loss 0.126430 lr 0.00007980
+2026-11-17 22:12:13,144 - train - INFO - time for last 36 steps: 26.56s
+2026-11-17 22:12:41,630 - train - INFO - epoch 26 step 180/183 loss 0.128640 lr 0.00007978
+2026-11-17 22:12:41,630 - train - INFO - time for last 36 steps: 28.49s
+2026-11-17 22:13:17,115 - train - INFO - Epoch 26 Eval -> MSE: 177.547272 | R2: -306.903809 | PLCC: 0.982735 | SRCC: 0.983221
+2026-11-17 22:13:48,395 - train - INFO - epoch 27 step 36/183 loss 0.126746 lr 0.00007977
+2026-11-17 22:13:48,395 - train - INFO - time for last 36 steps: 31.28s
+2026-11-17 22:14:13,994 - train - INFO - epoch 27 step 72/183 loss 0.126848 lr 0.00007975
+2026-11-17 22:14:13,995 - train - INFO - time for last 36 steps: 25.60s
+2026-11-17 22:14:41,771 - train - INFO - epoch 27 step 108/183 loss 0.126652 lr 0.00007974
+2026-11-17 22:14:41,772 - train - INFO - time for last 36 steps: 27.78s
+2026-11-17 22:15:10,225 - train - INFO - epoch 27 step 144/183 loss 0.126462 lr 0.00007972
+2026-11-17 22:15:10,226 - train - INFO - time for last 36 steps: 28.45s
+2026-11-17 22:15:37,039 - train - INFO - epoch 27 step 180/183 loss 0.127077 lr 0.00007970
+2026-11-17 22:15:37,039 - train - INFO - time for last 36 steps: 26.81s
+2026-11-17 22:16:13,918 - train - INFO - Epoch 27 Eval -> MSE: 194.727264 | R2: -336.697479 | PLCC: 0.980244 | SRCC: 0.978468
+2026-11-17 22:16:42,204 - train - INFO - epoch 28 step 36/183 loss 0.127556 lr 0.00007969
+2026-11-17 22:16:42,205 - train - INFO - time for last 36 steps: 28.29s
+2026-11-17 22:17:09,447 - train - INFO - epoch 28 step 72/183 loss 0.133824 lr 0.00007967
+2026-11-17 22:17:09,448 - train - INFO - time for last 36 steps: 27.24s
+2026-11-17 22:17:36,726 - train - INFO - epoch 28 step 108/183 loss 0.131701 lr 0.00007965
+2026-11-17 22:17:36,726 - train - INFO - time for last 36 steps: 27.28s
+2026-11-17 22:18:03,266 - train - INFO - epoch 28 step 144/183 loss 0.127582 lr 0.00007963
+2026-11-17 22:18:03,266 - train - INFO - time for last 36 steps: 26.54s
+2026-11-17 22:18:31,315 - train - INFO - epoch 28 step 180/183 loss 0.128298 lr 0.00007961
+2026-11-17 22:18:31,315 - train - INFO - time for last 36 steps: 28.05s
+2026-11-17 22:19:08,199 - train - INFO - Epoch 28 Eval -> MSE: 183.371033 | R2: -317.003418 | PLCC: 0.983084 | SRCC: 0.980374
+2026-11-17 22:19:36,769 - train - INFO - epoch 29 step 36/183 loss 0.127084 lr 0.00007959
+2026-11-17 22:19:36,769 - train - INFO - time for last 36 steps: 28.57s
+2026-11-17 22:20:04,622 - train - INFO - epoch 29 step 72/183 loss 0.126168 lr 0.00007957
+2026-11-17 22:20:04,623 - train - INFO - time for last 36 steps: 27.85s
+2026-11-17 22:20:31,335 - train - INFO - epoch 29 step 108/183 loss 0.126308 lr 0.00007955
+2026-11-17 22:20:31,336 - train - INFO - time for last 36 steps: 26.71s
+2026-11-17 22:20:57,116 - train - INFO - epoch 29 step 144/183 loss 0.126658 lr 0.00007953
+2026-11-17 22:20:57,116 - train - INFO - time for last 36 steps: 25.78s
+2026-11-17 22:21:25,931 - train - INFO - epoch 29 step 180/183 loss 0.126370 lr 0.00007951
+2026-11-17 22:21:25,931 - train - INFO - time for last 36 steps: 28.81s
+2026-11-17 22:22:02,854 - train - INFO - Epoch 29 Eval -> MSE: 190.048248 | R2: -328.583099 | PLCC: 0.987452 | SRCC: 0.985030
+sota model updated
+2026-11-17 22:22:32,620 - train - INFO - epoch 30 step 36/183 loss 0.126266 lr 0.00007949
+2026-11-17 22:22:32,620 - train - INFO - time for last 36 steps: 29.18s
+2026-11-17 22:22:59,959 - train - INFO - epoch 30 step 72/183 loss 0.126213 lr 0.00007946
+2026-11-17 22:22:59,960 - train - INFO - time for last 36 steps: 27.34s
+2026-11-17 22:23:26,717 - train - INFO - epoch 30 step 108/183 loss 0.126322 lr 0.00007944
+2026-11-17 22:23:26,717 - train - INFO - time for last 36 steps: 26.76s
+2026-11-17 22:23:53,408 - train - INFO - epoch 30 step 144/183 loss 0.127196 lr 0.00007942
+2026-11-17 22:23:53,409 - train - INFO - time for last 36 steps: 26.69s
+2026-11-17 22:24:20,591 - train - INFO - epoch 30 step 180/183 loss 0.126794 lr 0.00007939
+2026-11-17 22:24:20,591 - train - INFO - time for last 36 steps: 27.18s
+2026-11-17 22:24:56,956 - train - INFO - Epoch 30 Eval -> MSE: 198.477203 | R2: -343.200653 | PLCC: 0.981607 | SRCC: 0.978098
+2026-11-17 22:25:25,533 - train - INFO - epoch 31 step 36/183 loss 0.126599 lr 0.00007937
+2026-11-17 22:25:25,534 - train - INFO - time for last 36 steps: 28.58s
+2026-11-17 22:25:52,959 - train - INFO - epoch 31 step 72/183 loss 0.127288 lr 0.00007934
+2026-11-17 22:25:52,959 - train - INFO - time for last 36 steps: 27.43s
+2026-11-17 22:26:19,177 - train - INFO - epoch 31 step 108/183 loss 0.128080 lr 0.00007932
+2026-11-17 22:26:19,177 - train - INFO - time for last 36 steps: 26.22s
+2026-11-17 22:26:45,775 - train - INFO - epoch 31 step 144/183 loss 0.127160 lr 0.00007929
+2026-11-17 22:26:45,776 - train - INFO - time for last 36 steps: 26.60s
+2026-11-17 22:27:14,955 - train - INFO - epoch 31 step 180/183 loss 0.127839 lr 0.00007927
+2026-11-17 22:27:14,955 - train - INFO - time for last 36 steps: 29.18s
+2026-11-17 22:27:51,621 - train - INFO - Epoch 31 Eval -> MSE: 212.558151 | R2: -367.619934 | PLCC: 0.977573 | SRCC: 0.977094
+2026-11-17 22:28:20,615 - train - INFO - epoch 32 step 36/183 loss 0.128403 lr 0.00007924
+2026-11-17 22:28:20,616 - train - INFO - time for last 36 steps: 28.99s
+2026-11-17 22:28:47,715 - train - INFO - epoch 32 step 72/183 loss 0.129200 lr 0.00007921
+2026-11-17 22:28:47,715 - train - INFO - time for last 36 steps: 27.10s
+2026-11-17 22:29:15,848 - train - INFO - epoch 32 step 108/183 loss 0.131215 lr 0.00007919
+2026-11-17 22:29:15,848 - train - INFO - time for last 36 steps: 28.13s
+2026-11-17 22:29:42,886 - train - INFO - epoch 32 step 144/183 loss 0.128609 lr 0.00007916
+2026-11-17 22:29:42,886 - train - INFO - time for last 36 steps: 27.04s
+2026-11-17 22:30:08,724 - train - INFO - epoch 32 step 180/183 loss 0.127044 lr 0.00007913
+2026-11-17 22:30:08,724 - train - INFO - time for last 36 steps: 25.84s
+2026-11-17 22:30:45,973 - train - INFO - Epoch 32 Eval -> MSE: 210.906952 | R2: -364.756409 | PLCC: 0.984945 | SRCC: 0.981710
+2026-11-17 22:31:16,197 - train - INFO - epoch 33 step 36/183 loss 0.126359 lr 0.00007910
+2026-11-17 22:31:16,198 - train - INFO - time for last 36 steps: 30.22s
+2026-11-17 22:31:42,783 - train - INFO - epoch 33 step 72/183 loss 0.126486 lr 0.00007907
+2026-11-17 22:31:42,784 - train - INFO - time for last 36 steps: 26.59s
+2026-11-17 22:32:08,788 - train - INFO - epoch 33 step 108/183 loss 0.126550 lr 0.00007904
+2026-11-17 22:32:08,788 - train - INFO - time for last 36 steps: 26.00s
+2026-11-17 22:32:36,830 - train - INFO - epoch 33 step 144/183 loss 0.126246 lr 0.00007901
+2026-11-17 22:32:36,830 - train - INFO - time for last 36 steps: 28.04s
+2026-11-17 22:33:03,502 - train - INFO - epoch 33 step 180/183 loss 0.126203 lr 0.00007898
+2026-11-17 22:33:03,503 - train - INFO - time for last 36 steps: 26.67s
+2026-11-17 22:33:40,492 - train - INFO - Epoch 33 Eval -> MSE: 216.014252 | R2: -373.613556 | PLCC: 0.988425 | SRCC: 0.985940
+sota model updated
+2026-11-17 22:34:09,188 - train - INFO - epoch 34 step 36/183 loss 0.126165 lr 0.00007894
+2026-11-17 22:34:09,189 - train - INFO - time for last 36 steps: 28.01s
+2026-11-17 22:34:35,658 - train - INFO - epoch 34 step 72/183 loss 0.125994 lr 0.00007891
+2026-11-17 22:34:35,659 - train - INFO - time for last 36 steps: 26.47s
+2026-11-17 22:35:03,410 - train - INFO - epoch 34 step 108/183 loss 0.126253 lr 0.00007888
+2026-11-17 22:35:03,411 - train - INFO - time for last 36 steps: 27.75s
+2026-11-17 22:35:31,756 - train - INFO - epoch 34 step 144/183 loss 0.129216 lr 0.00007885
+2026-11-17 22:35:31,757 - train - INFO - time for last 36 steps: 28.35s
+2026-11-17 22:35:57,846 - train - INFO - epoch 34 step 180/183 loss 0.128608 lr 0.00007882
+2026-11-17 22:35:57,847 - train - INFO - time for last 36 steps: 26.09s
+2026-11-17 22:36:34,942 - train - INFO - Epoch 34 Eval -> MSE: 225.609116 | R2: -390.253021 | PLCC: 0.974241 | SRCC: 0.973214
+2026-11-17 22:37:03,300 - train - INFO - epoch 35 step 36/183 loss 0.131030 lr 0.00007878
+2026-11-17 22:37:03,301 - train - INFO - time for last 36 steps: 28.36s
+2026-11-17 22:37:29,812 - train - INFO - epoch 35 step 72/183 loss 0.129818 lr 0.00007875
+2026-11-17 22:37:29,812 - train - INFO - time for last 36 steps: 26.51s
+2026-11-17 22:37:58,530 - train - INFO - epoch 35 step 108/183 loss 0.127843 lr 0.00007871
+2026-11-17 22:37:58,531 - train - INFO - time for last 36 steps: 28.72s
+2026-11-17 22:38:24,693 - train - INFO - epoch 35 step 144/183 loss 0.127172 lr 0.00007868
+2026-11-17 22:38:24,693 - train - INFO - time for last 36 steps: 26.16s
+2026-11-17 22:38:53,089 - train - INFO - epoch 35 step 180/183 loss 0.126374 lr 0.00007864
+2026-11-17 22:38:53,089 - train - INFO - time for last 36 steps: 28.40s
+2026-11-17 22:39:38,867 - train - INFO - Epoch 35 Eval -> MSE: 214.661438 | R2: -371.267487 | PLCC: 0.985936 | SRCC: 0.981903
+2026-11-17 22:40:30,330 - train - INFO - epoch 36 step 36/183 loss 0.125923 lr 0.00007860
+2026-11-17 22:40:30,331 - train - INFO - time for last 36 steps: 51.46s
+2026-11-17 22:41:16,973 - train - INFO - epoch 36 step 72/183 loss 0.125836 lr 0.00007857
+2026-11-17 22:41:16,974 - train - INFO - time for last 36 steps: 46.64s
+2026-11-17 22:42:05,344 - train - INFO - epoch 36 step 108/183 loss 0.125896 lr 0.00007853
+2026-11-17 22:42:05,345 - train - INFO - time for last 36 steps: 48.37s
+2026-11-17 22:42:51,839 - train - INFO - epoch 36 step 144/183 loss 0.126234 lr 0.00007849
+2026-11-17 22:42:51,839 - train - INFO - time for last 36 steps: 46.49s
+2026-11-17 22:43:37,429 - train - INFO - epoch 36 step 180/183 loss 0.126451 lr 0.00007845
+2026-11-17 22:43:37,430 - train - INFO - time for last 36 steps: 45.59s
+2026-11-17 22:44:38,501 - train - INFO - Epoch 36 Eval -> MSE: 228.410019 | R2: -395.110382 | PLCC: 0.986445 | SRCC: 0.983967
+2026-11-17 22:45:27,921 - train - INFO - epoch 37 step 36/183 loss 0.126119 lr 0.00007841
+2026-11-17 22:45:27,922 - train - INFO - time for last 36 steps: 49.42s
+2026-11-17 22:46:12,911 - train - INFO - epoch 37 step 72/183 loss 0.125982 lr 0.00007837
+2026-11-17 22:46:12,911 - train - INFO - time for last 36 steps: 44.99s
+2026-11-17 22:47:00,824 - train - INFO - epoch 37 step 108/183 loss 0.126080 lr 0.00007834
+2026-11-17 22:47:00,825 - train - INFO - time for last 36 steps: 47.91s
+2026-11-17 22:47:45,195 - train - INFO - epoch 37 step 144/183 loss 0.127143 lr 0.00007830
+2026-11-17 22:47:45,196 - train - INFO - time for last 36 steps: 44.37s
+2026-11-17 22:48:27,799 - train - INFO - epoch 37 step 180/183 loss 0.131000 lr 0.00007826
+2026-11-17 22:48:27,800 - train - INFO - time for last 36 steps: 42.60s
+2026-11-17 22:49:30,877 - train - INFO - Epoch 37 Eval -> MSE: 212.672333 | R2: -367.817963 | PLCC: 0.952365 | SRCC: 0.947999
+2026-11-17 22:50:20,866 - train - INFO - epoch 38 step 36/183 loss 0.129868 lr 0.00007821
+2026-11-17 22:50:20,866 - train - INFO - time for last 36 steps: 49.99s
+2026-11-17 22:51:08,363 - train - INFO - epoch 38 step 72/183 loss 0.128452 lr 0.00007817
+2026-11-17 22:51:08,364 - train - INFO - time for last 36 steps: 47.50s
+2026-11-17 22:51:54,656 - train - INFO - epoch 38 step 108/183 loss 0.126665 lr 0.00007813
+2026-11-17 22:51:54,656 - train - INFO - time for last 36 steps: 46.29s
+2026-11-17 22:52:38,870 - train - INFO - epoch 38 step 144/183 loss 0.126464 lr 0.00007809
+2026-11-17 22:52:38,871 - train - INFO - time for last 36 steps: 44.21s
+2026-11-17 22:53:23,828 - train - INFO - epoch 38 step 180/183 loss 0.126216 lr 0.00007805
+2026-11-17 22:53:23,828 - train - INFO - time for last 36 steps: 44.96s
+2026-11-17 22:54:26,596 - train - INFO - Epoch 38 Eval -> MSE: 228.783279 | R2: -395.757690 | PLCC: 0.986225 | SRCC: 0.982562
+2026-11-17 22:55:14,712 - train - INFO - epoch 39 step 36/183 loss 0.126042 lr 0.00007800
+2026-11-17 22:55:14,712 - train - INFO - time for last 36 steps: 48.11s
+2026-11-17 22:56:02,081 - train - INFO - epoch 39 step 72/183 loss 0.125980 lr 0.00007796
+2026-11-17 22:56:02,081 - train - INFO - time for last 36 steps: 47.37s
+2026-11-17 22:56:48,101 - train - INFO - epoch 39 step 108/183 loss 0.125796 lr 0.00007791
+2026-11-17 22:56:48,101 - train - INFO - time for last 36 steps: 46.02s
+2026-11-17 22:57:32,194 - train - INFO - epoch 39 step 144/183 loss 0.125868 lr 0.00007787
+2026-11-17 22:57:32,195 - train - INFO - time for last 36 steps: 44.09s
+2026-11-17 22:58:17,665 - train - INFO - epoch 39 step 180/183 loss 0.125936 lr 0.00007783
+2026-11-17 22:58:17,666 - train - INFO - time for last 36 steps: 45.47s
+2026-11-17 22:59:20,774 - train - INFO - Epoch 39 Eval -> MSE: 252.243073 | R2: -436.441833 | PLCC: 0.987830 | SRCC: 0.986741
+2026-11-17 23:00:09,727 - train - INFO - epoch 40 step 36/183 loss 0.126610 lr 0.00007778
+2026-11-17 23:00:09,727 - train - INFO - time for last 36 steps: 48.95s
+2026-11-17 23:00:56,021 - train - INFO - epoch 40 step 72/183 loss 0.129323 lr 0.00007773
+2026-11-17 23:00:56,021 - train - INFO - time for last 36 steps: 46.29s
+2026-11-17 23:01:41,301 - train - INFO - epoch 40 step 108/183 loss 0.127274 lr 0.00007769
+2026-11-17 23:01:41,301 - train - INFO - time for last 36 steps: 45.28s
+2026-11-17 23:02:26,706 - train - INFO - epoch 40 step 144/183 loss 0.126749 lr 0.00007764
+2026-11-17 23:02:26,707 - train - INFO - time for last 36 steps: 45.41s
+2026-11-17 23:03:13,607 - train - INFO - epoch 40 step 180/183 loss 0.126206 lr 0.00007759
+2026-11-17 23:03:13,608 - train - INFO - time for last 36 steps: 46.90s
+2026-11-17 23:04:14,279 - train - INFO - Epoch 40 Eval -> MSE: 231.479080 | R2: -400.432739 | PLCC: 0.983397 | SRCC: 0.981327
+2026-11-17 23:05:00,116 - train - INFO - epoch 41 step 36/183 loss 0.125875 lr 0.00007754
+2026-11-17 23:05:00,116 - train - INFO - time for last 36 steps: 45.84s
+2026-11-17 23:05:46,254 - train - INFO - epoch 41 step 72/183 loss 0.128444 lr 0.00007749
+2026-11-17 23:05:46,255 - train - INFO - time for last 36 steps: 46.14s
+2026-11-17 23:06:32,162 - train - INFO - epoch 41 step 108/183 loss 0.127051 lr 0.00007745
+2026-11-17 23:06:32,162 - train - INFO - time for last 36 steps: 45.91s
+2026-11-17 23:07:19,009 - train - INFO - epoch 41 step 144/183 loss 0.127614 lr 0.00007740
+2026-11-17 23:07:19,010 - train - INFO - time for last 36 steps: 46.85s
+2026-11-17 23:08:03,929 - train - INFO - epoch 41 step 180/183 loss 0.132295 lr 0.00007735
+2026-11-17 23:08:03,929 - train - INFO - time for last 36 steps: 44.92s
+2026-11-17 23:09:06,897 - train - INFO - Epoch 41 Eval -> MSE: 248.096069 | R2: -429.250061 | PLCC: 0.976877 | SRCC: 0.976350
+2026-11-17 23:09:54,299 - train - INFO - epoch 42 step 36/183 loss 0.127640 lr 0.00007730
+2026-11-17 23:09:54,300 - train - INFO - time for last 36 steps: 47.40s
+2026-11-17 23:10:41,622 - train - INFO - epoch 42 step 72/183 loss 0.131651 lr 0.00007725
+2026-11-17 23:10:41,623 - train - INFO - time for last 36 steps: 47.32s
+2026-11-17 23:11:28,040 - train - INFO - epoch 42 step 108/183 loss 0.126980 lr 0.00007719
+2026-11-17 23:11:28,041 - train - INFO - time for last 36 steps: 46.42s
+2026-11-17 23:12:14,342 - train - INFO - epoch 42 step 144/183 loss 0.126222 lr 0.00007714
+2026-11-17 23:12:14,342 - train - INFO - time for last 36 steps: 46.30s
+2026-11-17 23:12:58,219 - train - INFO - epoch 42 step 180/183 loss 0.125910 lr 0.00007709
+2026-11-17 23:12:58,219 - train - INFO - time for last 36 steps: 43.88s
+2026-11-17 23:13:59,129 - train - INFO - Epoch 42 Eval -> MSE: 249.658432 | R2: -431.959503 | PLCC: 0.989375 | SRCC: 0.987304
+sota model updated
+2026-11-17 23:14:47,459 - train - INFO - epoch 43 step 36/183 loss 0.125787 lr 0.00007704
+2026-11-17 23:14:47,459 - train - INFO - time for last 36 steps: 47.36s
+2026-11-17 23:15:30,546 - train - INFO - epoch 43 step 72/183 loss 0.125819 lr 0.00007699
+2026-11-17 23:15:30,546 - train - INFO - time for last 36 steps: 43.09s
+2026-11-17 23:16:18,734 - train - INFO - epoch 43 step 108/183 loss 0.125753 lr 0.00007693
+2026-11-17 23:16:18,734 - train - INFO - time for last 36 steps: 48.19s
+2026-11-17 23:17:05,388 - train - INFO - epoch 43 step 144/183 loss 0.125677 lr 0.00007688
+2026-11-17 23:17:05,389 - train - INFO - time for last 36 steps: 46.65s
+2026-11-17 23:17:50,487 - train - INFO - epoch 43 step 180/183 loss 0.125662 lr 0.00007683
+2026-11-17 23:17:50,488 - train - INFO - time for last 36 steps: 45.10s
+2026-11-17 23:18:52,511 - train - INFO - Epoch 43 Eval -> MSE: 250.605576 | R2: -433.602081 | PLCC: 0.990296 | SRCC: 0.987714
+sota model updated
+2026-11-17 23:19:42,883 - train - INFO - epoch 44 step 36/183 loss 0.125621 lr 0.00007677
+2026-11-17 23:19:42,884 - train - INFO - time for last 36 steps: 49.64s
+2026-11-17 23:20:27,929 - train - INFO - epoch 44 step 72/183 loss 0.125650 lr 0.00007671
+2026-11-17 23:20:27,930 - train - INFO - time for last 36 steps: 45.05s
+2026-11-17 23:21:14,308 - train - INFO - epoch 44 step 108/183 loss 0.125797 lr 0.00007666
+2026-11-17 23:21:14,309 - train - INFO - time for last 36 steps: 46.38s
+2026-11-17 23:21:59,445 - train - INFO - epoch 44 step 144/183 loss 0.130448 lr 0.00007660
+2026-11-17 23:21:59,446 - train - INFO - time for last 36 steps: 45.14s
+2026-11-17 23:22:45,908 - train - INFO - epoch 44 step 180/183 loss 0.128631 lr 0.00007655
+2026-11-17 23:22:45,909 - train - INFO - time for last 36 steps: 46.46s
+2026-11-17 23:23:46,454 - train - INFO - Epoch 44 Eval -> MSE: 237.217773 | R2: -410.384857 | PLCC: 0.977476 | SRCC: 0.972165
+2026-11-17 23:24:31,839 - train - INFO - epoch 45 step 36/183 loss 0.126885 lr 0.00007649
+2026-11-17 23:24:31,839 - train - INFO - time for last 36 steps: 45.38s
+2026-11-17 23:25:18,292 - train - INFO - epoch 45 step 72/183 loss 0.126351 lr 0.00007643
+2026-11-17 23:25:18,292 - train - INFO - time for last 36 steps: 46.45s
+2026-11-17 23:26:06,133 - train - INFO - epoch 45 step 108/183 loss 0.126550 lr 0.00007637
+2026-11-17 23:26:06,134 - train - INFO - time for last 36 steps: 47.84s
+2026-11-17 23:26:54,663 - train - INFO - epoch 45 step 144/183 loss 0.126048 lr 0.00007632
+2026-11-17 23:26:54,664 - train - INFO - time for last 36 steps: 48.53s
+2026-11-17 23:27:39,558 - train - INFO - epoch 45 step 180/183 loss 0.125919 lr 0.00007626
+2026-11-17 23:27:39,559 - train - INFO - time for last 36 steps: 44.90s
+2026-11-17 23:28:39,624 - train - INFO - Epoch 45 Eval -> MSE: 252.436829 | R2: -436.777832 | PLCC: 0.986568 | SRCC: 0.985529
+2026-11-17 23:29:27,653 - train - INFO - epoch 46 step 36/183 loss 0.126237 lr 0.00007620
+2026-11-17 23:29:27,654 - train - INFO - time for last 36 steps: 48.03s
+2026-11-17 23:30:14,895 - train - INFO - epoch 46 step 72/183 loss 0.126034 lr 0.00007614
+2026-11-17 23:30:14,896 - train - INFO - time for last 36 steps: 47.24s
+2026-11-17 23:30:59,187 - train - INFO - epoch 46 step 108/183 loss 0.130520 lr 0.00007608
+2026-11-17 23:30:59,188 - train - INFO - time for last 36 steps: 44.29s
+2026-11-17 23:31:43,678 - train - INFO - epoch 46 step 144/183 loss 0.128856 lr 0.00007602
+2026-11-17 23:31:43,679 - train - INFO - time for last 36 steps: 44.49s
+2026-11-17 23:32:29,323 - train - INFO - epoch 46 step 180/183 loss 0.127800 lr 0.00007596
+2026-11-17 23:32:29,323 - train - INFO - time for last 36 steps: 45.64s
+2026-11-17 23:33:29,831 - train - INFO - Epoch 46 Eval -> MSE: 245.542618 | R2: -424.821838 | PLCC: 0.972758 | SRCC: 0.976169
+2026-11-17 23:34:18,597 - train - INFO - epoch 47 step 36/183 loss 0.129387 lr 0.00007589
+2026-11-17 23:34:18,598 - train - INFO - time for last 36 steps: 48.77s
+2026-11-17 23:35:05,447 - train - INFO - epoch 47 step 72/183 loss 0.132569 lr 0.00007583
+2026-11-17 23:35:05,448 - train - INFO - time for last 36 steps: 46.85s
+2026-11-17 23:35:49,674 - train - INFO - epoch 47 step 108/183 loss 0.127988 lr 0.00007577
+2026-11-17 23:35:49,674 - train - INFO - time for last 36 steps: 44.23s
+2026-11-17 23:36:38,401 - train - INFO - epoch 47 step 144/183 loss 0.126440 lr 0.00007571
+2026-11-17 23:36:38,402 - train - INFO - time for last 36 steps: 48.73s
+2026-11-17 23:37:23,035 - train - INFO - epoch 47 step 180/183 loss 0.125988 lr 0.00007565
+2026-11-17 23:37:23,035 - train - INFO - time for last 36 steps: 44.63s
+2026-11-17 23:38:24,432 - train - INFO - Epoch 47 Eval -> MSE: 242.004257 | R2: -418.685608 | PLCC: 0.988319 | SRCC: 0.986910
+2026-11-17 23:39:12,006 - train - INFO - epoch 48 step 36/183 loss 0.126238 lr 0.00007558
+2026-11-17 23:39:12,006 - train - INFO - time for last 36 steps: 47.57s
+2026-11-17 23:39:58,353 - train - INFO - epoch 48 step 72/183 loss 0.125955 lr 0.00007552
+2026-11-17 23:39:58,354 - train - INFO - time for last 36 steps: 46.35s
+2026-11-17 23:40:45,003 - train - INFO - epoch 48 step 108/183 loss 0.126889 lr 0.00007545
+2026-11-17 23:40:45,003 - train - INFO - time for last 36 steps: 46.65s
+2026-11-17 23:41:30,426 - train - INFO - epoch 48 step 144/183 loss 0.128096 lr 0.00007539
+2026-11-17 23:41:30,426 - train - INFO - time for last 36 steps: 45.42s
+2026-11-17 23:42:14,064 - train - INFO - epoch 48 step 180/183 loss 0.126472 lr 0.00007533
+2026-11-17 23:42:14,064 - train - INFO - time for last 36 steps: 43.64s
+2026-11-17 23:43:17,910 - train - INFO - Epoch 48 Eval -> MSE: 245.806152 | R2: -425.278900 | PLCC: 0.987428 | SRCC: 0.984518
+2026-11-17 23:44:07,530 - train - INFO - epoch 49 step 36/183 loss 0.125813 lr 0.00007526
+2026-11-17 23:44:07,531 - train - INFO - time for last 36 steps: 49.62s
+2026-11-17 23:44:58,195 - train - INFO - epoch 49 step 72/183 loss 0.126823 lr 0.00007519
+2026-11-17 23:44:58,196 - train - INFO - time for last 36 steps: 50.66s
+2026-11-17 23:45:43,078 - train - INFO - epoch 49 step 108/183 loss 0.126815 lr 0.00007512
+2026-11-17 23:45:43,078 - train - INFO - time for last 36 steps: 44.88s
+2026-11-17 23:46:28,216 - train - INFO - epoch 49 step 144/183 loss 0.125748 lr 0.00007506
+2026-11-17 23:46:28,217 - train - INFO - time for last 36 steps: 45.14s
+2026-11-17 23:47:13,087 - train - INFO - epoch 49 step 180/183 loss 0.125787 lr 0.00007499
+2026-11-17 23:47:13,088 - train - INFO - time for last 36 steps: 44.87s
+2026-11-17 23:48:12,439 - train - INFO - Epoch 49 Eval -> MSE: 248.763062 | R2: -430.406769 | PLCC: 0.987862 | SRCC: 0.985290
+2026-11-17 23:48:59,434 - train - INFO - epoch 50 step 36/183 loss 0.125635 lr 0.00007492
+2026-11-17 23:48:59,434 - train - INFO - time for last 36 steps: 46.99s
+2026-11-17 23:49:44,946 - train - INFO - epoch 50 step 72/183 loss 0.125714 lr 0.00007485
+2026-11-17 23:49:44,946 - train - INFO - time for last 36 steps: 45.51s
+2026-11-17 23:50:29,981 - train - INFO - epoch 50 step 108/183 loss 0.126043 lr 0.00007479
+2026-11-17 23:50:29,981 - train - INFO - time for last 36 steps: 45.03s
+2026-11-17 23:51:14,475 - train - INFO - epoch 50 step 144/183 loss 0.127042 lr 0.00007472
+2026-11-17 23:51:14,476 - train - INFO - time for last 36 steps: 44.49s
+2026-11-17 23:52:02,680 - train - INFO - epoch 50 step 180/183 loss 0.126714 lr 0.00007465
+2026-11-17 23:52:02,681 - train - INFO - time for last 36 steps: 48.21s
+2026-11-17 23:53:04,817 - train - INFO - Epoch 50 Eval -> MSE: 255.149521 | R2: -441.482208 | PLCC: 0.986622 | SRCC: 0.984562
+2026-11-17 23:53:52,104 - train - INFO - epoch 51 step 36/183 loss 0.126088 lr 0.00007457
+2026-11-17 23:53:52,105 - train - INFO - time for last 36 steps: 47.29s
+2026-11-17 23:54:38,185 - train - INFO - epoch 51 step 72/183 loss 0.125839 lr 0.00007450
+2026-11-17 23:54:38,185 - train - INFO - time for last 36 steps: 46.08s
+2026-11-17 23:55:25,357 - train - INFO - epoch 51 step 108/183 loss 0.126205 lr 0.00007444
+2026-11-17 23:55:25,358 - train - INFO - time for last 36 steps: 47.17s
+2026-11-17 23:56:12,496 - train - INFO - epoch 51 step 144/183 loss 0.126868 lr 0.00007437
+2026-11-17 23:56:12,497 - train - INFO - time for last 36 steps: 47.14s
+2026-11-17 23:56:58,320 - train - INFO - epoch 51 step 180/183 loss 0.130075 lr 0.00007429
+2026-11-17 23:56:58,320 - train - INFO - time for last 36 steps: 45.82s
+2026-11-17 23:58:00,101 - train - INFO - Epoch 51 Eval -> MSE: 251.220047 | R2: -434.667694 | PLCC: 0.978481 | SRCC: 0.976104
+2026-11-17 23:58:45,845 - train - INFO - epoch 52 step 36/183 loss 0.126854 lr 0.00007422
+2026-11-17 23:58:45,845 - train - INFO - time for last 36 steps: 45.74s
+2026-11-17 23:59:32,829 - train - INFO - epoch 52 step 72/183 loss 0.127554 lr 0.00007415
+2026-11-17 23:59:32,830 - train - INFO - time for last 36 steps: 46.98s
+2026-11-18 00:00:17,657 - train - INFO - epoch 52 step 108/183 loss 0.127700 lr 0.00007407
+2026-11-18 00:00:17,657 - train - INFO - time for last 36 steps: 44.83s
+2026-11-18 00:01:04,511 - train - INFO - epoch 52 step 144/183 loss 0.128883 lr 0.00007400
+2026-11-18 00:01:04,512 - train - INFO - time for last 36 steps: 46.85s
+2026-11-18 00:01:51,703 - train - INFO - epoch 52 step 180/183 loss 0.126511 lr 0.00007393
+2026-11-18 00:01:51,703 - train - INFO - time for last 36 steps: 47.19s
+2026-11-18 00:02:54,234 - train - INFO - Epoch 52 Eval -> MSE: 267.388458 | R2: -462.707092 | PLCC: 0.985538 | SRCC: 0.984236
+2026-11-18 00:03:41,886 - train - INFO - epoch 53 step 36/183 loss 0.126139 lr 0.00007385
+2026-11-18 00:03:41,887 - train - INFO - time for last 36 steps: 47.65s
+2026-11-18 00:04:30,975 - train - INFO - epoch 53 step 72/183 loss 0.125807 lr 0.00007378
+2026-11-18 00:04:30,976 - train - INFO - time for last 36 steps: 49.09s
+2026-11-18 00:05:17,807 - train - INFO - epoch 53 step 108/183 loss 0.125885 lr 0.00007370
+2026-11-18 00:05:17,807 - train - INFO - time for last 36 steps: 46.83s
+2026-11-18 00:06:02,129 - train - INFO - epoch 53 step 144/183 loss 0.125844 lr 0.00007363
+2026-11-18 00:06:02,129 - train - INFO - time for last 36 steps: 44.32s
+2026-11-18 00:06:45,840 - train - INFO - epoch 53 step 180/183 loss 0.125625 lr 0.00007356
+2026-11-18 00:06:45,840 - train - INFO - time for last 36 steps: 43.71s
+2026-11-18 00:07:45,846 - train - INFO - Epoch 53 Eval -> MSE: 254.984726 | R2: -441.196411 | PLCC: 0.989448 | SRCC: 0.987334
+2026-11-18 00:08:34,733 - train - INFO - epoch 54 step 36/183 loss 0.125502 lr 0.00007347
+2026-11-18 00:08:34,733 - train - INFO - time for last 36 steps: 48.89s
+2026-11-18 00:09:21,585 - train - INFO - epoch 54 step 72/183 loss 0.125554 lr 0.00007340
+2026-11-18 00:09:21,586 - train - INFO - time for last 36 steps: 46.85s
+2026-11-18 00:10:08,553 - train - INFO - epoch 54 step 108/183 loss 0.125561 lr 0.00007332
+2026-11-18 00:10:08,553 - train - INFO - time for last 36 steps: 46.97s
+2026-11-18 00:10:54,482 - train - INFO - epoch 54 step 144/183 loss 0.126718 lr 0.00007325
+2026-11-18 00:10:54,483 - train - INFO - time for last 36 steps: 45.93s
+2026-11-18 00:11:40,341 - train - INFO - epoch 54 step 180/183 loss 0.128190 lr 0.00007317
+2026-11-18 00:11:40,342 - train - INFO - time for last 36 steps: 45.86s
+2026-11-18 00:12:40,384 - train - INFO - Epoch 54 Eval -> MSE: 263.784729 | R2: -456.457458 | PLCC: 0.983028 | SRCC: 0.980293
+2026-11-18 00:13:31,060 - train - INFO - epoch 55 step 36/183 loss 0.126325 lr 0.00007309
+2026-11-18 00:13:31,061 - train - INFO - time for last 36 steps: 50.68s
+2026-11-18 00:14:14,582 - train - INFO - epoch 55 step 72/183 loss 0.126707 lr 0.00007301
+2026-11-18 00:14:14,582 - train - INFO - time for last 36 steps: 43.52s
+2026-11-18 00:15:01,760 - train - INFO - epoch 55 step 108/183 loss 0.126100 lr 0.00007293
+2026-11-18 00:15:01,761 - train - INFO - time for last 36 steps: 47.18s
+2026-11-18 00:15:45,102 - train - INFO - epoch 55 step 144/183 loss 0.126639 lr 0.00007285
+2026-11-18 00:15:45,102 - train - INFO - time for last 36 steps: 43.34s
+2026-11-18 00:16:30,110 - train - INFO - epoch 55 step 180/183 loss 0.125837 lr 0.00007277
+2026-11-18 00:16:30,111 - train - INFO - time for last 36 steps: 45.01s
+2026-11-18 00:17:30,138 - train - INFO - Epoch 55 Eval -> MSE: 267.972229 | R2: -463.719452 | PLCC: 0.989380 | SRCC: 0.986962
+2026-11-18 00:18:17,521 - train - INFO - epoch 56 step 36/183 loss 0.125707 lr 0.00007269
+2026-11-18 00:18:17,522 - train - INFO - time for last 36 steps: 47.38s
+2026-11-18 00:19:08,096 - train - INFO - epoch 56 step 72/183 loss 0.125602 lr 0.00007261
+2026-11-18 00:19:08,096 - train - INFO - time for last 36 steps: 50.57s
+2026-11-18 00:19:56,137 - train - INFO - epoch 56 step 108/183 loss 0.125703 lr 0.00007253
+2026-11-18 00:19:56,137 - train - INFO - time for last 36 steps: 48.04s
+2026-11-18 00:20:43,336 - train - INFO - epoch 56 step 144/183 loss 0.126756 lr 0.00007245
+2026-11-18 00:20:43,337 - train - INFO - time for last 36 steps: 47.20s
+2026-11-18 00:21:24,747 - train - INFO - epoch 56 step 180/183 loss 0.128243 lr 0.00007237
+2026-11-18 00:21:24,748 - train - INFO - time for last 36 steps: 41.41s
+2026-11-18 00:22:25,838 - train - INFO - Epoch 56 Eval -> MSE: 276.886414 | R2: -479.178497 | PLCC: 0.981458 | SRCC: 0.981294
+2026-11-18 00:23:14,024 - train - INFO - epoch 57 step 36/183 loss 0.126312 lr 0.00007228
+2026-11-18 00:23:14,025 - train - INFO - time for last 36 steps: 48.19s
+2026-11-18 00:24:00,809 - train - INFO - epoch 57 step 72/183 loss 0.125966 lr 0.00007220
+2026-11-18 00:24:00,809 - train - INFO - time for last 36 steps: 46.78s
+2026-11-18 00:24:47,569 - train - INFO - epoch 57 step 108/183 loss 0.127528 lr 0.00007212
+2026-11-18 00:24:47,569 - train - INFO - time for last 36 steps: 46.76s
+2026-11-18 00:25:32,198 - train - INFO - epoch 57 step 144/183 loss 0.127494 lr 0.00007204
+2026-11-18 00:25:32,198 - train - INFO - time for last 36 steps: 44.63s
+2026-11-18 00:26:16,059 - train - INFO - epoch 57 step 180/183 loss 0.127830 lr 0.00007195
+2026-11-18 00:26:16,059 - train - INFO - time for last 36 steps: 43.86s
+2026-11-18 00:27:16,980 - train - INFO - Epoch 57 Eval -> MSE: 264.538849 | R2: -457.765259 | PLCC: 0.981330 | SRCC: 0.980313
+2026-11-18 00:28:04,233 - train - INFO - epoch 58 step 36/183 loss 0.126348 lr 0.00007186
+2026-11-18 00:28:04,234 - train - INFO - time for last 36 steps: 47.25s
+2026-11-18 00:28:50,745 - train - INFO - epoch 58 step 72/183 loss 0.126416 lr 0.00007178
+2026-11-18 00:28:50,746 - train - INFO - time for last 36 steps: 46.51s
+2026-11-18 00:29:38,954 - train - INFO - epoch 58 step 108/183 loss 0.125905 lr 0.00007170
+2026-11-18 00:29:38,955 - train - INFO - time for last 36 steps: 48.21s
+2026-11-18 00:30:22,589 - train - INFO - epoch 58 step 144/183 loss 0.125841 lr 0.00007161
+2026-11-18 00:30:22,589 - train - INFO - time for last 36 steps: 43.63s
+2026-11-18 00:31:10,796 - train - INFO - epoch 58 step 180/183 loss 0.125842 lr 0.00007153
+2026-11-18 00:31:10,797 - train - INFO - time for last 36 steps: 48.21s
+2026-11-18 00:32:12,346 - train - INFO - Epoch 58 Eval -> MSE: 263.411438 | R2: -455.810089 | PLCC: 0.983782 | SRCC: 0.982868
+2026-11-18 00:32:59,159 - train - INFO - epoch 59 step 36/183 loss 0.125889 lr 0.00007144
+2026-11-18 00:32:59,160 - train - INFO - time for last 36 steps: 46.81s
+2026-11-18 00:33:45,676 - train - INFO - epoch 59 step 72/183 loss 0.125734 lr 0.00007135
+2026-11-18 00:33:45,677 - train - INFO - time for last 36 steps: 46.52s
+2026-11-18 00:34:30,372 - train - INFO - epoch 59 step 108/183 loss 0.125733 lr 0.00007127
+2026-11-18 00:34:30,373 - train - INFO - time for last 36 steps: 44.70s
+2026-11-18 00:35:11,768 - train - INFO - epoch 59 step 144/183 loss 0.125840 lr 0.00007118
+2026-11-18 00:35:11,769 - train - INFO - time for last 36 steps: 41.40s
+2026-11-18 00:35:57,775 - train - INFO - epoch 59 step 180/183 loss 0.125854 lr 0.00007110
+2026-11-18 00:35:57,775 - train - INFO - time for last 36 steps: 46.01s
+2026-11-18 00:37:00,945 - train - INFO - Epoch 59 Eval -> MSE: 248.987411 | R2: -430.795837 | PLCC: 0.990723 | SRCC: 0.989007
+sota model updated
+2026-11-18 00:37:50,552 - train - INFO - epoch 60 step 36/183 loss 0.126394 lr 0.00007100
+2026-11-18 00:37:50,552 - train - INFO - time for last 36 steps: 48.74s
+2026-11-18 00:38:37,436 - train - INFO - epoch 60 step 72/183 loss 0.126722 lr 0.00007091
+2026-11-18 00:38:37,436 - train - INFO - time for last 36 steps: 46.88s
+2026-11-18 00:39:20,881 - train - INFO - epoch 60 step 108/183 loss 0.126538 lr 0.00007083
+2026-11-18 00:39:20,881 - train - INFO - time for last 36 steps: 43.45s
+2026-11-18 00:40:10,973 - train - INFO - epoch 60 step 144/183 loss 0.126233 lr 0.00007074
+2026-11-18 00:40:10,973 - train - INFO - time for last 36 steps: 50.09s
+2026-11-18 00:40:55,709 - train - INFO - epoch 60 step 180/183 loss 0.126377 lr 0.00007065
+2026-11-18 00:40:55,709 - train - INFO - time for last 36 steps: 44.74s
+2026-11-18 00:41:56,981 - train - INFO - Epoch 60 Eval -> MSE: 275.353485 | R2: -476.520050 | PLCC: 0.984344 | SRCC: 0.984005
+2026-11-18 00:42:42,949 - train - INFO - epoch 61 step 36/183 loss 0.126940 lr 0.00007056
+2026-11-18 00:42:42,950 - train - INFO - time for last 36 steps: 45.97s
+2026-11-18 00:43:27,308 - train - INFO - epoch 61 step 72/183 loss 0.126084 lr 0.00007047
+2026-11-18 00:43:27,308 - train - INFO - time for last 36 steps: 44.36s
+2026-11-18 00:44:13,786 - train - INFO - epoch 61 step 108/183 loss 0.125638 lr 0.00007038
+2026-11-18 00:44:13,786 - train - INFO - time for last 36 steps: 46.48s
+2026-11-18 00:45:01,684 - train - INFO - epoch 61 step 144/183 loss 0.125899 lr 0.00007029
+2026-11-18 00:45:01,685 - train - INFO - time for last 36 steps: 47.90s
+2026-11-18 00:45:47,410 - train - INFO - epoch 61 step 180/183 loss 0.128727 lr 0.00007020
+2026-11-18 00:45:47,410 - train - INFO - time for last 36 steps: 45.73s
+2026-11-18 00:46:49,359 - train - INFO - Epoch 61 Eval -> MSE: 248.125092 | R2: -429.300415 | PLCC: 0.975724 | SRCC: 0.971909
+2026-11-18 00:47:36,167 - train - INFO - epoch 62 step 36/183 loss 0.126981 lr 0.00007010
+2026-11-18 00:47:36,168 - train - INFO - time for last 36 steps: 46.81s
+2026-11-18 00:48:20,394 - train - INFO - epoch 62 step 72/183 loss 0.126673 lr 0.00007001
+2026-11-18 00:48:20,395 - train - INFO - time for last 36 steps: 44.23s
+2026-11-18 00:49:07,543 - train - INFO - epoch 62 step 108/183 loss 0.127303 lr 0.00006992
+2026-11-18 00:49:07,543 - train - INFO - time for last 36 steps: 47.15s
+2026-11-18 00:49:54,180 - train - INFO - epoch 62 step 144/183 loss 0.127219 lr 0.00006983
+2026-11-18 00:49:54,180 - train - INFO - time for last 36 steps: 46.64s
+2026-11-18 00:50:38,441 - train - INFO - epoch 62 step 180/183 loss 0.128066 lr 0.00006974
+2026-11-18 00:50:38,442 - train - INFO - time for last 36 steps: 44.26s
+2026-11-18 00:51:40,244 - train - INFO - Epoch 62 Eval -> MSE: 242.435181 | R2: -419.432922 | PLCC: 0.985332 | SRCC: 0.982355
+2026-11-18 00:52:28,728 - train - INFO - epoch 63 step 36/183 loss 0.125718 lr 0.00006964
+2026-11-18 00:52:28,728 - train - INFO - time for last 36 steps: 48.48s
+2026-11-18 00:53:13,653 - train - INFO - epoch 63 step 72/183 loss 0.125665 lr 0.00006954
+2026-11-18 00:53:13,653 - train - INFO - time for last 36 steps: 44.93s
+2026-11-18 00:53:57,231 - train - INFO - epoch 63 step 108/183 loss 0.125530 lr 0.00006945
+2026-11-18 00:53:57,232 - train - INFO - time for last 36 steps: 43.58s
+2026-11-18 00:54:43,951 - train - INFO - epoch 63 step 144/183 loss 0.126738 lr 0.00006936
+2026-11-18 00:54:43,951 - train - INFO - time for last 36 steps: 46.72s
+2026-11-18 00:55:30,868 - train - INFO - epoch 63 step 180/183 loss 0.125503 lr 0.00006926
+2026-11-18 00:55:30,869 - train - INFO - time for last 36 steps: 46.92s
+2026-11-18 00:56:34,694 - train - INFO - Epoch 63 Eval -> MSE: 258.428741 | R2: -447.169037 | PLCC: 0.990160 | SRCC: 0.988178
+2026-11-18 00:57:22,129 - train - INFO - epoch 64 step 36/183 loss 0.125401 lr 0.00006916
+2026-11-18 00:57:22,129 - train - INFO - time for last 36 steps: 47.43s
+2026-11-18 00:58:09,393 - train - INFO - epoch 64 step 72/183 loss 0.125404 lr 0.00006907
+2026-11-18 00:58:09,393 - train - INFO - time for last 36 steps: 47.26s
+2026-11-18 00:58:56,331 - train - INFO - epoch 64 step 108/183 loss 0.126359 lr 0.00006897
+2026-11-18 00:58:56,331 - train - INFO - time for last 36 steps: 46.94s
+2026-11-18 00:59:40,100 - train - INFO - epoch 64 step 144/183 loss 0.129030 lr 0.00006888
+2026-11-18 00:59:40,101 - train - INFO - time for last 36 steps: 43.77s
+2026-11-18 01:00:27,322 - train - INFO - epoch 64 step 180/183 loss 0.129230 lr 0.00006878
+2026-11-18 01:00:27,322 - train - INFO - time for last 36 steps: 47.22s
+2026-11-18 01:01:27,503 - train - INFO - Epoch 64 Eval -> MSE: 273.048523 | R2: -472.522797 | PLCC: 0.976236 | SRCC: 0.967852
+2026-11-18 01:02:13,417 - train - INFO - epoch 65 step 36/183 loss 0.126431 lr 0.00006868
+2026-11-18 01:02:13,417 - train - INFO - time for last 36 steps: 45.91s
+2026-11-18 01:02:59,226 - train - INFO - epoch 65 step 72/183 loss 0.125826 lr 0.00006858
+2026-11-18 01:02:59,227 - train - INFO - time for last 36 steps: 45.81s
+2026-11-18 01:03:46,565 - train - INFO - epoch 65 step 108/183 loss 0.126052 lr 0.00006849
+2026-11-18 01:03:46,565 - train - INFO - time for last 36 steps: 47.34s
+2026-11-18 01:04:34,075 - train - INFO - epoch 65 step 144/183 loss 0.125905 lr 0.00006839
+2026-11-18 01:04:34,076 - train - INFO - time for last 36 steps: 47.51s
+2026-11-18 01:05:19,578 - train - INFO - epoch 65 step 180/183 loss 0.126606 lr 0.00006830
+2026-11-18 01:05:19,579 - train - INFO - time for last 36 steps: 45.50s
+2026-11-18 01:06:21,355 - train - INFO - Epoch 65 Eval -> MSE: 271.355682 | R2: -469.587036 | PLCC: 0.986999 | SRCC: 0.982799
+2026-11-18 01:07:08,476 - train - INFO - epoch 66 step 36/183 loss 0.125862 lr 0.00006819
+2026-11-18 01:07:08,476 - train - INFO - time for last 36 steps: 47.12s
+2026-11-18 01:07:54,644 - train - INFO - epoch 66 step 72/183 loss 0.125747 lr 0.00006809
+2026-11-18 01:07:54,644 - train - INFO - time for last 36 steps: 46.17s
+2026-11-18 01:08:40,667 - train - INFO - epoch 66 step 108/183 loss 0.125475 lr 0.00006799
+2026-11-18 01:08:40,668 - train - INFO - time for last 36 steps: 46.02s
+2026-11-18 01:09:27,261 - train - INFO - epoch 66 step 144/183 loss 0.125406 lr 0.00006790
+2026-11-18 01:09:27,262 - train - INFO - time for last 36 steps: 46.59s
+2026-11-18 01:10:12,134 - train - INFO - epoch 66 step 180/183 loss 0.125489 lr 0.00006780
+2026-11-18 01:10:12,135 - train - INFO - time for last 36 steps: 44.87s
+2026-11-18 01:11:12,204 - train - INFO - Epoch 66 Eval -> MSE: 259.136261 | R2: -448.396027 | PLCC: 0.989380 | SRCC: 0.985819
+2026-11-18 01:12:01,157 - train - INFO - epoch 67 step 36/183 loss 0.125881 lr 0.00006769
+2026-11-18 01:12:01,158 - train - INFO - time for last 36 steps: 48.95s
+2026-11-18 01:12:49,023 - train - INFO - epoch 67 step 72/183 loss 0.125406 lr 0.00006759
+2026-11-18 01:12:49,024 - train - INFO - time for last 36 steps: 47.87s
+2026-11-18 01:13:35,822 - train - INFO - epoch 67 step 108/183 loss 0.125531 lr 0.00006749
+2026-11-18 01:13:35,822 - train - INFO - time for last 36 steps: 46.80s
+2026-11-18 01:14:21,241 - train - INFO - epoch 67 step 144/183 loss 0.125505 lr 0.00006739
+2026-11-18 01:14:21,241 - train - INFO - time for last 36 steps: 45.42s
+2026-11-18 01:15:08,382 - train - INFO - epoch 67 step 180/183 loss 0.125451 lr 0.00006729
+2026-11-18 01:15:08,383 - train - INFO - time for last 36 steps: 47.14s
+2026-11-18 01:16:07,441 - train - INFO - Epoch 67 Eval -> MSE: 257.981110 | R2: -446.392792 | PLCC: 0.987018 | SRCC: 0.983886
+2026-11-18 01:16:55,220 - train - INFO - epoch 68 step 36/183 loss 0.125495 lr 0.00006718
+2026-11-18 01:16:55,220 - train - INFO - time for last 36 steps: 47.78s
+2026-11-18 01:17:39,831 - train - INFO - epoch 68 step 72/183 loss 0.125533 lr 0.00006708
+2026-11-18 01:17:39,832 - train - INFO - time for last 36 steps: 44.61s
+2026-11-18 01:18:26,459 - train - INFO - epoch 68 step 108/183 loss 0.125522 lr 0.00006698
+2026-11-18 01:18:26,459 - train - INFO - time for last 36 steps: 46.63s
+2026-11-18 01:19:11,134 - train - INFO - epoch 68 step 144/183 loss 0.125549 lr 0.00006688
+2026-11-18 01:19:11,135 - train - INFO - time for last 36 steps: 44.68s
+2026-11-18 01:19:54,497 - train - INFO - epoch 68 step 180/183 loss 0.125753 lr 0.00006678
+2026-11-18 01:19:54,498 - train - INFO - time for last 36 steps: 43.36s
+2026-11-18 01:20:58,117 - train - INFO - Epoch 68 Eval -> MSE: 285.982025 | R2: -494.952148 | PLCC: 0.968259 | SRCC: 0.975170
+2026-11-18 01:21:46,205 - train - INFO - epoch 69 step 36/183 loss 0.127957 lr 0.00006667
+2026-11-18 01:21:46,205 - train - INFO - time for last 36 steps: 48.09s
+2026-11-18 01:22:33,986 - train - INFO - epoch 69 step 72/183 loss 0.128152 lr 0.00006656
+2026-11-18 01:22:33,987 - train - INFO - time for last 36 steps: 47.78s
+2026-11-18 01:23:19,761 - train - INFO - epoch 69 step 108/183 loss 0.126490 lr 0.00006646
+2026-11-18 01:23:19,761 - train - INFO - time for last 36 steps: 45.77s
+2026-11-18 01:24:05,138 - train - INFO - epoch 69 step 144/183 loss 0.126897 lr 0.00006636
+2026-11-18 01:24:05,139 - train - INFO - time for last 36 steps: 45.38s
+2026-11-18 01:24:49,800 - train - INFO - epoch 69 step 180/183 loss 0.126610 lr 0.00006625
+2026-11-18 01:24:49,800 - train - INFO - time for last 36 steps: 44.66s
+2026-11-18 01:25:52,218 - train - INFO - Epoch 69 Eval -> MSE: 257.237213 | R2: -445.102722 | PLCC: 0.969341 | SRCC: 0.966255
+2026-11-18 01:26:40,062 - train - INFO - epoch 70 step 36/183 loss 0.130102 lr 0.00006614
+2026-11-18 01:26:40,062 - train - INFO - time for last 36 steps: 47.84s
+2026-11-18 01:27:23,492 - train - INFO - epoch 70 step 72/183 loss 0.127519 lr 0.00006604
+2026-11-18 01:27:23,492 - train - INFO - time for last 36 steps: 43.43s
+2026-11-18 01:28:10,642 - train - INFO - epoch 70 step 108/183 loss 0.126536 lr 0.00006593
+2026-11-18 01:28:10,642 - train - INFO - time for last 36 steps: 47.15s
+2026-11-18 01:28:54,939 - train - INFO - epoch 70 step 144/183 loss 0.126029 lr 0.00006583
+2026-11-18 01:28:54,939 - train - INFO - time for last 36 steps: 44.30s
+2026-11-18 01:29:40,368 - train - INFO - epoch 70 step 180/183 loss 0.125651 lr 0.00006572
+2026-11-18 01:29:40,369 - train - INFO - time for last 36 steps: 45.43s
+2026-11-18 01:30:43,442 - train - INFO - Epoch 70 Eval -> MSE: 264.588715 | R2: -457.851746 | PLCC: 0.987724 | SRCC: 0.985644
+2026-11-18 01:31:30,564 - train - INFO - epoch 71 step 36/183 loss 0.125491 lr 0.00006561
+2026-11-18 01:31:30,565 - train - INFO - time for last 36 steps: 47.12s
+2026-11-18 01:32:17,925 - train - INFO - epoch 71 step 72/183 loss 0.125501 lr 0.00006550
+2026-11-18 01:32:17,925 - train - INFO - time for last 36 steps: 47.36s
+2026-11-18 01:33:03,254 - train - INFO - epoch 71 step 108/183 loss 0.125549 lr 0.00006540
+2026-11-18 01:33:03,255 - train - INFO - time for last 36 steps: 45.33s
+2026-11-18 01:33:50,004 - train - INFO - epoch 71 step 144/183 loss 0.125454 lr 0.00006529
+2026-11-18 01:33:50,005 - train - INFO - time for last 36 steps: 46.75s
+2026-11-18 01:34:36,078 - train - INFO - epoch 71 step 180/183 loss 0.125440 lr 0.00006518
+2026-11-18 01:34:36,079 - train - INFO - time for last 36 steps: 46.07s
+2026-11-18 01:35:37,296 - train - INFO - Epoch 71 Eval -> MSE: 260.950104 | R2: -451.541656 | PLCC: 0.990428 | SRCC: 0.987816
+2026-11-18 01:36:23,047 - train - INFO - epoch 72 step 36/183 loss 0.125400 lr 0.00006507
+2026-11-18 01:36:23,047 - train - INFO - time for last 36 steps: 45.75s
+2026-11-18 01:37:10,372 - train - INFO - epoch 72 step 72/183 loss 0.125393 lr 0.00006496
+2026-11-18 01:37:10,372 - train - INFO - time for last 36 steps: 47.33s
+2026-11-18 01:37:53,891 - train - INFO - epoch 72 step 108/183 loss 0.125412 lr 0.00006485
+2026-11-18 01:37:53,892 - train - INFO - time for last 36 steps: 43.52s
+2026-11-18 01:38:40,587 - train - INFO - epoch 72 step 144/183 loss 0.125400 lr 0.00006475
+2026-11-18 01:38:40,588 - train - INFO - time for last 36 steps: 46.70s
+2026-11-18 01:39:27,089 - train - INFO - epoch 72 step 180/183 loss 0.125335 lr 0.00006464
+2026-11-18 01:39:27,090 - train - INFO - time for last 36 steps: 46.50s
+2026-11-18 01:40:30,305 - train - INFO - Epoch 72 Eval -> MSE: 258.533997 | R2: -447.351624 | PLCC: 0.991360 | SRCC: 0.987415
+sota model updated
+2026-11-18 01:41:16,957 - train - INFO - epoch 73 step 36/183 loss 0.125375 lr 0.00006452
+2026-11-18 01:41:16,958 - train - INFO - time for last 36 steps: 45.63s
+2026-11-18 01:42:07,199 - train - INFO - epoch 73 step 72/183 loss 0.125403 lr 0.00006441
+2026-11-18 01:42:07,200 - train - INFO - time for last 36 steps: 50.24s
+2026-11-18 01:42:50,502 - train - INFO - epoch 73 step 108/183 loss 0.126701 lr 0.00006430
+2026-11-18 01:42:50,502 - train - INFO - time for last 36 steps: 43.30s
+2026-11-18 01:43:38,531 - train - INFO - epoch 73 step 144/183 loss 0.126317 lr 0.00006419
+2026-11-18 01:43:38,532 - train - INFO - time for last 36 steps: 48.03s
+2026-11-18 01:44:23,185 - train - INFO - epoch 73 step 180/183 loss 0.125584 lr 0.00006408
+2026-11-18 01:44:23,186 - train - INFO - time for last 36 steps: 44.65s
+2026-11-18 01:45:23,586 - train - INFO - Epoch 73 Eval -> MSE: 250.303375 | R2: -433.078003 | PLCC: 0.989785 | SRCC: 0.987151
+2026-11-18 01:46:10,811 - train - INFO - epoch 74 step 36/183 loss 0.125622 lr 0.00006397
+2026-11-18 01:46:10,812 - train - INFO - time for last 36 steps: 47.22s
+2026-11-18 01:46:58,238 - train - INFO - epoch 74 step 72/183 loss 0.125382 lr 0.00006386
+2026-11-18 01:46:58,238 - train - INFO - time for last 36 steps: 47.43s
+2026-11-18 01:47:46,022 - train - INFO - epoch 74 step 108/183 loss 0.125476 lr 0.00006375
+2026-11-18 01:47:46,023 - train - INFO - time for last 36 steps: 47.78s
+2026-11-18 01:48:32,775 - train - INFO - epoch 74 step 144/183 loss 0.125522 lr 0.00006363
+2026-11-18 01:48:32,776 - train - INFO - time for last 36 steps: 46.75s
+2026-11-18 01:49:17,237 - train - INFO - epoch 74 step 180/183 loss 0.125405 lr 0.00006352
+2026-11-18 01:49:17,238 - train - INFO - time for last 36 steps: 44.46s
+2026-11-18 01:50:19,247 - train - INFO - Epoch 74 Eval -> MSE: 263.576385 | R2: -456.096161 | PLCC: 0.989486 | SRCC: 0.987202
+2026-11-18 01:51:07,316 - train - INFO - epoch 75 step 36/183 loss 0.125553 lr 0.00006340
+2026-11-18 01:51:07,316 - train - INFO - time for last 36 steps: 48.07s
+2026-11-18 01:51:53,699 - train - INFO - epoch 75 step 72/183 loss 0.125485 lr 0.00006329
+2026-11-18 01:51:53,700 - train - INFO - time for last 36 steps: 46.38s
+2026-11-18 01:52:39,532 - train - INFO - epoch 75 step 108/183 loss 0.125570 lr 0.00006318
+2026-11-18 01:52:39,532 - train - INFO - time for last 36 steps: 45.83s
+2026-11-18 01:53:24,873 - train - INFO - epoch 75 step 144/183 loss 0.125465 lr 0.00006307
+2026-11-18 01:53:24,874 - train - INFO - time for last 36 steps: 45.34s
+2026-11-18 01:54:09,153 - train - INFO - epoch 75 step 180/183 loss 0.125838 lr 0.00006296
+2026-11-18 01:54:09,153 - train - INFO - time for last 36 steps: 44.28s
+2026-11-18 01:55:08,422 - train - INFO - Epoch 75 Eval -> MSE: 264.372681 | R2: -457.477112 | PLCC: 0.986661 | SRCC: 0.984285
+2026-11-18 01:55:58,058 - train - INFO - epoch 76 step 36/183 loss 0.126229 lr 0.00006283
+2026-11-18 01:55:58,059 - train - INFO - time for last 36 steps: 49.64s
+2026-11-18 01:56:45,920 - train - INFO - epoch 76 step 72/183 loss 0.125795 lr 0.00006272
+2026-11-18 01:56:45,921 - train - INFO - time for last 36 steps: 47.86s
+2026-11-18 01:57:34,773 - train - INFO - epoch 76 step 108/183 loss 0.125731 lr 0.00006261
+2026-11-18 01:57:34,774 - train - INFO - time for last 36 steps: 48.85s
+2026-11-18 01:58:18,397 - train - INFO - epoch 76 step 144/183 loss 0.126216 lr 0.00006249
+2026-11-18 01:58:18,398 - train - INFO - time for last 36 steps: 43.62s
+2026-11-18 01:59:01,132 - train - INFO - epoch 76 step 180/183 loss 0.127798 lr 0.00006238
+2026-11-18 01:59:01,133 - train - INFO - time for last 36 steps: 42.73s
+2026-11-18 02:00:03,207 - train - INFO - Epoch 76 Eval -> MSE: 254.646255 | R2: -440.609436 | PLCC: 0.982251 | SRCC: 0.983854
+2026-11-18 02:00:51,288 - train - INFO - epoch 77 step 36/183 loss 0.126178 lr 0.00006226
+2026-11-18 02:00:51,288 - train - INFO - time for last 36 steps: 48.08s
+2026-11-18 02:01:35,434 - train - INFO - epoch 77 step 72/183 loss 0.125708 lr 0.00006214
+2026-11-18 02:01:35,434 - train - INFO - time for last 36 steps: 44.15s
+2026-11-18 02:02:21,849 - train - INFO - epoch 77 step 108/183 loss 0.125848 lr 0.00006203
+2026-11-18 02:02:21,849 - train - INFO - time for last 36 steps: 46.41s
+2026-11-18 02:03:05,034 - train - INFO - epoch 77 step 144/183 loss 0.127523 lr 0.00006191
+2026-11-18 02:03:05,035 - train - INFO - time for last 36 steps: 43.19s
+2026-11-18 02:03:52,175 - train - INFO - epoch 77 step 180/183 loss 0.126667 lr 0.00006180
+2026-11-18 02:03:52,175 - train - INFO - time for last 36 steps: 47.14s
+2026-11-18 02:04:54,499 - train - INFO - Epoch 77 Eval -> MSE: 270.333008 | R2: -467.813538 | PLCC: 0.980659 | SRCC: 0.980512
+2026-11-18 02:05:45,437 - train - INFO - epoch 78 step 36/183 loss 0.125830 lr 0.00006167
+2026-11-18 02:05:45,438 - train - INFO - time for last 36 steps: 50.94s
+2026-11-18 02:06:30,988 - train - INFO - epoch 78 step 72/183 loss 0.125686 lr 0.00006156
+2026-11-18 02:06:30,989 - train - INFO - time for last 36 steps: 45.55s
+2026-11-18 02:07:18,217 - train - INFO - epoch 78 step 108/183 loss 0.125517 lr 0.00006144
+2026-11-18 02:07:18,218 - train - INFO - time for last 36 steps: 47.23s
+2026-11-18 02:08:03,326 - train - INFO - epoch 78 step 144/183 loss 0.125585 lr 0.00006133
+2026-11-18 02:08:03,326 - train - INFO - time for last 36 steps: 45.11s
+2026-11-18 02:08:48,914 - train - INFO - epoch 78 step 180/183 loss 0.125615 lr 0.00006121
+2026-11-18 02:08:48,915 - train - INFO - time for last 36 steps: 45.59s
+2026-11-18 02:09:50,692 - train - INFO - Epoch 78 Eval -> MSE: 264.757904 | R2: -458.145142 | PLCC: 0.990170 | SRCC: 0.987185
+2026-11-18 02:10:37,380 - train - INFO - epoch 79 step 36/183 loss 0.125360 lr 0.00006108
+2026-11-18 02:10:37,381 - train - INFO - time for last 36 steps: 46.69s
+2026-11-18 02:11:24,567 - train - INFO - epoch 79 step 72/183 loss 0.125371 lr 0.00006097
+2026-11-18 02:11:24,568 - train - INFO - time for last 36 steps: 47.19s
+2026-11-18 02:12:09,726 - train - INFO - epoch 79 step 108/183 loss 0.125431 lr 0.00006085
+2026-11-18 02:12:09,727 - train - INFO - time for last 36 steps: 45.16s
+2026-11-18 02:12:56,020 - train - INFO - epoch 79 step 144/183 loss 0.125377 lr 0.00006073
+2026-11-18 02:12:56,021 - train - INFO - time for last 36 steps: 46.29s
+2026-11-18 02:13:42,906 - train - INFO - epoch 79 step 180/183 loss 0.125612 lr 0.00006061
+2026-11-18 02:13:42,907 - train - INFO - time for last 36 steps: 46.89s
+2026-11-18 02:14:45,337 - train - INFO - Epoch 79 Eval -> MSE: 274.639069 | R2: -475.281158 | PLCC: 0.990345 | SRCC: 0.988695
+2026-11-18 02:15:33,064 - train - INFO - epoch 80 step 36/183 loss 0.125446 lr 0.00006049
+2026-11-18 02:15:33,065 - train - INFO - time for last 36 steps: 47.73s
+2026-11-18 02:16:21,185 - train - INFO - epoch 80 step 72/183 loss 0.125407 lr 0.00006037
+2026-11-18 02:16:21,185 - train - INFO - time for last 36 steps: 48.12s
+2026-11-18 02:17:04,927 - train - INFO - epoch 80 step 108/183 loss 0.125459 lr 0.00006025
+2026-11-18 02:17:04,927 - train - INFO - time for last 36 steps: 43.74s
+2026-11-18 02:17:52,080 - train - INFO - epoch 80 step 144/183 loss 0.125342 lr 0.00006013
+2026-11-18 02:17:52,082 - train - INFO - time for last 36 steps: 47.15s
+2026-11-18 02:18:38,744 - train - INFO - epoch 80 step 180/183 loss 0.125548 lr 0.00006001
+2026-11-18 02:18:38,745 - train - INFO - time for last 36 steps: 46.66s
+2026-11-18 02:19:38,898 - train - INFO - Epoch 80 Eval -> MSE: 262.400116 | R2: -454.056244 | PLCC: 0.991366 | SRCC: 0.987902
+sota model updated
+2026-11-18 02:20:27,571 - train - INFO - epoch 81 step 36/183 loss 0.125441 lr 0.00005988
+2026-11-18 02:20:27,572 - train - INFO - time for last 36 steps: 47.77s
+2026-11-18 02:21:12,607 - train - INFO - epoch 81 step 72/183 loss 0.125636 lr 0.00005976
+2026-11-18 02:21:12,607 - train - INFO - time for last 36 steps: 45.04s
+2026-11-18 02:21:57,675 - train - INFO - epoch 81 step 108/183 loss 0.125524 lr 0.00005965
+2026-11-18 02:21:57,675 - train - INFO - time for last 36 steps: 45.07s
+2026-11-18 02:22:42,311 - train - INFO - epoch 81 step 144/183 loss 0.125410 lr 0.00005953
+2026-11-18 02:22:42,312 - train - INFO - time for last 36 steps: 44.64s
+2026-11-18 02:23:31,873 - train - INFO - epoch 81 step 180/183 loss 0.125450 lr 0.00005941
+2026-11-18 02:23:31,873 - train - INFO - time for last 36 steps: 49.56s
+2026-11-18 02:24:34,069 - train - INFO - Epoch 81 Eval -> MSE: 253.155838 | R2: -438.024750 | PLCC: 0.986507 | SRCC: 0.983585
+2026-11-18 02:25:21,390 - train - INFO - epoch 82 step 36/183 loss 0.125786 lr 0.00005928
+2026-11-18 02:25:21,391 - train - INFO - time for last 36 steps: 47.32s
+2026-11-18 02:26:07,935 - train - INFO - epoch 82 step 72/183 loss 0.127177 lr 0.00005916
+2026-11-18 02:26:07,936 - train - INFO - time for last 36 steps: 46.55s
+2026-11-18 02:26:53,554 - train - INFO - epoch 82 step 108/183 loss 0.128603 lr 0.00005903
+2026-11-18 02:26:53,555 - train - INFO - time for last 36 steps: 45.62s
+2026-11-18 02:27:40,228 - train - INFO - epoch 82 step 144/183 loss 0.125991 lr 0.00005891
+2026-11-18 02:27:40,228 - train - INFO - time for last 36 steps: 46.67s
+2026-11-18 02:28:25,501 - train - INFO - epoch 82 step 180/183 loss 0.126092 lr 0.00005879
+2026-11-18 02:28:25,502 - train - INFO - time for last 36 steps: 45.27s
+2026-11-18 02:29:24,221 - train - INFO - Epoch 82 Eval -> MSE: 241.833542 | R2: -418.389557 | PLCC: 0.986383 | SRCC: 0.983167
+2026-11-18 02:30:15,637 - train - INFO - epoch 83 step 36/183 loss 0.125580 lr 0.00005866
+2026-11-18 02:30:15,637 - train - INFO - time for last 36 steps: 51.41s
+2026-11-18 02:30:57,569 - train - INFO - epoch 83 step 72/183 loss 0.125380 lr 0.00005854
+2026-11-18 02:30:57,569 - train - INFO - time for last 36 steps: 41.93s
+2026-11-18 02:31:43,880 - train - INFO - epoch 83 step 108/183 loss 0.125321 lr 0.00005842
+2026-11-18 02:31:43,881 - train - INFO - time for last 36 steps: 46.31s
+2026-11-18 02:32:29,569 - train - INFO - epoch 83 step 144/183 loss 0.125603 lr 0.00005830
+2026-11-18 02:32:29,569 - train - INFO - time for last 36 steps: 45.69s
+2026-11-18 02:33:15,888 - train - INFO - epoch 83 step 180/183 loss 0.125455 lr 0.00005817
+2026-11-18 02:33:15,889 - train - INFO - time for last 36 steps: 46.32s
+2026-11-18 02:34:17,892 - train - INFO - Epoch 83 Eval -> MSE: 246.430878 | R2: -426.362274 | PLCC: 0.991404 | SRCC: 0.988248
+sota model updated
+2026-11-18 02:35:07,900 - train - INFO - epoch 84 step 36/183 loss 0.125276 lr 0.00005804
+2026-11-18 02:35:07,901 - train - INFO - time for last 36 steps: 49.38s
+2026-11-18 02:35:50,594 - train - INFO - epoch 84 step 72/183 loss 0.125264 lr 0.00005792
+2026-11-18 02:35:50,595 - train - INFO - time for last 36 steps: 42.69s
+2026-11-18 02:36:39,899 - train - INFO - epoch 84 step 108/183 loss 0.125291 lr 0.00005779
+2026-11-18 02:36:39,899 - train - INFO - time for last 36 steps: 49.30s
+2026-11-18 02:37:27,262 - train - INFO - epoch 84 step 144/183 loss 0.125280 lr 0.00005767
+2026-11-18 02:37:27,263 - train - INFO - time for last 36 steps: 47.36s
+2026-11-18 02:38:11,638 - train - INFO - epoch 84 step 180/183 loss 0.125265 lr 0.00005755
+2026-11-18 02:38:11,638 - train - INFO - time for last 36 steps: 44.38s
+2026-11-18 02:39:13,408 - train - INFO - Epoch 84 Eval -> MSE: 247.234070 | R2: -427.755188 | PLCC: 0.991898 | SRCC: 0.989143
+sota model updated
+2026-11-18 02:40:00,476 - train - INFO - epoch 85 step 36/183 loss 0.125281 lr 0.00005741
+2026-11-18 02:40:00,476 - train - INFO - time for last 36 steps: 46.40s
+2026-11-18 02:40:48,695 - train - INFO - epoch 85 step 72/183 loss 0.125549 lr 0.00005729
+2026-11-18 02:40:48,696 - train - INFO - time for last 36 steps: 48.22s
+2026-11-18 02:41:36,960 - train - INFO - epoch 85 step 108/183 loss 0.125604 lr 0.00005717
+2026-11-18 02:41:36,961 - train - INFO - time for last 36 steps: 48.27s
+2026-11-18 02:42:25,802 - train - INFO - epoch 85 step 144/183 loss 0.125505 lr 0.00005704
+2026-11-18 02:42:25,803 - train - INFO - time for last 36 steps: 48.84s
+2026-11-18 02:43:10,881 - train - INFO - epoch 85 step 180/183 loss 0.125390 lr 0.00005692
+2026-11-18 02:43:10,881 - train - INFO - time for last 36 steps: 45.08s
+2026-11-18 02:44:11,988 - train - INFO - Epoch 85 Eval -> MSE: 243.922363 | R2: -422.011993 | PLCC: 0.990376 | SRCC: 0.987570
+2026-11-18 02:44:58,577 - train - INFO - epoch 86 step 36/183 loss 0.125465 lr 0.00005678
+2026-11-18 02:44:58,578 - train - INFO - time for last 36 steps: 46.59s
+2026-11-18 02:45:44,649 - train - INFO - epoch 86 step 72/183 loss 0.125330 lr 0.00005666
+2026-11-18 02:45:44,649 - train - INFO - time for last 36 steps: 46.07s
+2026-11-18 02:46:29,780 - train - INFO - epoch 86 step 108/183 loss 0.125544 lr 0.00005653
+2026-11-18 02:46:29,780 - train - INFO - time for last 36 steps: 45.13s
+2026-11-18 02:47:13,499 - train - INFO - epoch 86 step 144/183 loss 0.125321 lr 0.00005641
+2026-11-18 02:47:13,499 - train - INFO - time for last 36 steps: 43.72s
+2026-11-18 02:48:01,753 - train - INFO - epoch 86 step 180/183 loss 0.125331 lr 0.00005628
+2026-11-18 02:48:01,754 - train - INFO - time for last 36 steps: 48.25s
+2026-11-18 02:49:01,760 - train - INFO - Epoch 86 Eval -> MSE: 246.986618 | R2: -427.326050 | PLCC: 0.992739 | SRCC: 0.990177
+sota model updated
+2026-11-18 02:49:50,907 - train - INFO - epoch 87 step 36/183 loss 0.125296 lr 0.00005615
+2026-11-18 02:49:50,907 - train - INFO - time for last 36 steps: 48.21s
+2026-11-18 02:50:37,448 - train - INFO - epoch 87 step 72/183 loss 0.125303 lr 0.00005602
+2026-11-18 02:50:37,449 - train - INFO - time for last 36 steps: 46.54s
+2026-11-18 02:51:22,663 - train - INFO - epoch 87 step 108/183 loss 0.125313 lr 0.00005590
+2026-11-18 02:51:22,663 - train - INFO - time for last 36 steps: 45.21s
+2026-11-18 02:52:05,848 - train - INFO - epoch 87 step 144/183 loss 0.125313 lr 0.00005577
+2026-11-18 02:52:05,849 - train - INFO - time for last 36 steps: 43.19s
+2026-11-18 02:52:51,465 - train - INFO - epoch 87 step 180/183 loss 0.125453 lr 0.00005564
+2026-11-18 02:52:51,466 - train - INFO - time for last 36 steps: 45.62s
+2026-11-18 02:53:54,066 - train - INFO - Epoch 87 Eval -> MSE: 249.927246 | R2: -432.425720 | PLCC: 0.986263 | SRCC: 0.984685
+2026-11-18 02:54:42,222 - train - INFO - epoch 88 step 36/183 loss 0.126053 lr 0.00005551
+2026-11-18 02:54:42,223 - train - INFO - time for last 36 steps: 48.15s
+2026-11-18 02:55:27,356 - train - INFO - epoch 88 step 72/183 loss 0.126439 lr 0.00005538
+2026-11-18 02:55:27,357 - train - INFO - time for last 36 steps: 45.13s
+2026-11-18 02:56:13,567 - train - INFO - epoch 88 step 108/183 loss 0.125787 lr 0.00005525
+2026-11-18 02:56:13,568 - train - INFO - time for last 36 steps: 46.21s
+2026-11-18 02:56:57,205 - train - INFO - epoch 88 step 144/183 loss 0.125753 lr 0.00005513
+2026-11-18 02:56:57,206 - train - INFO - time for last 36 steps: 43.64s
+2026-11-18 02:57:41,393 - train - INFO - epoch 88 step 180/183 loss 0.126293 lr 0.00005500
+2026-11-18 02:57:41,393 - train - INFO - time for last 36 steps: 44.19s
+2026-11-18 02:58:44,429 - train - INFO - Epoch 88 Eval -> MSE: 255.699539 | R2: -442.436066 | PLCC: 0.985157 | SRCC: 0.983421
+2026-11-18 02:59:35,361 - train - INFO - epoch 89 step 36/183 loss 0.126023 lr 0.00005486
+2026-11-18 02:59:35,362 - train - INFO - time for last 36 steps: 50.93s
+2026-11-18 03:00:22,848 - train - INFO - epoch 89 step 72/183 loss 0.125819 lr 0.00005473
+2026-11-18 03:00:22,848 - train - INFO - time for last 36 steps: 47.49s
+2026-11-18 03:01:07,531 - train - INFO - epoch 89 step 108/183 loss 0.125428 lr 0.00005461
+2026-11-18 03:01:07,532 - train - INFO - time for last 36 steps: 44.68s
+2026-11-18 03:01:54,245 - train - INFO - epoch 89 step 144/183 loss 0.125439 lr 0.00005448
+2026-11-18 03:01:54,246 - train - INFO - time for last 36 steps: 46.71s
+2026-11-18 03:02:38,821 - train - INFO - epoch 89 step 180/183 loss 0.125384 lr 0.00005435
+2026-11-18 03:02:38,821 - train - INFO - time for last 36 steps: 44.58s
+2026-11-18 03:03:39,911 - train - INFO - Epoch 89 Eval -> MSE: 252.120178 | R2: -436.228729 | PLCC: 0.987705 | SRCC: 0.985356
+2026-11-18 03:04:26,576 - train - INFO - epoch 90 step 36/183 loss 0.125247 lr 0.00005421
+2026-11-18 03:04:26,576 - train - INFO - time for last 36 steps: 46.66s
+2026-11-18 03:05:10,649 - train - INFO - epoch 90 step 72/183 loss 0.125321 lr 0.00005408
+2026-11-18 03:05:10,649 - train - INFO - time for last 36 steps: 44.07s
+2026-11-18 03:05:58,061 - train - INFO - epoch 90 step 108/183 loss 0.125439 lr 0.00005395
+2026-11-18 03:05:58,061 - train - INFO - time for last 36 steps: 47.41s
+2026-11-18 03:06:45,011 - train - INFO - epoch 90 step 144/183 loss 0.125500 lr 0.00005382
+2026-11-18 03:06:45,011 - train - INFO - time for last 36 steps: 46.95s
+2026-11-18 03:07:32,063 - train - INFO - epoch 90 step 180/183 loss 0.125508 lr 0.00005370
+2026-11-18 03:07:32,064 - train - INFO - time for last 36 steps: 47.05s
+2026-11-18 03:08:33,092 - train - INFO - Epoch 90 Eval -> MSE: 249.104858 | R2: -430.999512 | PLCC: 0.989319 | SRCC: 0.986124
+2026-11-18 03:09:22,730 - train - INFO - epoch 91 step 36/183 loss 0.125467 lr 0.00005356
+2026-11-18 03:09:22,730 - train - INFO - time for last 36 steps: 49.64s
+2026-11-18 03:10:09,196 - train - INFO - epoch 91 step 72/183 loss 0.125458 lr 0.00005343
+2026-11-18 03:10:09,197 - train - INFO - time for last 36 steps: 46.47s
+2026-11-18 03:10:56,718 - train - INFO - epoch 91 step 108/183 loss 0.125466 lr 0.00005330
+2026-11-18 03:10:56,719 - train - INFO - time for last 36 steps: 47.52s
+2026-11-18 03:11:40,796 - train - INFO - epoch 91 step 144/183 loss 0.125383 lr 0.00005317
+2026-11-18 03:11:40,796 - train - INFO - time for last 36 steps: 44.08s
+2026-11-18 03:12:26,268 - train - INFO - epoch 91 step 180/183 loss 0.125302 lr 0.00005304
+2026-11-18 03:12:26,269 - train - INFO - time for last 36 steps: 45.47s
+2026-11-18 03:13:29,556 - train - INFO - Epoch 91 Eval -> MSE: 258.331818 | R2: -447.001007 | PLCC: 0.988065 | SRCC: 0.985585
+2026-11-18 03:14:14,248 - train - INFO - epoch 92 step 36/183 loss 0.125349 lr 0.00005290
+2026-11-18 03:14:14,249 - train - INFO - time for last 36 steps: 44.69s
+2026-11-18 03:14:57,972 - train - INFO - epoch 92 step 72/183 loss 0.125370 lr 0.00005277
+2026-11-18 03:14:57,972 - train - INFO - time for last 36 steps: 43.72s
+2026-11-18 03:15:47,626 - train - INFO - epoch 92 step 108/183 loss 0.125496 lr 0.00005264
+2026-11-18 03:15:47,627 - train - INFO - time for last 36 steps: 49.65s
+2026-11-18 03:16:35,390 - train - INFO - epoch 92 step 144/183 loss 0.125506 lr 0.00005251
+2026-11-18 03:16:35,391 - train - INFO - time for last 36 steps: 47.76s
+2026-11-18 03:17:21,042 - train - INFO - epoch 92 step 180/183 loss 0.125699 lr 0.00005238
+2026-11-18 03:17:21,042 - train - INFO - time for last 36 steps: 45.65s
+2026-11-18 03:18:21,897 - train - INFO - Epoch 92 Eval -> MSE: 245.489487 | R2: -424.729706 | PLCC: 0.988919 | SRCC: 0.985957
+2026-11-18 03:19:09,115 - train - INFO - epoch 93 step 36/183 loss 0.125545 lr 0.00005223
+2026-11-18 03:19:09,116 - train - INFO - time for last 36 steps: 47.22s
+2026-11-18 03:19:54,746 - train - INFO - epoch 93 step 72/183 loss 0.125660 lr 0.00005210
+2026-11-18 03:19:54,746 - train - INFO - time for last 36 steps: 45.63s
+2026-11-18 03:20:40,512 - train - INFO - epoch 93 step 108/183 loss 0.125487 lr 0.00005197
+2026-11-18 03:20:40,513 - train - INFO - time for last 36 steps: 45.77s
+2026-11-18 03:21:24,515 - train - INFO - epoch 93 step 144/183 loss 0.125463 lr 0.00005184
+2026-11-18 03:21:24,516 - train - INFO - time for last 36 steps: 44.00s
+2026-11-18 03:22:09,845 - train - INFO - epoch 93 step 180/183 loss 0.125392 lr 0.00005171
+2026-11-18 03:22:09,846 - train - INFO - time for last 36 steps: 45.33s
+2026-11-18 03:23:11,156 - train - INFO - Epoch 93 Eval -> MSE: 247.360138 | R2: -427.973816 | PLCC: 0.982265 | SRCC: 0.978121
+2026-11-18 03:23:57,824 - train - INFO - epoch 94 step 36/183 loss 0.125599 lr 0.00005157
+2026-11-18 03:23:57,824 - train - INFO - time for last 36 steps: 46.67s
+2026-11-18 03:24:43,467 - train - INFO - epoch 94 step 72/183 loss 0.125937 lr 0.00005144
+2026-11-18 03:24:43,468 - train - INFO - time for last 36 steps: 45.64s
+2026-11-18 03:25:29,922 - train - INFO - epoch 94 step 108/183 loss 0.125420 lr 0.00005130
+2026-11-18 03:25:29,923 - train - INFO - time for last 36 steps: 46.45s
+2026-11-18 03:26:18,437 - train - INFO - epoch 94 step 144/183 loss 0.125492 lr 0.00005117
+2026-11-18 03:26:18,438 - train - INFO - time for last 36 steps: 48.51s
+2026-11-18 03:27:04,911 - train - INFO - epoch 94 step 180/183 loss 0.125293 lr 0.00005104
+2026-11-18 03:27:04,911 - train - INFO - time for last 36 steps: 46.47s
+2026-11-18 03:28:05,380 - train - INFO - Epoch 94 Eval -> MSE: 244.974121 | R2: -423.835968 | PLCC: 0.988321 | SRCC: 0.984229
+2026-11-18 03:28:52,598 - train - INFO - epoch 95 step 36/183 loss 0.125370 lr 0.00005090
+2026-11-18 03:28:52,598 - train - INFO - time for last 36 steps: 47.22s
+2026-11-18 03:29:40,194 - train - INFO - epoch 95 step 72/183 loss 0.125346 lr 0.00005076
+2026-11-18 03:29:40,195 - train - INFO - time for last 36 steps: 47.60s
+2026-11-18 03:30:25,617 - train - INFO - epoch 95 step 108/183 loss 0.125493 lr 0.00005063
+2026-11-18 03:30:25,618 - train - INFO - time for last 36 steps: 45.42s
+2026-11-18 03:31:13,892 - train - INFO - epoch 95 step 144/183 loss 0.125406 lr 0.00005050
+2026-11-18 03:31:13,892 - train - INFO - time for last 36 steps: 48.27s
+2026-11-18 03:31:58,848 - train - INFO - epoch 95 step 180/183 loss 0.125561 lr 0.00005037
+2026-11-18 03:31:58,849 - train - INFO - time for last 36 steps: 44.96s
+2026-11-18 03:32:57,692 - train - INFO - Epoch 95 Eval -> MSE: 247.651459 | R2: -428.479034 | PLCC: 0.986388 | SRCC: 0.983525
+2026-11-18 03:33:46,415 - train - INFO - epoch 96 step 36/183 loss 0.125601 lr 0.00005022
+2026-11-18 03:33:46,415 - train - INFO - time for last 36 steps: 48.72s
+2026-11-18 03:34:32,588 - train - INFO - epoch 96 step 72/183 loss 0.125295 lr 0.00005009
+2026-11-18 03:34:32,589 - train - INFO - time for last 36 steps: 46.17s
+2026-11-18 03:35:18,800 - train - INFO - epoch 96 step 108/183 loss 0.125503 lr 0.00004996
+2026-11-18 03:35:18,801 - train - INFO - time for last 36 steps: 46.21s
+2026-11-18 03:36:06,570 - train - INFO - epoch 96 step 144/183 loss 0.125916 lr 0.00004982
+2026-11-18 03:36:06,571 - train - INFO - time for last 36 steps: 47.77s
+2026-11-18 03:36:51,652 - train - INFO - epoch 96 step 180/183 loss 0.125921 lr 0.00004969
+2026-11-18 03:36:51,653 - train - INFO - time for last 36 steps: 45.08s
+2026-11-18 03:37:51,584 - train - INFO - Epoch 96 Eval -> MSE: 253.606369 | R2: -438.806061 | PLCC: 0.987570 | SRCC: 0.985179
+2026-11-18 03:38:40,424 - train - INFO - epoch 97 step 36/183 loss 0.125306 lr 0.00004955
+2026-11-18 03:38:40,425 - train - INFO - time for last 36 steps: 48.84s
+2026-11-18 03:39:24,631 - train - INFO - epoch 97 step 72/183 loss 0.125398 lr 0.00004941
+2026-11-18 03:39:24,632 - train - INFO - time for last 36 steps: 44.21s
+2026-11-18 03:40:12,809 - train - INFO - epoch 97 step 108/183 loss 0.125934 lr 0.00004928
+2026-11-18 03:40:12,809 - train - INFO - time for last 36 steps: 48.18s
+2026-11-18 03:40:58,143 - train - INFO - epoch 97 step 144/183 loss 0.125438 lr 0.00004915
+2026-11-18 03:40:58,144 - train - INFO - time for last 36 steps: 45.33s
+2026-11-18 03:41:40,944 - train - INFO - epoch 97 step 180/183 loss 0.125380 lr 0.00004901
+2026-11-18 03:41:40,945 - train - INFO - time for last 36 steps: 42.80s
+2026-11-18 03:42:43,652 - train - INFO - Epoch 97 Eval -> MSE: 235.877365 | R2: -408.060303 | PLCC: 0.991296 | SRCC: 0.988387
+2026-11-18 03:43:32,474 - train - INFO - epoch 98 step 36/183 loss 0.125239 lr 0.00004887
+2026-11-18 03:43:32,475 - train - INFO - time for last 36 steps: 48.82s
+2026-11-18 03:44:17,241 - train - INFO - epoch 98 step 72/183 loss 0.125593 lr 0.00004873
+2026-11-18 03:44:17,242 - train - INFO - time for last 36 steps: 44.77s
+2026-11-18 03:45:03,185 - train - INFO - epoch 98 step 108/183 loss 0.125920 lr 0.00004860
+2026-11-18 03:45:03,185 - train - INFO - time for last 36 steps: 45.94s
+2026-11-18 03:45:48,050 - train - INFO - epoch 98 step 144/183 loss 0.125716 lr 0.00004847
+2026-11-18 03:45:48,051 - train - INFO - time for last 36 steps: 44.87s
+2026-11-18 03:46:34,777 - train - INFO - epoch 98 step 180/183 loss 0.125435 lr 0.00004833
+2026-11-18 03:46:34,778 - train - INFO - time for last 36 steps: 46.73s
+2026-11-18 03:47:35,911 - train - INFO - Epoch 98 Eval -> MSE: 242.497391 | R2: -419.540771 | PLCC: 0.989754 | SRCC: 0.986276
+2026-11-18 03:48:23,296 - train - INFO - epoch 99 step 36/183 loss 0.125889 lr 0.00004819
+2026-11-18 03:48:23,296 - train - INFO - time for last 36 steps: 47.38s
+2026-11-18 03:49:08,799 - train - INFO - epoch 99 step 72/183 loss 0.130102 lr 0.00004805
+2026-11-18 03:49:08,799 - train - INFO - time for last 36 steps: 45.50s
+2026-11-18 03:49:54,058 - train - INFO - epoch 99 step 108/183 loss 0.125877 lr 0.00004792
+2026-11-18 03:49:54,058 - train - INFO - time for last 36 steps: 45.26s
+2026-11-18 03:50:38,764 - train - INFO - epoch 99 step 144/183 loss 0.125363 lr 0.00004778
+2026-11-18 03:50:38,765 - train - INFO - time for last 36 steps: 44.71s
+2026-11-18 03:51:22,988 - train - INFO - epoch 99 step 180/183 loss 0.125336 lr 0.00004765
+2026-11-18 03:51:22,989 - train - INFO - time for last 36 steps: 44.22s
+2026-11-18 03:52:26,859 - train - INFO - Epoch 99 Eval -> MSE: 237.259674 | R2: -410.457520 | PLCC: 0.987525 | SRCC: 0.983698
+2026-11-18 03:53:15,524 - train - INFO - epoch 100 step 36/183 loss 0.125195 lr 0.00004750
+2026-11-18 03:53:15,525 - train - INFO - time for last 36 steps: 48.66s
+2026-11-18 03:54:04,612 - train - INFO - epoch 100 step 72/183 loss 0.125299 lr 0.00004737
+2026-11-18 03:54:04,612 - train - INFO - time for last 36 steps: 49.09s
+2026-11-18 03:54:49,803 - train - INFO - epoch 100 step 108/183 loss 0.125239 lr 0.00004723
+2026-11-18 03:54:49,804 - train - INFO - time for last 36 steps: 45.19s
+2026-11-18 03:55:34,810 - train - INFO - epoch 100 step 144/183 loss 0.125160 lr 0.00004710
+2026-11-18 03:55:34,811 - train - INFO - time for last 36 steps: 45.01s
+2026-11-18 03:56:21,361 - train - INFO - epoch 100 step 180/183 loss 0.125252 lr 0.00004696
+2026-11-18 03:56:21,362 - train - INFO - time for last 36 steps: 46.55s
+2026-11-18 03:57:22,553 - train - INFO - Epoch 100 Eval -> MSE: 236.770538 | R2: -409.609222 | PLCC: 0.990792 | SRCC: 0.987782
+2026-11-18 03:58:09,246 - train - INFO - epoch 101 step 36/183 loss 0.125218 lr 0.00004681
+2026-11-18 03:58:09,247 - train - INFO - time for last 36 steps: 46.69s
+2026-11-18 03:58:54,925 - train - INFO - epoch 101 step 72/183 loss 0.125189 lr 0.00004668
+2026-11-18 03:58:54,925 - train - INFO - time for last 36 steps: 45.68s
+2026-11-18 03:59:41,604 - train - INFO - epoch 101 step 108/183 loss 0.125223 lr 0.00004654
+2026-11-18 03:59:41,604 - train - INFO - time for last 36 steps: 46.68s
+2026-11-18 04:00:29,101 - train - INFO - epoch 101 step 144/183 loss 0.125176 lr 0.00004641
+2026-11-18 04:00:29,101 - train - INFO - time for last 36 steps: 47.50s
+2026-11-18 04:01:14,370 - train - INFO - epoch 101 step 180/183 loss 0.125214 lr 0.00004627
+2026-11-18 04:01:14,370 - train - INFO - time for last 36 steps: 45.27s
+2026-11-18 04:02:17,885 - train - INFO - Epoch 101 Eval -> MSE: 239.680099 | R2: -414.655029 | PLCC: 0.987250 | SRCC: 0.984656
+2026-11-18 04:03:04,364 - train - INFO - epoch 102 step 36/183 loss 0.125186 lr 0.00004613
+2026-11-18 04:03:04,365 - train - INFO - time for last 36 steps: 46.48s
+2026-11-18 04:03:52,082 - train - INFO - epoch 102 step 72/183 loss 0.125232 lr 0.00004599
+2026-11-18 04:03:52,083 - train - INFO - time for last 36 steps: 47.72s
+2026-11-18 04:04:38,563 - train - INFO - epoch 102 step 108/183 loss 0.125238 lr 0.00004585
+2026-11-18 04:04:38,564 - train - INFO - time for last 36 steps: 46.48s
+2026-11-18 04:05:22,893 - train - INFO - epoch 102 step 144/183 loss 0.125241 lr 0.00004572
+2026-11-18 04:05:22,893 - train - INFO - time for last 36 steps: 44.33s
+2026-11-18 04:06:07,972 - train - INFO - epoch 102 step 180/183 loss 0.125630 lr 0.00004558
+2026-11-18 04:06:07,973 - train - INFO - time for last 36 steps: 45.08s
+2026-11-18 04:07:08,754 - train - INFO - Epoch 102 Eval -> MSE: 231.428711 | R2: -400.345398 | PLCC: 0.980215 | SRCC: 0.980869
+2026-11-18 04:07:56,355 - train - INFO - epoch 103 step 36/183 loss 0.125252 lr 0.00004543
+2026-11-18 04:07:56,355 - train - INFO - time for last 36 steps: 47.60s
+2026-11-18 04:08:40,709 - train - INFO - epoch 103 step 72/183 loss 0.125238 lr 0.00004530
+2026-11-18 04:08:40,710 - train - INFO - time for last 36 steps: 44.35s
+2026-11-18 04:09:29,462 - train - INFO - epoch 103 step 108/183 loss 0.125726 lr 0.00004516
+2026-11-18 04:09:29,462 - train - INFO - time for last 36 steps: 48.75s
+2026-11-18 04:10:17,529 - train - INFO - epoch 103 step 144/183 loss 0.125298 lr 0.00004503
+2026-11-18 04:10:17,529 - train - INFO - time for last 36 steps: 48.07s
+2026-11-18 04:11:04,036 - train - INFO - epoch 103 step 180/183 loss 0.125464 lr 0.00004489
+2026-11-18 04:11:04,037 - train - INFO - time for last 36 steps: 46.51s
+2026-11-18 04:12:02,411 - train - INFO - Epoch 103 Eval -> MSE: 237.553635 | R2: -410.967285 | PLCC: 0.989223 | SRCC: 0.984621
+2026-11-18 04:12:52,231 - train - INFO - epoch 104 step 36/183 loss 0.125260 lr 0.00004474
+2026-11-18 04:12:52,232 - train - INFO - time for last 36 steps: 49.82s
+2026-11-18 04:13:38,559 - train - INFO - epoch 104 step 72/183 loss 0.125279 lr 0.00004461
+2026-11-18 04:13:38,560 - train - INFO - time for last 36 steps: 46.33s
+2026-11-18 04:14:25,728 - train - INFO - epoch 104 step 108/183 loss 0.125208 lr 0.00004447
+2026-11-18 04:14:25,729 - train - INFO - time for last 36 steps: 47.17s
+2026-11-18 04:15:12,127 - train - INFO - epoch 104 step 144/183 loss 0.125145 lr 0.00004433
+2026-11-18 04:15:12,127 - train - INFO - time for last 36 steps: 46.40s
+2026-11-18 04:15:52,936 - train - INFO - epoch 104 step 180/183 loss 0.125230 lr 0.00004420
+2026-11-18 04:15:52,936 - train - INFO - time for last 36 steps: 40.81s
+2026-11-18 04:16:53,434 - train - INFO - Epoch 104 Eval -> MSE: 238.694275 | R2: -412.945404 | PLCC: 0.990625 | SRCC: 0.987189
+2026-11-18 04:17:43,538 - train - INFO - epoch 105 step 36/183 loss 0.125157 lr 0.00004405
+2026-11-18 04:17:43,539 - train - INFO - time for last 36 steps: 50.10s
+2026-11-18 04:18:29,286 - train - INFO - epoch 105 step 72/183 loss 0.125215 lr 0.00004391
+2026-11-18 04:18:29,287 - train - INFO - time for last 36 steps: 45.75s
+2026-11-18 04:19:14,930 - train - INFO - epoch 105 step 108/183 loss 0.125224 lr 0.00004377
+2026-11-18 04:19:14,931 - train - INFO - time for last 36 steps: 45.64s
+2026-11-18 04:20:00,012 - train - INFO - epoch 105 step 144/183 loss 0.125224 lr 0.00004364
+2026-11-18 04:20:00,012 - train - INFO - time for last 36 steps: 45.08s
+2026-11-18 04:20:46,625 - train - INFO - epoch 105 step 180/183 loss 0.125200 lr 0.00004350
+2026-11-18 04:20:46,625 - train - INFO - time for last 36 steps: 46.61s
+2026-11-18 04:21:48,809 - train - INFO - Epoch 105 Eval -> MSE: 242.396942 | R2: -419.366608 | PLCC: 0.988717 | SRCC: 0.986643
+2026-11-18 04:22:35,636 - train - INFO - epoch 106 step 36/183 loss 0.125198 lr 0.00004335
+2026-11-18 04:22:35,637 - train - INFO - time for last 36 steps: 46.83s
+2026-11-18 04:23:20,678 - train - INFO - epoch 106 step 72/183 loss 0.125278 lr 0.00004322
+2026-11-18 04:23:20,678 - train - INFO - time for last 36 steps: 45.04s
+2026-11-18 04:24:05,979 - train - INFO - epoch 106 step 108/183 loss 0.125274 lr 0.00004308
+2026-11-18 04:24:05,980 - train - INFO - time for last 36 steps: 45.30s
+2026-11-18 04:24:50,029 - train - INFO - epoch 106 step 144/183 loss 0.125312 lr 0.00004294
+2026-11-18 04:24:50,030 - train - INFO - time for last 36 steps: 44.05s
+2026-11-18 04:25:37,142 - train - INFO - epoch 106 step 180/183 loss 0.125586 lr 0.00004281
+2026-11-18 04:25:37,142 - train - INFO - time for last 36 steps: 47.11s
+2026-11-18 04:26:38,070 - train - INFO - Epoch 106 Eval -> MSE: 244.739670 | R2: -423.429382 | PLCC: 0.983761 | SRCC: 0.984290
+2026-11-18 04:27:27,092 - train - INFO - epoch 107 step 36/183 loss 0.125542 lr 0.00004266
+2026-11-18 04:27:27,092 - train - INFO - time for last 36 steps: 49.02s
+2026-11-18 04:28:13,103 - train - INFO - epoch 107 step 72/183 loss 0.125673 lr 0.00004252
+2026-11-18 04:28:13,104 - train - INFO - time for last 36 steps: 46.01s
+2026-11-18 04:28:58,547 - train - INFO - epoch 107 step 108/183 loss 0.126216 lr 0.00004238
+2026-11-18 04:28:58,548 - train - INFO - time for last 36 steps: 45.44s
+2026-11-18 04:29:42,570 - train - INFO - epoch 107 step 144/183 loss 0.127106 lr 0.00004225
+2026-11-18 04:29:42,571 - train - INFO - time for last 36 steps: 44.02s
+2026-11-18 04:30:29,997 - train - INFO - epoch 107 step 180/183 loss 0.125930 lr 0.00004211
+2026-11-18 04:30:29,997 - train - INFO - time for last 36 steps: 47.43s
+2026-11-18 04:31:32,628 - train - INFO - Epoch 107 Eval -> MSE: 243.100510 | R2: -420.586731 | PLCC: 0.983081 | SRCC: 0.981860
+2026-11-18 04:32:19,634 - train - INFO - epoch 108 step 36/183 loss 0.125305 lr 0.00004196
+2026-11-18 04:32:19,635 - train - INFO - time for last 36 steps: 47.00s
+2026-11-18 04:33:05,488 - train - INFO - epoch 108 step 72/183 loss 0.125259 lr 0.00004182
+2026-11-18 04:33:05,488 - train - INFO - time for last 36 steps: 45.85s
+2026-11-18 04:33:49,965 - train - INFO - epoch 108 step 108/183 loss 0.126041 lr 0.00004169
+2026-11-18 04:33:49,966 - train - INFO - time for last 36 steps: 44.48s
+2026-11-18 04:34:35,975 - train - INFO - epoch 108 step 144/183 loss 0.125495 lr 0.00004155
+2026-11-18 04:34:35,976 - train - INFO - time for last 36 steps: 46.01s
+2026-11-18 04:35:22,333 - train - INFO - epoch 108 step 180/183 loss 0.125265 lr 0.00004141
+2026-11-18 04:35:22,333 - train - INFO - time for last 36 steps: 46.36s
+2026-11-18 04:36:22,488 - train - INFO - Epoch 108 Eval -> MSE: 244.119095 | R2: -422.353180 | PLCC: 0.987257 | SRCC: 0.984745
+2026-11-18 04:37:11,258 - train - INFO - epoch 109 step 36/183 loss 0.125612 lr 0.00004126
+2026-11-18 04:37:11,259 - train - INFO - time for last 36 steps: 48.77s
+2026-11-18 04:37:57,476 - train - INFO - epoch 109 step 72/183 loss 0.126225 lr 0.00004113
+2026-11-18 04:37:57,476 - train - INFO - time for last 36 steps: 46.22s
+2026-11-18 04:38:39,762 - train - INFO - epoch 109 step 108/183 loss 0.125456 lr 0.00004099
+2026-11-18 04:38:39,762 - train - INFO - time for last 36 steps: 42.29s
+2026-11-18 04:39:24,968 - train - INFO - epoch 109 step 144/183 loss 0.125618 lr 0.00004085
+2026-11-18 04:39:24,969 - train - INFO - time for last 36 steps: 45.21s
+2026-11-18 04:40:12,593 - train - INFO - epoch 109 step 180/183 loss 0.125300 lr 0.00004071
+2026-11-18 04:40:12,594 - train - INFO - time for last 36 steps: 47.62s
+2026-11-18 04:41:13,562 - train - INFO - Epoch 109 Eval -> MSE: 241.609787 | R2: -418.001526 | PLCC: 0.990156 | SRCC: 0.986821
+2026-11-18 04:41:58,567 - train - INFO - epoch 110 step 36/183 loss 0.125204 lr 0.00004056
+2026-11-18 04:41:58,568 - train - INFO - time for last 36 steps: 45.00s
+2026-11-18 04:42:44,955 - train - INFO - epoch 110 step 72/183 loss 0.125150 lr 0.00004043
+2026-11-18 04:42:44,956 - train - INFO - time for last 36 steps: 46.39s
+2026-11-18 04:43:31,414 - train - INFO - epoch 110 step 108/183 loss 0.125186 lr 0.00004029
+2026-11-18 04:43:31,415 - train - INFO - time for last 36 steps: 46.46s
+2026-11-18 04:44:15,208 - train - INFO - epoch 110 step 144/183 loss 0.125361 lr 0.00004015
+2026-11-18 04:44:15,208 - train - INFO - time for last 36 steps: 43.79s
+2026-11-18 04:45:03,632 - train - INFO - epoch 110 step 180/183 loss 0.125193 lr 0.00004002
+2026-11-18 04:45:03,632 - train - INFO - time for last 36 steps: 48.42s
+2026-11-18 04:46:04,740 - train - INFO - Epoch 110 Eval -> MSE: 236.679718 | R2: -409.451752 | PLCC: 0.990424 | SRCC: 0.987789
+2026-11-18 04:46:53,002 - train - INFO - epoch 111 step 36/183 loss 0.125217 lr 0.00003987
+2026-11-18 04:46:53,003 - train - INFO - time for last 36 steps: 48.26s
+2026-11-18 04:47:36,827 - train - INFO - epoch 111 step 72/183 loss 0.125333 lr 0.00003973
+2026-11-18 04:47:36,828 - train - INFO - time for last 36 steps: 43.82s
+2026-11-18 04:48:26,352 - train - INFO - epoch 111 step 108/183 loss 0.125374 lr 0.00003959
+2026-11-18 04:48:26,352 - train - INFO - time for last 36 steps: 49.52s
+2026-11-18 04:49:11,849 - train - INFO - epoch 111 step 144/183 loss 0.125302 lr 0.00003945
+2026-11-18 04:49:11,850 - train - INFO - time for last 36 steps: 45.50s
+2026-11-18 04:49:56,237 - train - INFO - epoch 111 step 180/183 loss 0.125169 lr 0.00003932
+2026-11-18 04:49:56,237 - train - INFO - time for last 36 steps: 44.39s
+2026-11-18 04:50:58,251 - train - INFO - Epoch 111 Eval -> MSE: 242.698563 | R2: -419.889679 | PLCC: 0.990939 | SRCC: 0.988375
+2026-11-18 04:51:45,362 - train - INFO - epoch 112 step 36/183 loss 0.125157 lr 0.00003917
+2026-11-18 04:51:45,362 - train - INFO - time for last 36 steps: 47.11s
+2026-11-18 04:52:30,092 - train - INFO - epoch 112 step 72/183 loss 0.125187 lr 0.00003903
+2026-11-18 04:52:30,092 - train - INFO - time for last 36 steps: 44.73s
+2026-11-18 04:53:14,363 - train - INFO - epoch 112 step 108/183 loss 0.125279 lr 0.00003889
+2026-11-18 04:53:14,364 - train - INFO - time for last 36 steps: 44.27s
+2026-11-18 04:54:00,797 - train - INFO - epoch 112 step 144/183 loss 0.125462 lr 0.00003876
+2026-11-18 04:54:00,797 - train - INFO - time for last 36 steps: 46.43s
+2026-11-18 04:54:45,892 - train - INFO - epoch 112 step 180/183 loss 0.125302 lr 0.00003862
+2026-11-18 04:54:45,893 - train - INFO - time for last 36 steps: 45.10s
+2026-11-18 04:55:48,074 - train - INFO - Epoch 112 Eval -> MSE: 245.504303 | R2: -424.755402 | PLCC: 0.990031 | SRCC: 0.986967
+2026-11-18 04:56:35,583 - train - INFO - epoch 113 step 36/183 loss 0.125602 lr 0.00003847
+2026-11-18 04:56:35,584 - train - INFO - time for last 36 steps: 47.51s
+2026-11-18 04:57:24,059 - train - INFO - epoch 113 step 72/183 loss 0.125363 lr 0.00003833
+2026-11-18 04:57:24,060 - train - INFO - time for last 36 steps: 48.48s
+2026-11-18 04:58:09,092 - train - INFO - epoch 113 step 108/183 loss 0.125156 lr 0.00003820
+2026-11-18 04:58:09,092 - train - INFO - time for last 36 steps: 45.03s
+2026-11-18 04:58:53,224 - train - INFO - epoch 113 step 144/183 loss 0.125212 lr 0.00003806
+2026-11-18 04:58:53,225 - train - INFO - time for last 36 steps: 44.13s
+2026-11-18 04:59:37,873 - train - INFO - epoch 113 step 180/183 loss 0.125253 lr 0.00003792
+2026-11-18 04:59:37,874 - train - INFO - time for last 36 steps: 44.65s
+2026-11-18 05:00:39,976 - train - INFO - Epoch 113 Eval -> MSE: 240.037033 | R2: -415.274048 | PLCC: 0.990959 | SRCC: 0.988411
+2026-11-18 05:01:24,765 - train - INFO - epoch 114 step 36/183 loss 0.125159 lr 0.00003777
+2026-11-18 05:01:24,765 - train - INFO - time for last 36 steps: 44.79s
+2026-11-18 05:02:10,300 - train - INFO - epoch 114 step 72/183 loss 0.125158 lr 0.00003764
+2026-11-18 05:02:10,303 - train - INFO - time for last 36 steps: 45.54s
+2026-11-18 05:02:57,606 - train - INFO - epoch 114 step 108/183 loss 0.125222 lr 0.00003750
+2026-11-18 05:02:57,606 - train - INFO - time for last 36 steps: 47.30s
+2026-11-18 05:03:44,357 - train - INFO - epoch 114 step 144/183 loss 0.125162 lr 0.00003736
+2026-11-18 05:03:44,357 - train - INFO - time for last 36 steps: 46.75s
+2026-11-18 05:04:30,797 - train - INFO - epoch 114 step 180/183 loss 0.125187 lr 0.00003722
+2026-11-18 05:04:30,797 - train - INFO - time for last 36 steps: 46.44s
+2026-11-18 05:05:32,360 - train - INFO - Epoch 114 Eval -> MSE: 246.701385 | R2: -426.831390 | PLCC: 0.992676 | SRCC: 0.989529
+2026-11-18 05:06:21,296 - train - INFO - epoch 115 step 36/183 loss 0.125221 lr 0.00003708
+2026-11-18 05:06:21,297 - train - INFO - time for last 36 steps: 48.94s
+2026-11-18 05:07:05,062 - train - INFO - epoch 115 step 72/183 loss 0.125226 lr 0.00003694
+2026-11-18 05:07:05,062 - train - INFO - time for last 36 steps: 43.77s
+2026-11-18 05:07:51,092 - train - INFO - epoch 115 step 108/183 loss 0.125173 lr 0.00003680
+2026-11-18 05:07:51,093 - train - INFO - time for last 36 steps: 46.03s
+2026-11-18 05:08:36,417 - train - INFO - epoch 115 step 144/183 loss 0.125135 lr 0.00003667
+2026-11-18 05:08:36,418 - train - INFO - time for last 36 steps: 45.32s
+2026-11-18 05:09:22,501 - train - INFO - epoch 115 step 180/183 loss 0.125356 lr 0.00003653
+2026-11-18 05:09:22,501 - train - INFO - time for last 36 steps: 46.08s
+2026-11-18 05:10:22,015 - train - INFO - Epoch 115 Eval -> MSE: 241.817123 | R2: -418.361084 | PLCC: 0.991375 | SRCC: 0.988665
+2026-11-18 05:11:11,813 - train - INFO - epoch 116 step 36/183 loss 0.125208 lr 0.00003638
+2026-11-18 05:11:11,813 - train - INFO - time for last 36 steps: 49.80s
+2026-11-18 05:11:58,782 - train - INFO - epoch 116 step 72/183 loss 0.125266 lr 0.00003624
+2026-11-18 05:11:58,783 - train - INFO - time for last 36 steps: 46.97s
+2026-11-18 05:12:43,864 - train - INFO - epoch 116 step 108/183 loss 0.125201 lr 0.00003611
+2026-11-18 05:12:43,864 - train - INFO - time for last 36 steps: 45.08s
+2026-11-18 05:13:29,022 - train - INFO - epoch 116 step 144/183 loss 0.125159 lr 0.00003597
+2026-11-18 05:13:29,022 - train - INFO - time for last 36 steps: 45.16s
+2026-11-18 05:14:13,370 - train - INFO - epoch 116 step 180/183 loss 0.125146 lr 0.00003583
+2026-11-18 05:14:13,371 - train - INFO - time for last 36 steps: 44.35s
+2026-11-18 05:15:16,662 - train - INFO - Epoch 116 Eval -> MSE: 237.696716 | R2: -411.215424 | PLCC: 0.991487 | SRCC: 0.987776
+2026-11-18 05:16:04,727 - train - INFO - epoch 117 step 36/183 loss 0.125204 lr 0.00003569
+2026-11-18 05:16:04,728 - train - INFO - time for last 36 steps: 48.06s
+2026-11-18 05:16:49,585 - train - INFO - epoch 117 step 72/183 loss 0.125228 lr 0.00003555
+2026-11-18 05:16:49,586 - train - INFO - time for last 36 steps: 44.86s
+2026-11-18 05:17:33,453 - train - INFO - epoch 117 step 108/183 loss 0.125193 lr 0.00003541
+2026-11-18 05:17:33,454 - train - INFO - time for last 36 steps: 43.87s
+2026-11-18 05:18:19,588 - train - INFO - epoch 117 step 144/183 loss 0.125188 lr 0.00003528
+2026-11-18 05:18:19,590 - train - INFO - time for last 36 steps: 46.14s
+2026-11-18 05:19:04,897 - train - INFO - epoch 117 step 180/183 loss 0.125210 lr 0.00003514
+2026-11-18 05:19:04,897 - train - INFO - time for last 36 steps: 45.31s
+2026-11-18 05:20:06,240 - train - INFO - Epoch 117 Eval -> MSE: 230.574402 | R2: -398.863861 | PLCC: 0.990659 | SRCC: 0.987836
+2026-11-18 05:20:53,687 - train - INFO - epoch 118 step 36/183 loss 0.125198 lr 0.00003499
+2026-11-18 05:20:53,688 - train - INFO - time for last 36 steps: 47.45s
+2026-11-18 05:21:40,905 - train - INFO - epoch 118 step 72/183 loss 0.125223 lr 0.00003486
+2026-11-18 05:21:40,905 - train - INFO - time for last 36 steps: 47.22s
+2026-11-18 05:22:26,539 - train - INFO - epoch 118 step 108/183 loss 0.125317 lr 0.00003472
+2026-11-18 05:22:26,540 - train - INFO - time for last 36 steps: 45.63s
+2026-11-18 05:23:12,269 - train - INFO - epoch 118 step 144/183 loss 0.125181 lr 0.00003458
+2026-11-18 05:23:12,269 - train - INFO - time for last 36 steps: 45.73s
+2026-11-18 05:23:59,989 - train - INFO - epoch 118 step 180/183 loss 0.125212 lr 0.00003445
+2026-11-18 05:23:59,990 - train - INFO - time for last 36 steps: 47.72s
+2026-11-18 05:25:01,731 - train - INFO - Epoch 118 Eval -> MSE: 236.830276 | R2: -409.712860 | PLCC: 0.992095 | SRCC: 0.989063
+2026-11-18 05:25:49,282 - train - INFO - epoch 119 step 36/183 loss 0.125239 lr 0.00003430
+2026-11-18 05:25:49,282 - train - INFO - time for last 36 steps: 47.55s
+2026-11-18 05:26:33,994 - train - INFO - epoch 119 step 72/183 loss 0.125182 lr 0.00003416
+2026-11-18 05:26:33,994 - train - INFO - time for last 36 steps: 44.71s
+2026-11-18 05:27:19,879 - train - INFO - epoch 119 step 108/183 loss 0.125200 lr 0.00003403
+2026-11-18 05:27:19,880 - train - INFO - time for last 36 steps: 45.89s
+2026-11-18 05:28:04,713 - train - INFO - epoch 119 step 144/183 loss 0.125203 lr 0.00003389
+2026-11-18 05:28:04,713 - train - INFO - time for last 36 steps: 44.83s
+2026-11-18 05:28:51,596 - train - INFO - epoch 119 step 180/183 loss 0.125188 lr 0.00003376
+2026-11-18 05:28:51,597 - train - INFO - time for last 36 steps: 46.88s
+2026-11-18 05:29:53,392 - train - INFO - Epoch 119 Eval -> MSE: 234.999771 | R2: -406.538361 | PLCC: 0.991282 | SRCC: 0.987675
+2026-11-18 05:30:43,065 - train - INFO - epoch 120 step 36/183 loss 0.125180 lr 0.00003361
+2026-11-18 05:30:43,066 - train - INFO - time for last 36 steps: 49.67s
+2026-11-18 05:31:28,632 - train - INFO - epoch 120 step 72/183 loss 0.125114 lr 0.00003348
+2026-11-18 05:31:28,632 - train - INFO - time for last 36 steps: 45.57s
+2026-11-18 05:32:14,468 - train - INFO - epoch 120 step 108/183 loss 0.125176 lr 0.00003334
+2026-11-18 05:32:14,469 - train - INFO - time for last 36 steps: 45.84s
+2026-11-18 05:33:02,723 - train - INFO - epoch 120 step 144/183 loss 0.125238 lr 0.00003320
+2026-11-18 05:33:02,724 - train - INFO - time for last 36 steps: 48.25s
+2026-11-18 05:33:46,463 - train - INFO - epoch 120 step 180/183 loss 0.125221 lr 0.00003307
+2026-11-18 05:33:46,464 - train - INFO - time for last 36 steps: 43.74s
+2026-11-18 05:34:47,738 - train - INFO - Epoch 120 Eval -> MSE: 233.035461 | R2: -403.131836 | PLCC: 0.987924 | SRCC: 0.985217
+2026-11-18 05:35:35,604 - train - INFO - epoch 121 step 36/183 loss 0.125295 lr 0.00003292
+2026-11-18 05:35:35,605 - train - INFO - time for last 36 steps: 47.86s
+2026-11-18 05:36:21,304 - train - INFO - epoch 121 step 72/183 loss 0.125176 lr 0.00003279
+2026-11-18 05:36:21,305 - train - INFO - time for last 36 steps: 45.70s
+2026-11-18 05:37:03,819 - train - INFO - epoch 121 step 108/183 loss 0.125197 lr 0.00003265
+2026-11-18 05:37:03,820 - train - INFO - time for last 36 steps: 42.51s
+2026-11-18 05:37:49,698 - train - INFO - epoch 121 step 144/183 loss 0.125278 lr 0.00003252
+2026-11-18 05:37:49,698 - train - INFO - time for last 36 steps: 45.88s
+2026-11-18 05:38:38,016 - train - INFO - epoch 121 step 180/183 loss 0.125165 lr 0.00003238
+2026-11-18 05:38:38,016 - train - INFO - time for last 36 steps: 48.32s
+2026-11-18 05:39:40,367 - train - INFO - Epoch 121 Eval -> MSE: 235.187500 | R2: -406.863922 | PLCC: 0.992413 | SRCC: 0.988526
+2026-11-18 05:40:27,441 - train - INFO - epoch 122 step 36/183 loss 0.125274 lr 0.00003224
+2026-11-18 05:40:27,441 - train - INFO - time for last 36 steps: 47.07s
+2026-11-18 05:41:11,360 - train - INFO - epoch 122 step 72/183 loss 0.125167 lr 0.00003210
+2026-11-18 05:41:11,361 - train - INFO - time for last 36 steps: 43.92s
+2026-11-18 05:41:57,376 - train - INFO - epoch 122 step 108/183 loss 0.125180 lr 0.00003197
+2026-11-18 05:41:57,376 - train - INFO - time for last 36 steps: 46.02s
+2026-11-18 05:42:46,863 - train - INFO - epoch 122 step 144/183 loss 0.125290 lr 0.00003183
+2026-11-18 05:42:46,863 - train - INFO - time for last 36 steps: 49.49s
+2026-11-18 05:43:33,199 - train - INFO - epoch 122 step 180/183 loss 0.125227 lr 0.00003170
+2026-11-18 05:43:33,200 - train - INFO - time for last 36 steps: 46.34s
+2026-11-18 05:44:32,664 - train - INFO - Epoch 122 Eval -> MSE: 231.629562 | R2: -400.693726 | PLCC: 0.990503 | SRCC: 0.987563
+2026-11-18 05:45:19,239 - train - INFO - epoch 123 step 36/183 loss 0.125337 lr 0.00003155
+2026-11-18 05:45:19,240 - train - INFO - time for last 36 steps: 46.57s
+2026-11-18 05:46:03,711 - train - INFO - epoch 123 step 72/183 loss 0.125315 lr 0.00003142
+2026-11-18 05:46:03,711 - train - INFO - time for last 36 steps: 44.47s
+2026-11-18 05:46:49,975 - train - INFO - epoch 123 step 108/183 loss 0.125628 lr 0.00003128
+2026-11-18 05:46:49,976 - train - INFO - time for last 36 steps: 46.26s
+2026-11-18 05:47:37,056 - train - INFO - epoch 123 step 144/183 loss 0.125161 lr 0.00003115
+2026-11-18 05:47:37,056 - train - INFO - time for last 36 steps: 47.08s
+2026-11-18 05:48:22,974 - train - INFO - epoch 123 step 180/183 loss 0.125268 lr 0.00003102
+2026-11-18 05:48:22,975 - train - INFO - time for last 36 steps: 45.92s
+2026-11-18 05:49:22,997 - train - INFO - Epoch 123 Eval -> MSE: 237.191483 | R2: -410.339264 | PLCC: 0.990694 | SRCC: 0.987337
+2026-11-18 05:50:10,723 - train - INFO - epoch 124 step 36/183 loss 0.125182 lr 0.00003087
+2026-11-18 05:50:10,724 - train - INFO - time for last 36 steps: 47.73s
+2026-11-18 05:50:56,162 - train - INFO - epoch 124 step 72/183 loss 0.125163 lr 0.00003074
+2026-11-18 05:50:56,162 - train - INFO - time for last 36 steps: 45.44s
+2026-11-18 05:51:41,221 - train - INFO - epoch 124 step 108/183 loss 0.125217 lr 0.00003060
+2026-11-18 05:51:41,222 - train - INFO - time for last 36 steps: 45.06s
+2026-11-18 05:52:26,478 - train - INFO - epoch 124 step 144/183 loss 0.125126 lr 0.00003047
+2026-11-18 05:52:26,479 - train - INFO - time for last 36 steps: 45.26s
+2026-11-18 05:53:12,566 - train - INFO - epoch 124 step 180/183 loss 0.125114 lr 0.00003034
+2026-11-18 05:53:12,566 - train - INFO - time for last 36 steps: 46.09s
+2026-11-18 05:54:13,490 - train - INFO - Epoch 124 Eval -> MSE: 234.054764 | R2: -404.899536 | PLCC: 0.992271 | SRCC: 0.989529
+2026-11-18 05:54:58,845 - train - INFO - epoch 125 step 36/183 loss 0.125259 lr 0.00003019
+2026-11-18 05:54:58,845 - train - INFO - time for last 36 steps: 45.35s
+2026-11-18 05:55:46,456 - train - INFO - epoch 125 step 72/183 loss 0.125128 lr 0.00003006
+2026-11-18 05:55:46,457 - train - INFO - time for last 36 steps: 47.61s
+2026-11-18 05:56:34,685 - train - INFO - epoch 125 step 108/183 loss 0.125111 lr 0.00002993
+2026-11-18 05:56:34,685 - train - INFO - time for last 36 steps: 48.23s
+2026-11-18 05:57:21,865 - train - INFO - epoch 125 step 144/183 loss 0.125181 lr 0.00002979
+2026-11-18 05:57:21,865 - train - INFO - time for last 36 steps: 47.18s
+2026-11-18 05:58:07,808 - train - INFO - epoch 125 step 180/183 loss 0.125143 lr 0.00002966
+2026-11-18 05:58:07,808 - train - INFO - time for last 36 steps: 45.94s
+2026-11-18 05:59:08,935 - train - INFO - Epoch 125 Eval -> MSE: 239.532043 | R2: -414.398254 | PLCC: 0.992322 | SRCC: 0.989282
+2026-11-18 05:59:54,887 - train - INFO - epoch 126 step 36/183 loss 0.125155 lr 0.00002952
+2026-11-18 05:59:54,888 - train - INFO - time for last 36 steps: 45.95s
+2026-11-18 06:00:43,797 - train - INFO - epoch 126 step 72/183 loss 0.125142 lr 0.00002939
+2026-11-18 06:00:43,797 - train - INFO - time for last 36 steps: 48.91s
+2026-11-18 06:01:29,267 - train - INFO - epoch 126 step 108/183 loss 0.125134 lr 0.00002925
+2026-11-18 06:01:29,268 - train - INFO - time for last 36 steps: 45.47s
+2026-11-18 06:02:14,250 - train - INFO - epoch 126 step 144/183 loss 0.125136 lr 0.00002912
+2026-11-18 06:02:14,251 - train - INFO - time for last 36 steps: 44.98s
+2026-11-18 06:02:57,728 - train - INFO - epoch 126 step 180/183 loss 0.125137 lr 0.00002899
+2026-11-18 06:02:57,728 - train - INFO - time for last 36 steps: 43.48s
+2026-11-18 06:03:57,992 - train - INFO - Epoch 126 Eval -> MSE: 237.832596 | R2: -411.451080 | PLCC: 0.990923 | SRCC: 0.988437
+2026-11-18 06:04:45,932 - train - INFO - epoch 127 step 36/183 loss 0.125109 lr 0.00002885
+2026-11-18 06:04:45,932 - train - INFO - time for last 36 steps: 47.94s
+2026-11-18 06:05:32,903 - train - INFO - epoch 127 step 72/183 loss 0.125124 lr 0.00002871
+2026-11-18 06:05:32,904 - train - INFO - time for last 36 steps: 46.97s
+2026-11-18 06:06:20,747 - train - INFO - epoch 127 step 108/183 loss 0.125168 lr 0.00002858
+2026-11-18 06:06:20,747 - train - INFO - time for last 36 steps: 47.84s
+2026-11-18 06:07:06,996 - train - INFO - epoch 127 step 144/183 loss 0.125141 lr 0.00002845
+2026-11-18 06:07:06,997 - train - INFO - time for last 36 steps: 46.25s
+2026-11-18 06:07:52,559 - train - INFO - epoch 127 step 180/183 loss 0.125216 lr 0.00002832
+2026-11-18 06:07:52,559 - train - INFO - time for last 36 steps: 45.56s
+2026-11-18 06:08:54,012 - train - INFO - Epoch 127 Eval -> MSE: 241.011765 | R2: -416.964417 | PLCC: 0.991015 | SRCC: 0.987315
+2026-11-18 06:09:41,521 - train - INFO - epoch 128 step 36/183 loss 0.125107 lr 0.00002818
+2026-11-18 06:09:41,521 - train - INFO - time for last 36 steps: 47.51s
+2026-11-18 06:10:27,706 - train - INFO - epoch 128 step 72/183 loss 0.125100 lr 0.00002805
+2026-11-18 06:10:27,706 - train - INFO - time for last 36 steps: 46.18s
+2026-11-18 06:11:12,674 - train - INFO - epoch 128 step 108/183 loss 0.125131 lr 0.00002792
+2026-11-18 06:11:12,674 - train - INFO - time for last 36 steps: 44.97s
+2026-11-18 06:11:57,869 - train - INFO - epoch 128 step 144/183 loss 0.125210 lr 0.00002778
+2026-11-18 06:11:57,869 - train - INFO - time for last 36 steps: 45.19s
+2026-11-18 06:12:41,213 - train - INFO - epoch 128 step 180/183 loss 0.125102 lr 0.00002765
+2026-11-18 06:12:41,213 - train - INFO - time for last 36 steps: 43.34s
+2026-11-18 06:13:44,019 - train - INFO - Epoch 128 Eval -> MSE: 238.354401 | R2: -412.355988 | PLCC: 0.990658 | SRCC: 0.988174
+2026-11-18 12:17:04,940 - train - INFO - starting training script
+2026-11-18 12:17:04,940 - train - INFO - device: cuda
+2026-11-18 12:17:04,978 - train - INFO - dataset loaded, train set size:183, val set size:45
+2026-11-18 12:17:06,619 - train - INFO - model loaded
+2026-11-18 12:17:35,952 - train - INFO - epoch 129 step 36/183 loss 0.125134 lr 0.00002751
+2026-11-18 12:17:35,953 - train - INFO - time for last 36 steps: 28.51s
+2026-11-18 12:18:02,459 - train - INFO - epoch 129 step 72/183 loss 0.125342 lr 0.00002738
+2026-11-18 12:18:02,459 - train - INFO - time for last 36 steps: 26.51s
+2026-11-18 12:18:30,960 - train - INFO - epoch 129 step 108/183 loss 0.125176 lr 0.00002725
+2026-11-18 12:18:30,960 - train - INFO - time for last 36 steps: 28.50s
+2026-11-18 12:18:56,151 - train - INFO - epoch 129 step 144/183 loss 0.125139 lr 0.00002712
+2026-11-18 12:18:56,151 - train - INFO - time for last 36 steps: 25.19s
+2026-11-18 12:19:23,714 - train - INFO - epoch 129 step 180/183 loss 0.125114 lr 0.00002699
+2026-11-18 12:19:23,714 - train - INFO - time for last 36 steps: 27.56s
+2026-11-18 12:20:01,413 - train - INFO - Epoch 129 Eval -> MSE: 237.391373 | R2: -410.685883 | PLCC: 0.992769 | SRCC: 0.989460
+sota model updated
+2026-11-18 12:20:30,332 - train - INFO - epoch 130 step 36/183 loss 0.125105 lr 0.00002685
+2026-11-18 12:20:30,332 - train - INFO - time for last 36 steps: 28.38s
+2026-11-18 12:20:58,089 - train - INFO - epoch 130 step 72/183 loss 0.125125 lr 0.00002672
+2026-11-18 12:20:58,090 - train - INFO - time for last 36 steps: 27.76s
+2026-11-18 12:21:24,488 - train - INFO - epoch 130 step 108/183 loss 0.125087 lr 0.00002659
+2026-11-18 12:21:24,488 - train - INFO - time for last 36 steps: 26.40s
+2026-11-18 12:21:51,652 - train - INFO - epoch 130 step 144/183 loss 0.125145 lr 0.00002646
+2026-11-18 12:21:51,652 - train - INFO - time for last 36 steps: 27.16s
+2026-11-18 12:22:20,205 - train - INFO - epoch 130 step 180/183 loss 0.125143 lr 0.00002633
+2026-11-18 12:22:20,205 - train - INFO - time for last 36 steps: 28.55s
+2026-11-18 12:22:55,947 - train - INFO - Epoch 130 Eval -> MSE: 239.229996 | R2: -413.874451 | PLCC: 0.990739 | SRCC: 0.988050
+2026-11-18 12:23:24,699 - train - INFO - epoch 131 step 36/183 loss 0.125101 lr 0.00002619
+2026-11-18 12:23:24,699 - train - INFO - time for last 36 steps: 28.75s
+2026-11-18 12:23:52,041 - train - INFO - epoch 131 step 72/183 loss 0.125115 lr 0.00002606
+2026-11-18 12:23:52,041 - train - INFO - time for last 36 steps: 27.34s
+2026-11-18 12:24:18,802 - train - INFO - epoch 131 step 108/183 loss 0.125130 lr 0.00002594
+2026-11-18 12:24:18,802 - train - INFO - time for last 36 steps: 26.76s
+2026-11-18 12:24:46,191 - train - INFO - epoch 131 step 144/183 loss 0.125153 lr 0.00002581
+2026-11-18 12:24:46,192 - train - INFO - time for last 36 steps: 27.39s
+2026-11-18 12:25:12,641 - train - INFO - epoch 131 step 180/183 loss 0.125143 lr 0.00002568
+2026-11-18 12:25:12,641 - train - INFO - time for last 36 steps: 26.45s
+2026-11-18 12:25:50,486 - train - INFO - Epoch 131 Eval -> MSE: 236.487274 | R2: -409.118011 | PLCC: 0.991922 | SRCC: 0.988202
+2026-11-18 12:26:18,543 - train - INFO - epoch 132 step 36/183 loss 0.125099 lr 0.00002554
+2026-11-18 12:26:18,544 - train - INFO - time for last 36 steps: 28.06s
+2026-11-18 12:26:46,492 - train - INFO - epoch 132 step 72/183 loss 0.125121 lr 0.00002541
+2026-11-18 12:26:46,492 - train - INFO - time for last 36 steps: 27.95s
+2026-11-18 12:27:13,867 - train - INFO - epoch 132 step 108/183 loss 0.125135 lr 0.00002528
+2026-11-18 12:27:13,867 - train - INFO - time for last 36 steps: 27.38s
+2026-11-18 12:27:40,709 - train - INFO - epoch 132 step 144/183 loss 0.125118 lr 0.00002516
+2026-11-18 12:27:40,709 - train - INFO - time for last 36 steps: 26.84s
+2026-11-18 12:28:08,390 - train - INFO - epoch 132 step 180/183 loss 0.125184 lr 0.00002503
+2026-11-18 12:28:08,390 - train - INFO - time for last 36 steps: 27.68s
+2026-11-18 12:28:45,671 - train - INFO - Epoch 132 Eval -> MSE: 234.225647 | R2: -405.195892 | PLCC: 0.991740 | SRCC: 0.987749
+2026-11-18 12:29:13,547 - train - INFO - epoch 133 step 36/183 loss 0.125098 lr 0.00002489
+2026-11-18 12:29:13,547 - train - INFO - time for last 36 steps: 27.88s
+2026-11-18 12:29:58,020 - train - INFO - epoch 133 step 72/183 loss 0.125089 lr 0.00002476
+2026-11-18 12:29:58,020 - train - INFO - time for last 36 steps: 44.47s
+2026-11-18 12:30:46,377 - train - INFO - epoch 133 step 108/183 loss 0.125162 lr 0.00002464
+2026-11-18 12:30:46,377 - train - INFO - time for last 36 steps: 48.36s
+2026-11-18 12:31:31,632 - train - INFO - epoch 133 step 144/183 loss 0.125110 lr 0.00002451
+2026-11-18 12:31:31,632 - train - INFO - time for last 36 steps: 45.25s
+2026-11-18 12:32:17,801 - train - INFO - epoch 133 step 180/183 loss 0.125204 lr 0.00002438
+2026-11-18 12:32:17,801 - train - INFO - time for last 36 steps: 46.17s
+2026-11-18 12:33:19,052 - train - INFO - Epoch 133 Eval -> MSE: 234.421478 | R2: -405.535492 | PLCC: 0.993280 | SRCC: 0.990455
+sota model updated
+2026-11-18 14:04:53,510 - train - INFO - starting training script
+2026-11-18 14:04:53,510 - train - INFO - device: cuda
+2026-11-18 14:04:53,572 - train - INFO - dataset loaded, train set size:183, val set size:45
+2026-11-18 14:04:56,394 - train - INFO - model loaded
+2026-11-18 14:05:46,158 - train - INFO - epoch 134 step 36/183 loss 0.125115 lr 0.00002425
+2026-11-18 14:05:46,158 - train - INFO - time for last 36 steps: 48.24s
+2026-11-18 14:06:32,347 - train - INFO - epoch 134 step 72/183 loss 0.125221 lr 0.00002412
+2026-11-18 14:06:32,348 - train - INFO - time for last 36 steps: 46.19s
+2026-11-18 14:07:19,410 - train - INFO - epoch 134 step 108/183 loss 0.125109 lr 0.00002400
+2026-11-18 14:07:19,411 - train - INFO - time for last 36 steps: 47.06s
+2026-11-18 14:08:02,689 - train - INFO - epoch 134 step 144/183 loss 0.125121 lr 0.00002387
+2026-11-18 14:08:02,690 - train - INFO - time for last 36 steps: 43.28s
+2026-11-18 14:08:48,596 - train - INFO - epoch 134 step 180/183 loss 0.125118 lr 0.00002374
+2026-11-18 14:08:48,596 - train - INFO - time for last 36 steps: 45.91s
+2026-11-18 14:09:51,016 - train - INFO - Epoch 134 Eval -> MSE: 235.490479 | R2: -407.389374 | PLCC: 0.989920 | SRCC: 0.986651
+sota model updated
+2026-11-18 14:10:39,485 - train - INFO - epoch 135 step 36/183 loss 0.125081 lr 0.00002361
+2026-11-18 14:10:39,486 - train - INFO - time for last 36 steps: 48.04s
+2026-11-18 14:11:50,158 - train - INFO - epoch 135 step 72/183 loss 0.125119 lr 0.00002348
+2026-11-18 14:11:50,159 - train - INFO - time for last 36 steps: 70.67s
+2026-11-18 14:12:54,981 - train - INFO - epoch 135 step 108/183 loss 0.125107 lr 0.00002336
+2026-11-18 14:12:54,981 - train - INFO - time for last 36 steps: 64.82s
+2026-11-18 14:14:04,563 - train - INFO - epoch 135 step 144/183 loss 0.125122 lr 0.00002323
+2026-11-18 14:14:04,563 - train - INFO - time for last 36 steps: 69.58s
+2026-11-18 14:15:17,768 - train - INFO - epoch 135 step 180/183 loss 0.125100 lr 0.00002311
+2026-11-18 14:15:17,769 - train - INFO - time for last 36 steps: 73.21s
+2026-11-18 14:16:47,125 - train - INFO - Epoch 135 Eval -> MSE: 239.370575 | R2: -414.118256 | PLCC: 0.992636 | SRCC: 0.989204
+sota model updated
+2026-11-18 14:18:00,788 - train - INFO - epoch 136 step 36/183 loss 0.125088 lr 0.00002297
+2026-11-18 14:18:00,788 - train - INFO - time for last 36 steps: 72.96s
+2026-11-18 14:19:06,497 - train - INFO - epoch 136 step 72/183 loss 0.125110 lr 0.00002285
+2026-11-18 14:19:06,497 - train - INFO - time for last 36 steps: 65.71s
+2026-11-18 14:20:15,542 - train - INFO - epoch 136 step 108/183 loss 0.125296 lr 0.00002273
+2026-11-18 14:20:15,542 - train - INFO - time for last 36 steps: 69.05s
+2026-11-18 14:21:24,105 - train - INFO - epoch 136 step 144/183 loss 0.125222 lr 0.00002260
+2026-11-18 14:21:24,106 - train - INFO - time for last 36 steps: 68.56s
+2026-11-18 14:22:29,207 - train - INFO - epoch 136 step 180/183 loss 0.125098 lr 0.00002248
+2026-11-18 14:22:29,207 - train - INFO - time for last 36 steps: 65.10s
+2026-11-18 14:23:59,076 - train - INFO - Epoch 136 Eval -> MSE: 236.998779 | R2: -410.005066 | PLCC: 0.991032 | SRCC: 0.988372
+2026-11-18 14:25:09,811 - train - INFO - epoch 137 step 36/183 loss 0.125192 lr 0.00002235
+2026-11-18 14:25:09,812 - train - INFO - time for last 36 steps: 70.73s
+2026-11-18 14:26:20,342 - train - INFO - epoch 137 step 72/183 loss 0.125095 lr 0.00002222
+2026-11-18 14:26:20,342 - train - INFO - time for last 36 steps: 70.53s
+2026-11-18 14:27:29,898 - train - INFO - epoch 137 step 108/183 loss 0.125098 lr 0.00002210
+2026-11-18 14:27:29,898 - train - INFO - time for last 36 steps: 69.56s
+2026-11-18 14:28:39,322 - train - INFO - epoch 137 step 144/183 loss 0.125078 lr 0.00002198
+2026-11-18 14:28:39,323 - train - INFO - time for last 36 steps: 69.42s
+2026-11-18 14:29:48,209 - train - INFO - epoch 137 step 180/183 loss 0.125113 lr 0.00002185
+2026-11-18 14:29:48,210 - train - INFO - time for last 36 steps: 68.89s
+2026-11-18 14:31:22,661 - train - INFO - Epoch 137 Eval -> MSE: 237.302887 | R2: -410.532471 | PLCC: 0.992077 | SRCC: 0.988557
+2026-11-18 14:32:36,177 - train - INFO - epoch 138 step 36/183 loss 0.125054 lr 0.00002172
+2026-11-18 14:32:36,177 - train - INFO - time for last 36 steps: 73.51s
+2026-11-18 14:33:43,101 - train - INFO - epoch 138 step 72/183 loss 0.125041 lr 0.00002160
+2026-11-18 14:33:43,102 - train - INFO - time for last 36 steps: 66.92s
+2026-11-18 14:34:52,478 - train - INFO - epoch 138 step 108/183 loss 0.125123 lr 0.00002148
+2026-11-18 14:34:52,479 - train - INFO - time for last 36 steps: 69.38s
+2026-11-18 14:35:57,186 - train - INFO - epoch 138 step 144/183 loss 0.125118 lr 0.00002136
+2026-11-18 14:35:57,187 - train - INFO - time for last 36 steps: 64.71s
+2026-11-18 14:37:03,862 - train - INFO - epoch 138 step 180/183 loss 0.125160 lr 0.00002123
+2026-11-18 14:37:03,862 - train - INFO - time for last 36 steps: 66.67s
+2026-11-18 14:38:34,250 - train - INFO - Epoch 138 Eval -> MSE: 234.112030 | R2: -404.998840 | PLCC: 0.993280 | SRCC: 0.990195
+sota model updated
+2026-11-18 14:39:44,675 - train - INFO - epoch 139 step 36/183 loss 0.125084 lr 0.00002110
+2026-11-18 14:39:44,676 - train - INFO - time for last 36 steps: 69.78s
+2026-11-18 14:40:56,963 - train - INFO - epoch 139 step 72/183 loss 0.125091 lr 0.00002098
+2026-11-18 14:40:56,963 - train - INFO - time for last 36 steps: 72.29s
+2026-11-18 14:42:09,219 - train - INFO - epoch 139 step 108/183 loss 0.125228 lr 0.00002086
+2026-11-18 14:42:09,220 - train - INFO - time for last 36 steps: 72.26s
+2026-11-18 14:43:19,065 - train - INFO - epoch 139 step 144/183 loss 0.125128 lr 0.00002074
+2026-11-18 14:43:19,066 - train - INFO - time for last 36 steps: 69.85s
+2026-11-18 14:44:29,370 - train - INFO - epoch 139 step 180/183 loss 0.125140 lr 0.00002062
+2026-11-18 14:44:29,370 - train - INFO - time for last 36 steps: 70.30s
+2026-11-18 14:46:02,881 - train - INFO - Epoch 139 Eval -> MSE: 233.722153 | R2: -404.322723 | PLCC: 0.993526 | SRCC: 0.990584
+sota model updated
+2026-11-18 14:47:11,968 - train - INFO - epoch 140 step 36/183 loss 0.125096 lr 0.00002049
+2026-11-18 14:47:11,969 - train - INFO - time for last 36 steps: 68.36s
+2026-11-18 14:48:20,122 - train - INFO - epoch 140 step 72/183 loss 0.125118 lr 0.00002037
+2026-11-18 14:48:20,123 - train - INFO - time for last 36 steps: 68.15s
+2026-11-18 14:49:30,881 - train - INFO - epoch 140 step 108/183 loss 0.125129 lr 0.00002025
+2026-11-18 14:49:30,882 - train - INFO - time for last 36 steps: 70.76s
+2026-11-18 14:50:34,182 - train - INFO - epoch 140 step 144/183 loss 0.125079 lr 0.00002013
+2026-11-18 14:50:34,183 - train - INFO - time for last 36 steps: 63.30s
+2026-11-18 14:51:44,006 - train - INFO - epoch 140 step 180/183 loss 0.125110 lr 0.00002001
+2026-11-18 14:51:44,006 - train - INFO - time for last 36 steps: 69.82s
+2026-11-18 14:53:14,673 - train - INFO - Epoch 140 Eval -> MSE: 235.757706 | R2: -407.852783 | PLCC: 0.992811 | SRCC: 0.989730
+2026-11-18 14:54:26,373 - train - INFO - epoch 141 step 36/183 loss 0.125106 lr 0.00001988
+2026-11-18 14:54:26,374 - train - INFO - time for last 36 steps: 71.70s
+2026-11-18 14:55:37,507 - train - INFO - epoch 141 step 72/183 loss 0.125090 lr 0.00001977
+2026-11-18 14:55:37,508 - train - INFO - time for last 36 steps: 71.13s
+2026-11-18 14:56:47,721 - train - INFO - epoch 141 step 108/183 loss 0.125094 lr 0.00001965
+2026-11-18 14:56:47,722 - train - INFO - time for last 36 steps: 70.21s
+2026-11-18 14:57:56,309 - train - INFO - epoch 141 step 144/183 loss 0.125073 lr 0.00001953
+2026-11-18 14:57:56,309 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 14:59:07,720 - train - INFO - epoch 141 step 180/183 loss 0.125140 lr 0.00001941
+2026-11-18 14:59:07,720 - train - INFO - time for last 36 steps: 71.41s
+2026-11-18 15:00:39,800 - train - INFO - Epoch 141 Eval -> MSE: 238.229172 | R2: -412.138824 | PLCC: 0.993170 | SRCC: 0.990660
+2026-11-18 15:01:47,800 - train - INFO - epoch 142 step 36/183 loss 0.125085 lr 0.00001928
+2026-11-18 15:01:47,801 - train - INFO - time for last 36 steps: 68.00s
+2026-11-18 15:02:54,934 - train - INFO - epoch 142 step 72/183 loss 0.125093 lr 0.00001917
+2026-11-18 15:02:54,935 - train - INFO - time for last 36 steps: 67.13s
+2026-11-18 15:04:00,762 - train - INFO - epoch 142 step 108/183 loss 0.125079 lr 0.00001905
+2026-11-18 15:04:00,762 - train - INFO - time for last 36 steps: 65.83s
+2026-11-18 15:05:06,218 - train - INFO - epoch 142 step 144/183 loss 0.125104 lr 0.00001893
+2026-11-18 15:05:06,218 - train - INFO - time for last 36 steps: 65.46s
+2026-11-18 15:06:14,927 - train - INFO - epoch 142 step 180/183 loss 0.125112 lr 0.00001882
+2026-11-18 15:06:14,927 - train - INFO - time for last 36 steps: 68.71s
+2026-11-18 15:07:51,316 - train - INFO - Epoch 142 Eval -> MSE: 234.186996 | R2: -405.128845 | PLCC: 0.992497 | SRCC: 0.988836
+2026-11-18 15:09:01,229 - train - INFO - epoch 143 step 36/183 loss 0.125121 lr 0.00001869
+2026-11-18 15:09:01,230 - train - INFO - time for last 36 steps: 69.91s
+2026-11-18 15:10:11,493 - train - INFO - epoch 143 step 72/183 loss 0.125081 lr 0.00001857
+2026-11-18 15:10:11,494 - train - INFO - time for last 36 steps: 70.26s
+2026-11-18 15:11:21,011 - train - INFO - epoch 143 step 108/183 loss 0.125089 lr 0.00001846
+2026-11-18 15:11:21,012 - train - INFO - time for last 36 steps: 69.52s
+2026-11-18 15:12:30,861 - train - INFO - epoch 143 step 144/183 loss 0.125076 lr 0.00001834
+2026-11-18 15:12:30,862 - train - INFO - time for last 36 steps: 69.85s
+2026-11-18 15:13:36,239 - train - INFO - epoch 143 step 180/183 loss 0.125109 lr 0.00001823
+2026-11-18 15:13:36,240 - train - INFO - time for last 36 steps: 65.38s
+2026-11-18 15:15:09,090 - train - INFO - Epoch 143 Eval -> MSE: 236.197937 | R2: -408.616241 | PLCC: 0.992853 | SRCC: 0.989929
+2026-11-18 15:16:16,902 - train - INFO - epoch 144 step 36/183 loss 0.125095 lr 0.00001810
+2026-11-18 15:16:16,903 - train - INFO - time for last 36 steps: 67.81s
+2026-11-18 15:17:21,512 - train - INFO - epoch 144 step 72/183 loss 0.125081 lr 0.00001799
+2026-11-18 15:17:21,513 - train - INFO - time for last 36 steps: 64.61s
+2026-11-18 15:18:30,087 - train - INFO - epoch 144 step 108/183 loss 0.125080 lr 0.00001787
+2026-11-18 15:18:30,088 - train - INFO - time for last 36 steps: 68.57s
+2026-11-18 15:19:40,516 - train - INFO - epoch 144 step 144/183 loss 0.125137 lr 0.00001776
+2026-11-18 15:19:40,517 - train - INFO - time for last 36 steps: 70.43s
+2026-11-18 15:20:50,722 - train - INFO - epoch 144 step 180/183 loss 0.125144 lr 0.00001764
+2026-11-18 15:20:50,723 - train - INFO - time for last 36 steps: 70.21s
+2026-11-18 15:22:26,942 - train - INFO - Epoch 144 Eval -> MSE: 236.967224 | R2: -409.950348 | PLCC: 0.993616 | SRCC: 0.990094
+sota model updated
+2026-11-18 15:23:39,597 - train - INFO - epoch 145 step 36/183 loss 0.125074 lr 0.00001752
+2026-11-18 15:23:39,597 - train - INFO - time for last 36 steps: 72.04s
+2026-11-18 15:24:52,402 - train - INFO - epoch 145 step 72/183 loss 0.125101 lr 0.00001741
+2026-11-18 15:24:52,403 - train - INFO - time for last 36 steps: 72.81s
+2026-11-18 15:26:00,515 - train - INFO - epoch 145 step 108/183 loss 0.125163 lr 0.00001730
+2026-11-18 15:26:00,515 - train - INFO - time for last 36 steps: 68.11s
+2026-11-18 15:27:09,497 - train - INFO - epoch 145 step 144/183 loss 0.125114 lr 0.00001718
+2026-11-18 15:27:09,497 - train - INFO - time for last 36 steps: 68.98s
+2026-11-18 15:28:15,557 - train - INFO - epoch 145 step 180/183 loss 0.125115 lr 0.00001707
+2026-11-18 15:28:15,557 - train - INFO - time for last 36 steps: 66.06s
+2026-11-18 15:29:47,096 - train - INFO - Epoch 145 Eval -> MSE: 234.632294 | R2: -405.901093 | PLCC: 0.993814 | SRCC: 0.991043
+sota model updated
+2026-11-18 15:30:56,490 - train - INFO - epoch 146 step 36/183 loss 0.125084 lr 0.00001695
+2026-11-18 15:30:56,491 - train - INFO - time for last 36 steps: 68.71s
+2026-11-18 15:32:01,145 - train - INFO - epoch 146 step 72/183 loss 0.125099 lr 0.00001684
+2026-11-18 15:32:01,146 - train - INFO - time for last 36 steps: 64.65s
+2026-11-18 15:33:14,793 - train - INFO - epoch 146 step 108/183 loss 0.125106 lr 0.00001672
+2026-11-18 15:33:14,794 - train - INFO - time for last 36 steps: 73.65s
+2026-11-18 15:34:21,991 - train - INFO - epoch 146 step 144/183 loss 0.125094 lr 0.00001661
+2026-11-18 15:34:21,992 - train - INFO - time for last 36 steps: 67.20s
+2026-11-18 15:35:32,238 - train - INFO - epoch 146 step 180/183 loss 0.125305 lr 0.00001650
+2026-11-18 15:35:32,239 - train - INFO - time for last 36 steps: 70.25s
+2026-11-18 15:37:07,448 - train - INFO - Epoch 146 Eval -> MSE: 233.905716 | R2: -404.641052 | PLCC: 0.991443 | SRCC: 0.987588
+2026-11-18 15:38:17,485 - train - INFO - epoch 147 step 36/183 loss 0.125109 lr 0.00001638
+2026-11-18 15:38:17,486 - train - INFO - time for last 36 steps: 70.04s
+2026-11-18 15:39:27,166 - train - INFO - epoch 147 step 72/183 loss 0.125092 lr 0.00001627
+2026-11-18 15:39:27,166 - train - INFO - time for last 36 steps: 69.68s
+2026-11-18 15:40:32,031 - train - INFO - epoch 147 step 108/183 loss 0.125062 lr 0.00001616
+2026-11-18 15:40:32,032 - train - INFO - time for last 36 steps: 64.87s
+2026-11-18 15:41:37,991 - train - INFO - epoch 147 step 144/183 loss 0.125117 lr 0.00001605
+2026-11-18 15:41:37,992 - train - INFO - time for last 36 steps: 65.96s
+2026-11-18 15:42:46,654 - train - INFO - epoch 147 step 180/183 loss 0.125082 lr 0.00001594
+2026-11-18 15:42:46,655 - train - INFO - time for last 36 steps: 68.66s
+2026-11-18 15:44:15,355 - train - INFO - Epoch 147 Eval -> MSE: 233.844162 | R2: -404.534302 | PLCC: 0.992808 | SRCC: 0.989541
+2026-11-18 15:45:22,306 - train - INFO - epoch 148 step 36/183 loss 0.125104 lr 0.00001582
+2026-11-18 15:45:22,307 - train - INFO - time for last 36 steps: 66.95s
+2026-11-18 15:46:31,867 - train - INFO - epoch 148 step 72/183 loss 0.125070 lr 0.00001571
+2026-11-18 15:46:31,868 - train - INFO - time for last 36 steps: 69.56s
+2026-11-18 15:47:41,665 - train - INFO - epoch 148 step 108/183 loss 0.125075 lr 0.00001560
+2026-11-18 15:47:41,665 - train - INFO - time for last 36 steps: 69.80s
+2026-11-18 15:48:51,341 - train - INFO - epoch 148 step 144/183 loss 0.125078 lr 0.00001549
+2026-11-18 15:48:51,341 - train - INFO - time for last 36 steps: 69.68s
+2026-11-18 15:50:01,245 - train - INFO - epoch 148 step 180/183 loss 0.125084 lr 0.00001539
+2026-11-18 15:50:01,246 - train - INFO - time for last 36 steps: 69.90s
+2026-11-18 15:51:37,134 - train - INFO - Epoch 148 Eval -> MSE: 232.597321 | R2: -402.372009 | PLCC: 0.992611 | SRCC: 0.989202
+2026-11-18 15:52:47,841 - train - INFO - epoch 149 step 36/183 loss 0.125087 lr 0.00001527
+2026-11-18 15:52:47,842 - train - INFO - time for last 36 steps: 70.71s
+2026-11-18 15:53:55,785 - train - INFO - epoch 149 step 72/183 loss 0.125067 lr 0.00001516
+2026-11-18 15:53:55,786 - train - INFO - time for last 36 steps: 67.94s
+2026-11-18 15:55:01,501 - train - INFO - epoch 149 step 108/183 loss 0.125101 lr 0.00001505
+2026-11-18 15:55:01,502 - train - INFO - time for last 36 steps: 65.72s
+2026-11-18 15:56:10,262 - train - INFO - epoch 149 step 144/183 loss 0.125073 lr 0.00001495
+2026-11-18 15:56:10,263 - train - INFO - time for last 36 steps: 68.76s
+2026-11-18 15:57:13,238 - train - INFO - epoch 149 step 180/183 loss 0.125129 lr 0.00001484
+2026-11-18 15:57:13,239 - train - INFO - time for last 36 steps: 62.98s
+2026-11-18 15:58:45,561 - train - INFO - Epoch 149 Eval -> MSE: 232.935516 | R2: -402.958496 | PLCC: 0.993328 | SRCC: 0.990191
+2026-11-18 15:59:58,407 - train - INFO - epoch 150 step 36/183 loss 0.125106 lr 0.00001472
+2026-11-18 15:59:58,408 - train - INFO - time for last 36 steps: 72.84s
+2026-11-18 16:01:09,248 - train - INFO - epoch 150 step 72/183 loss 0.125071 lr 0.00001462
+2026-11-18 16:01:09,249 - train - INFO - time for last 36 steps: 70.84s
+2026-11-18 16:02:22,210 - train - INFO - epoch 150 step 108/183 loss 0.125102 lr 0.00001451
+2026-11-18 16:02:22,211 - train - INFO - time for last 36 steps: 72.96s
+2026-11-18 16:03:33,194 - train - INFO - epoch 150 step 144/183 loss 0.125095 lr 0.00001441
+2026-11-18 16:03:33,195 - train - INFO - time for last 36 steps: 70.98s
+2026-11-18 16:04:39,162 - train - INFO - epoch 150 step 180/183 loss 0.125064 lr 0.00001430
+2026-11-18 16:04:39,162 - train - INFO - time for last 36 steps: 65.97s
+2026-11-18 16:06:10,072 - train - INFO - Epoch 150 Eval -> MSE: 232.054276 | R2: -401.430267 | PLCC: 0.993559 | SRCC: 0.989645
+2026-11-18 16:07:22,399 - train - INFO - epoch 151 step 36/183 loss 0.125072 lr 0.00001419
+2026-11-18 16:07:22,400 - train - INFO - time for last 36 steps: 72.33s
+2026-11-18 16:08:27,472 - train - INFO - epoch 151 step 72/183 loss 0.125067 lr 0.00001408
+2026-11-18 16:08:27,472 - train - INFO - time for last 36 steps: 65.07s
+2026-11-18 16:09:36,770 - train - INFO - epoch 151 step 108/183 loss 0.125064 lr 0.00001398
+2026-11-18 16:09:36,771 - train - INFO - time for last 36 steps: 69.30s
+2026-11-18 16:10:41,089 - train - INFO - epoch 151 step 144/183 loss 0.125093 lr 0.00001387
+2026-11-18 16:10:41,090 - train - INFO - time for last 36 steps: 64.32s
+2026-11-18 16:11:49,676 - train - INFO - epoch 151 step 180/183 loss 0.125148 lr 0.00001377
+2026-11-18 16:11:49,677 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 16:13:25,014 - train - INFO - Epoch 151 Eval -> MSE: 233.854324 | R2: -404.551941 | PLCC: 0.993631 | SRCC: 0.990111
+2026-11-18 16:14:37,336 - train - INFO - epoch 152 step 36/183 loss 0.125048 lr 0.00001366
+2026-11-18 16:14:37,337 - train - INFO - time for last 36 steps: 72.32s
+2026-11-18 16:15:44,388 - train - INFO - epoch 152 step 72/183 loss 0.125094 lr 0.00001355
+2026-11-18 16:15:44,389 - train - INFO - time for last 36 steps: 67.05s
+2026-11-18 16:16:56,115 - train - INFO - epoch 152 step 108/183 loss 0.125086 lr 0.00001345
+2026-11-18 16:16:56,116 - train - INFO - time for last 36 steps: 71.73s
+2026-11-18 16:18:03,570 - train - INFO - epoch 152 step 144/183 loss 0.125124 lr 0.00001335
+2026-11-18 16:18:03,571 - train - INFO - time for last 36 steps: 67.46s
+2026-11-18 16:19:11,293 - train - INFO - epoch 152 step 180/183 loss 0.125099 lr 0.00001325
+2026-11-18 16:19:11,293 - train - INFO - time for last 36 steps: 67.72s
+2026-11-18 16:20:44,939 - train - INFO - Epoch 152 Eval -> MSE: 230.177887 | R2: -398.176239 | PLCC: 0.991410 | SRCC: 0.988087
+2026-11-18 16:21:54,200 - train - INFO - epoch 153 step 36/183 loss 0.125077 lr 0.00001314
+2026-11-18 16:21:54,200 - train - INFO - time for last 36 steps: 69.26s
+2026-11-18 16:23:01,420 - train - INFO - epoch 153 step 72/183 loss 0.125286 lr 0.00001303
+2026-11-18 16:23:01,421 - train - INFO - time for last 36 steps: 67.22s
+2026-11-18 16:24:13,199 - train - INFO - epoch 153 step 108/183 loss 0.125087 lr 0.00001293
+2026-11-18 16:24:13,200 - train - INFO - time for last 36 steps: 71.78s
+2026-11-18 16:25:15,622 - train - INFO - epoch 153 step 144/183 loss 0.125055 lr 0.00001283
+2026-11-18 16:25:15,623 - train - INFO - time for last 36 steps: 62.42s
+2026-11-18 16:26:24,211 - train - INFO - epoch 153 step 180/183 loss 0.125079 lr 0.00001273
+2026-11-18 16:26:24,212 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 16:27:55,704 - train - INFO - Epoch 153 Eval -> MSE: 230.466614 | R2: -398.676941 | PLCC: 0.991593 | SRCC: 0.988625
+2026-11-18 16:29:04,074 - train - INFO - epoch 154 step 36/183 loss 0.125080 lr 0.00001262
+2026-11-18 16:29:04,074 - train - INFO - time for last 36 steps: 68.37s
+2026-11-18 16:30:15,407 - train - INFO - epoch 154 step 72/183 loss 0.125056 lr 0.00001252
+2026-11-18 16:30:15,408 - train - INFO - time for last 36 steps: 71.33s
+2026-11-18 16:31:25,459 - train - INFO - epoch 154 step 108/183 loss 0.125107 lr 0.00001242
+2026-11-18 16:31:25,460 - train - INFO - time for last 36 steps: 70.05s
+2026-11-18 16:32:32,324 - train - INFO - epoch 154 step 144/183 loss 0.125080 lr 0.00001232
+2026-11-18 16:32:32,325 - train - INFO - time for last 36 steps: 66.87s
+2026-11-18 16:33:41,296 - train - INFO - epoch 154 step 180/183 loss 0.125076 lr 0.00001222
+2026-11-18 16:33:41,297 - train - INFO - time for last 36 steps: 68.97s
+2026-11-18 16:35:11,172 - train - INFO - Epoch 154 Eval -> MSE: 230.298309 | R2: -398.385071 | PLCC: 0.992534 | SRCC: 0.989610
+2026-11-18 16:36:19,261 - train - INFO - epoch 155 step 36/183 loss 0.125109 lr 0.00001212
+2026-11-18 16:36:19,261 - train - INFO - time for last 36 steps: 68.09s
+2026-11-18 16:37:31,552 - train - INFO - epoch 155 step 72/183 loss 0.125082 lr 0.00001202
+2026-11-18 16:37:31,553 - train - INFO - time for last 36 steps: 72.29s
+2026-11-18 16:38:38,494 - train - INFO - epoch 155 step 108/183 loss 0.125089 lr 0.00001192
+2026-11-18 16:38:38,495 - train - INFO - time for last 36 steps: 66.94s
+2026-11-18 16:39:46,021 - train - INFO - epoch 155 step 144/183 loss 0.125076 lr 0.00001182
+2026-11-18 16:39:46,022 - train - INFO - time for last 36 steps: 67.53s
+2026-11-18 16:40:54,814 - train - INFO - epoch 155 step 180/183 loss 0.125066 lr 0.00001173
+2026-11-18 16:40:54,815 - train - INFO - time for last 36 steps: 68.79s
+2026-11-18 16:42:26,934 - train - INFO - Epoch 155 Eval -> MSE: 231.302246 | R2: -400.126099 | PLCC: 0.992845 | SRCC: 0.988936
+2026-11-18 16:43:39,972 - train - INFO - epoch 156 step 36/183 loss 0.125089 lr 0.00001162
+2026-11-18 16:43:39,972 - train - INFO - time for last 36 steps: 73.04s
+2026-11-18 16:44:47,802 - train - INFO - epoch 156 step 72/183 loss 0.125101 lr 0.00001152
+2026-11-18 16:44:47,803 - train - INFO - time for last 36 steps: 67.83s
+2026-11-18 16:45:56,397 - train - INFO - epoch 156 step 108/183 loss 0.125074 lr 0.00001143
+2026-11-18 16:45:56,397 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 16:47:04,407 - train - INFO - epoch 156 step 144/183 loss 0.125070 lr 0.00001133
+2026-11-18 16:47:04,408 - train - INFO - time for last 36 steps: 68.01s
+2026-11-18 16:48:08,059 - train - INFO - epoch 156 step 180/183 loss 0.125070 lr 0.00001124
+2026-11-18 16:48:08,060 - train - INFO - time for last 36 steps: 63.65s
+2026-11-18 16:49:37,590 - train - INFO - Epoch 156 Eval -> MSE: 229.908081 | R2: -397.708313 | PLCC: 0.992731 | SRCC: 0.990014
+2026-11-18 16:50:50,704 - train - INFO - epoch 157 step 36/183 loss 0.125096 lr 0.00001113
+2026-11-18 16:50:50,704 - train - INFO - time for last 36 steps: 73.11s
+2026-11-18 16:51:57,734 - train - INFO - epoch 157 step 72/183 loss 0.125090 lr 0.00001104
+2026-11-18 16:51:57,735 - train - INFO - time for last 36 steps: 67.03s
+2026-11-18 16:53:09,189 - train - INFO - epoch 157 step 108/183 loss 0.125075 lr 0.00001094
+2026-11-18 16:53:09,190 - train - INFO - time for last 36 steps: 71.46s
+2026-11-18 16:54:19,629 - train - INFO - epoch 157 step 144/183 loss 0.125068 lr 0.00001085
+2026-11-18 16:54:19,630 - train - INFO - time for last 36 steps: 70.44s
+2026-11-18 16:55:25,158 - train - INFO - epoch 157 step 180/183 loss 0.125052 lr 0.00001076
+2026-11-18 16:55:25,158 - train - INFO - time for last 36 steps: 65.53s
+2026-11-18 16:56:59,800 - train - INFO - Epoch 157 Eval -> MSE: 228.806412 | R2: -395.797791 | PLCC: 0.992535 | SRCC: 0.988929
+2026-11-18 16:58:11,730 - train - INFO - epoch 158 step 36/183 loss 0.125080 lr 0.00001065
+2026-11-18 16:58:11,730 - train - INFO - time for last 36 steps: 71.93s
+2026-11-18 16:59:20,488 - train - INFO - epoch 158 step 72/183 loss 0.125086 lr 0.00001056
+2026-11-18 16:59:20,489 - train - INFO - time for last 36 steps: 68.76s
+2026-11-18 17:00:28,304 - train - INFO - epoch 158 step 108/183 loss 0.125068 lr 0.00001047
+2026-11-18 17:00:28,305 - train - INFO - time for last 36 steps: 67.82s
+2026-11-18 17:01:30,669 - train - INFO - epoch 158 step 144/183 loss 0.125103 lr 0.00001038
+2026-11-18 17:01:30,669 - train - INFO - time for last 36 steps: 62.36s
+2026-11-18 17:02:40,049 - train - INFO - epoch 158 step 180/183 loss 0.125076 lr 0.00001028
+2026-11-18 17:02:40,050 - train - INFO - time for last 36 steps: 69.38s
+2026-11-18 17:04:10,781 - train - INFO - Epoch 158 Eval -> MSE: 227.660065 | R2: -393.809814 | PLCC: 0.992750 | SRCC: 0.989530
+2026-11-18 17:05:21,041 - train - INFO - epoch 159 step 36/183 loss 0.125070 lr 0.00001019
+2026-11-18 17:05:21,041 - train - INFO - time for last 36 steps: 70.26s
+2026-11-18 17:06:28,880 - train - INFO - epoch 159 step 72/183 loss 0.125098 lr 0.00001009
+2026-11-18 17:06:28,881 - train - INFO - time for last 36 steps: 67.84s
+2026-11-18 17:07:40,986 - train - INFO - epoch 159 step 108/183 loss 0.125062 lr 0.00001000
+2026-11-18 17:07:40,987 - train - INFO - time for last 36 steps: 72.11s
+2026-11-18 17:08:46,449 - train - INFO - epoch 159 step 144/183 loss 0.125064 lr 0.00000991
+2026-11-18 17:08:46,450 - train - INFO - time for last 36 steps: 65.46s
+2026-11-18 17:09:59,145 - train - INFO - epoch 159 step 180/183 loss 0.125081 lr 0.00000982
+2026-11-18 17:09:59,145 - train - INFO - time for last 36 steps: 72.70s
+2026-11-18 17:11:29,881 - train - INFO - Epoch 159 Eval -> MSE: 231.584579 | R2: -400.615723 | PLCC: 0.993179 | SRCC: 0.990273
+2026-11-18 17:12:42,831 - train - INFO - epoch 160 step 36/183 loss 0.125068 lr 0.00000972
+2026-11-18 17:12:42,831 - train - INFO - time for last 36 steps: 72.95s
+2026-11-18 17:13:47,252 - train - INFO - epoch 160 step 72/183 loss 0.125068 lr 0.00000963
+2026-11-18 17:13:47,253 - train - INFO - time for last 36 steps: 64.42s
+2026-11-18 17:14:56,150 - train - INFO - epoch 160 step 108/183 loss 0.125087 lr 0.00000955
+2026-11-18 17:14:56,151 - train - INFO - time for last 36 steps: 68.90s
+2026-11-18 17:16:04,739 - train - INFO - epoch 160 step 144/183 loss 0.125062 lr 0.00000946
+2026-11-18 17:16:04,740 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 17:17:11,531 - train - INFO - epoch 160 step 180/183 loss 0.125083 lr 0.00000937
+2026-11-18 17:17:11,532 - train - INFO - time for last 36 steps: 66.79s
+2026-11-18 17:18:43,174 - train - INFO - Epoch 160 Eval -> MSE: 229.949905 | R2: -397.780853 | PLCC: 0.991988 | SRCC: 0.989013
+2026-11-18 17:19:53,716 - train - INFO - epoch 161 step 36/183 loss 0.125071 lr 0.00000927
+2026-11-18 17:19:53,717 - train - INFO - time for last 36 steps: 70.54s
+2026-11-18 17:21:05,803 - train - INFO - epoch 161 step 72/183 loss 0.125087 lr 0.00000918
+2026-11-18 17:21:05,804 - train - INFO - time for last 36 steps: 72.09s
+2026-11-18 17:22:12,992 - train - INFO - epoch 161 step 108/183 loss 0.125087 lr 0.00000910
+2026-11-18 17:22:12,993 - train - INFO - time for last 36 steps: 67.19s
+2026-11-18 17:23:22,670 - train - INFO - epoch 161 step 144/183 loss 0.125070 lr 0.00000901
+2026-11-18 17:23:22,671 - train - INFO - time for last 36 steps: 69.68s
+2026-11-18 17:24:29,637 - train - INFO - epoch 161 step 180/183 loss 0.125048 lr 0.00000892
+2026-11-18 17:24:29,638 - train - INFO - time for last 36 steps: 66.97s
+2026-11-18 17:26:01,990 - train - INFO - Epoch 161 Eval -> MSE: 230.010696 | R2: -397.886261 | PLCC: 0.991538 | SRCC: 0.988463
+2026-11-18 17:27:12,120 - train - INFO - epoch 162 step 36/183 loss 0.125050 lr 0.00000883
+2026-11-18 17:27:12,121 - train - INFO - time for last 36 steps: 70.13s
+2026-11-18 17:28:18,350 - train - INFO - epoch 162 step 72/183 loss 0.125066 lr 0.00000874
+2026-11-18 17:28:18,350 - train - INFO - time for last 36 steps: 66.23s
+2026-11-18 17:29:24,713 - train - INFO - epoch 162 step 108/183 loss 0.125078 lr 0.00000866
+2026-11-18 17:29:24,714 - train - INFO - time for last 36 steps: 66.36s
+2026-11-18 17:30:30,859 - train - INFO - epoch 162 step 144/183 loss 0.125079 lr 0.00000857
+2026-11-18 17:30:30,860 - train - INFO - time for last 36 steps: 66.15s
+2026-11-18 17:31:38,327 - train - INFO - epoch 162 step 180/183 loss 0.125104 lr 0.00000849
+2026-11-18 17:31:38,327 - train - INFO - time for last 36 steps: 67.47s
+2026-11-18 17:33:13,950 - train - INFO - Epoch 162 Eval -> MSE: 230.939468 | R2: -399.496948 | PLCC: 0.993258 | SRCC: 0.990341
+2026-11-18 17:34:27,424 - train - INFO - epoch 163 step 36/183 loss 0.125082 lr 0.00000840
+2026-11-18 17:34:27,425 - train - INFO - time for last 36 steps: 73.47s
+2026-11-18 17:35:37,475 - train - INFO - epoch 163 step 72/183 loss 0.125090 lr 0.00000831
+2026-11-18 17:35:37,476 - train - INFO - time for last 36 steps: 70.05s
+2026-11-18 17:36:47,560 - train - INFO - epoch 163 step 108/183 loss 0.125038 lr 0.00000823
+2026-11-18 17:36:47,561 - train - INFO - time for last 36 steps: 70.09s
+2026-11-18 17:37:54,874 - train - INFO - epoch 163 step 144/183 loss 0.125078 lr 0.00000815
+2026-11-18 17:37:54,874 - train - INFO - time for last 36 steps: 67.31s
+2026-11-18 17:39:02,430 - train - INFO - epoch 163 step 180/183 loss 0.125080 lr 0.00000806
+2026-11-18 17:39:02,431 - train - INFO - time for last 36 steps: 67.56s
+2026-11-18 17:40:35,196 - train - INFO - Epoch 163 Eval -> MSE: 228.461945 | R2: -395.200409 | PLCC: 0.991942 | SRCC: 0.988821
+2026-11-18 17:41:42,811 - train - INFO - epoch 164 step 36/183 loss 0.125093 lr 0.00000797
+2026-11-18 17:41:42,812 - train - INFO - time for last 36 steps: 67.61s
+2026-11-18 17:42:46,867 - train - INFO - epoch 164 step 72/183 loss 0.125045 lr 0.00000789
+2026-11-18 17:42:46,867 - train - INFO - time for last 36 steps: 64.06s
+2026-11-18 17:43:56,398 - train - INFO - epoch 164 step 108/183 loss 0.125079 lr 0.00000781
+2026-11-18 17:43:56,399 - train - INFO - time for last 36 steps: 69.53s
+2026-11-18 17:45:02,955 - train - INFO - epoch 164 step 144/183 loss 0.125079 lr 0.00000773
+2026-11-18 17:45:02,956 - train - INFO - time for last 36 steps: 66.56s
+2026-11-18 17:46:14,549 - train - INFO - epoch 164 step 180/183 loss 0.125072 lr 0.00000765
+2026-11-18 17:46:14,550 - train - INFO - time for last 36 steps: 71.59s
+2026-11-18 17:47:48,928 - train - INFO - Epoch 164 Eval -> MSE: 228.126480 | R2: -394.618652 | PLCC: 0.993403 | SRCC: 0.990052
+2026-11-18 17:49:01,007 - train - INFO - epoch 165 step 36/183 loss 0.125074 lr 0.00000756
+2026-11-18 17:49:01,008 - train - INFO - time for last 36 steps: 72.08s
+2026-11-18 17:50:11,127 - train - INFO - epoch 165 step 72/183 loss 0.125035 lr 0.00000748
+2026-11-18 17:50:11,128 - train - INFO - time for last 36 steps: 70.12s
+2026-11-18 17:51:21,404 - train - INFO - epoch 165 step 108/183 loss 0.125093 lr 0.00000740
+2026-11-18 17:51:21,404 - train - INFO - time for last 36 steps: 70.28s
+2026-11-18 17:52:28,997 - train - INFO - epoch 165 step 144/183 loss 0.125073 lr 0.00000732
+2026-11-18 17:52:28,997 - train - INFO - time for last 36 steps: 67.59s
+2026-11-18 17:53:32,782 - train - INFO - epoch 165 step 180/183 loss 0.125073 lr 0.00000724
+2026-11-18 17:53:32,783 - train - INFO - time for last 36 steps: 63.79s
+2026-11-18 17:55:03,927 - train - INFO - Epoch 165 Eval -> MSE: 228.383514 | R2: -395.064423 | PLCC: 0.992194 | SRCC: 0.989303
+2026-11-18 17:56:14,642 - train - INFO - epoch 166 step 36/183 loss 0.125068 lr 0.00000716
+2026-11-18 17:56:14,642 - train - INFO - time for last 36 steps: 70.71s
+2026-11-18 17:57:24,591 - train - INFO - epoch 166 step 72/183 loss 0.125071 lr 0.00000708
+2026-11-18 17:57:24,591 - train - INFO - time for last 36 steps: 69.95s
+2026-11-18 17:58:29,140 - train - INFO - epoch 166 step 108/183 loss 0.125099 lr 0.00000700
+2026-11-18 17:58:29,141 - train - INFO - time for last 36 steps: 64.55s
+2026-11-18 17:59:39,672 - train - INFO - epoch 166 step 144/183 loss 0.125073 lr 0.00000692
+2026-11-18 17:59:39,673 - train - INFO - time for last 36 steps: 70.53s
+2026-11-18 18:00:48,374 - train - INFO - epoch 166 step 180/183 loss 0.125060 lr 0.00000685
+2026-11-18 18:00:48,374 - train - INFO - time for last 36 steps: 68.70s
+2026-11-18 18:02:19,344 - train - INFO - Epoch 166 Eval -> MSE: 227.705460 | R2: -393.888519 | PLCC: 0.993195 | SRCC: 0.989097
+2026-11-18 18:03:28,117 - train - INFO - epoch 167 step 36/183 loss 0.125072 lr 0.00000676
+2026-11-18 18:03:28,118 - train - INFO - time for last 36 steps: 68.77s
+2026-11-18 18:04:35,843 - train - INFO - epoch 167 step 72/183 loss 0.125086 lr 0.00000669
+2026-11-18 18:04:35,844 - train - INFO - time for last 36 steps: 67.73s
+2026-11-18 18:05:43,917 - train - INFO - epoch 167 step 108/183 loss 0.125089 lr 0.00000661
+2026-11-18 18:05:43,917 - train - INFO - time for last 36 steps: 68.07s
+2026-11-18 18:06:54,902 - train - INFO - epoch 167 step 144/183 loss 0.125063 lr 0.00000654
+2026-11-18 18:06:54,903 - train - INFO - time for last 36 steps: 70.99s
+2026-11-18 18:07:58,262 - train - INFO - epoch 167 step 180/183 loss 0.125057 lr 0.00000646
+2026-11-18 18:07:58,263 - train - INFO - time for last 36 steps: 63.36s
+2026-11-18 18:09:26,589 - train - INFO - Epoch 167 Eval -> MSE: 227.480606 | R2: -393.498566 | PLCC: 0.992639 | SRCC: 0.988941
+2026-11-18 18:10:37,860 - train - INFO - epoch 168 step 36/183 loss 0.125094 lr 0.00000638
+2026-11-18 18:10:37,860 - train - INFO - time for last 36 steps: 71.27s
+2026-11-18 18:11:43,390 - train - INFO - epoch 168 step 72/183 loss 0.125052 lr 0.00000631
+2026-11-18 18:11:43,391 - train - INFO - time for last 36 steps: 65.53s
+2026-11-18 18:12:56,696 - train - INFO - epoch 168 step 108/183 loss 0.125104 lr 0.00000623
+2026-11-18 18:12:56,697 - train - INFO - time for last 36 steps: 73.31s
+2026-11-18 18:14:04,380 - train - INFO - epoch 168 step 144/183 loss 0.125040 lr 0.00000616
+2026-11-18 18:14:04,381 - train - INFO - time for last 36 steps: 67.68s
+2026-11-18 18:15:15,798 - train - INFO - epoch 168 step 180/183 loss 0.125064 lr 0.00000609
+2026-11-18 18:15:15,799 - train - INFO - time for last 36 steps: 71.42s
+2026-11-18 18:16:48,306 - train - INFO - Epoch 168 Eval -> MSE: 227.724091 | R2: -393.920837 | PLCC: 0.993084 | SRCC: 0.989434
+2026-11-18 18:18:06,583 - train - INFO - epoch 169 step 36/183 loss 0.125047 lr 0.00000601
+2026-11-18 18:18:06,583 - train - INFO - time for last 36 steps: 78.28s
+2026-11-18 18:19:12,857 - train - INFO - epoch 169 step 72/183 loss 0.125069 lr 0.00000594
+2026-11-18 18:19:12,858 - train - INFO - time for last 36 steps: 66.27s
+2026-11-18 18:20:23,719 - train - INFO - epoch 169 step 108/183 loss 0.125056 lr 0.00000586
+2026-11-18 18:20:23,720 - train - INFO - time for last 36 steps: 70.86s
+2026-11-18 18:21:27,084 - train - INFO - epoch 169 step 144/183 loss 0.125101 lr 0.00000579
+2026-11-18 18:21:27,085 - train - INFO - time for last 36 steps: 63.37s
+2026-11-18 18:22:32,534 - train - INFO - epoch 169 step 180/183 loss 0.125062 lr 0.00000572
+2026-11-18 18:22:32,535 - train - INFO - time for last 36 steps: 65.45s
+2026-11-18 18:24:04,325 - train - INFO - Epoch 169 Eval -> MSE: 228.743729 | R2: -395.689087 | PLCC: 0.993941 | SRCC: 0.990126
+sota model updated
+2026-11-18 18:25:17,087 - train - INFO - epoch 170 step 36/183 loss 0.125063 lr 0.00000564
+2026-11-18 18:25:17,088 - train - INFO - time for last 36 steps: 71.97s
+2026-11-18 18:26:25,829 - train - INFO - epoch 170 step 72/183 loss 0.125059 lr 0.00000557
+2026-11-18 18:26:25,829 - train - INFO - time for last 36 steps: 68.74s
+2026-11-18 18:27:37,335 - train - INFO - epoch 170 step 108/183 loss 0.125051 lr 0.00000550
+2026-11-18 18:27:37,336 - train - INFO - time for last 36 steps: 71.51s
+2026-11-18 18:28:45,552 - train - INFO - epoch 170 step 144/183 loss 0.125080 lr 0.00000544
+2026-11-18 18:28:45,553 - train - INFO - time for last 36 steps: 68.22s
+2026-11-18 18:29:54,598 - train - INFO - epoch 170 step 180/183 loss 0.125091 lr 0.00000537
+2026-11-18 18:29:54,598 - train - INFO - time for last 36 steps: 69.05s
+2026-11-18 18:31:28,953 - train - INFO - Epoch 170 Eval -> MSE: 229.234924 | R2: -396.540924 | PLCC: 0.993930 | SRCC: 0.990527
+2026-11-18 18:32:40,399 - train - INFO - epoch 171 step 36/183 loss 0.125094 lr 0.00000529
+2026-11-18 18:32:40,399 - train - INFO - time for last 36 steps: 71.44s
+2026-11-18 18:33:50,066 - train - INFO - epoch 171 step 72/183 loss 0.125069 lr 0.00000522
+2026-11-18 18:33:50,066 - train - INFO - time for last 36 steps: 69.67s
+2026-11-18 18:34:55,459 - train - INFO - epoch 171 step 108/183 loss 0.125065 lr 0.00000516
+2026-11-18 18:34:55,461 - train - INFO - time for last 36 steps: 65.39s
+2026-11-18 18:35:59,697 - train - INFO - epoch 171 step 144/183 loss 0.125055 lr 0.00000509
+2026-11-18 18:35:59,698 - train - INFO - time for last 36 steps: 64.24s
+2026-11-18 18:37:07,184 - train - INFO - epoch 171 step 180/183 loss 0.125071 lr 0.00000502
+2026-11-18 18:37:07,185 - train - INFO - time for last 36 steps: 67.49s
+2026-11-18 18:38:39,752 - train - INFO - Epoch 171 Eval -> MSE: 228.134796 | R2: -394.633057 | PLCC: 0.993902 | SRCC: 0.990571
+2026-11-18 18:39:52,881 - train - INFO - epoch 172 step 36/183 loss 0.125060 lr 0.00000495
+2026-11-18 18:39:52,881 - train - INFO - time for last 36 steps: 73.13s
+2026-11-18 18:41:03,535 - train - INFO - epoch 172 step 72/183 loss 0.125082 lr 0.00000488
+2026-11-18 18:41:03,535 - train - INFO - time for last 36 steps: 70.65s
+2026-11-18 18:42:14,253 - train - INFO - epoch 172 step 108/183 loss 0.125096 lr 0.00000482
+2026-11-18 18:42:14,253 - train - INFO - time for last 36 steps: 70.72s
+2026-11-18 18:43:20,826 - train - INFO - epoch 172 step 144/183 loss 0.125058 lr 0.00000475
+2026-11-18 18:43:20,827 - train - INFO - time for last 36 steps: 66.57s
+2026-11-18 18:44:30,738 - train - INFO - epoch 172 step 180/183 loss 0.125059 lr 0.00000469
+2026-11-18 18:44:30,739 - train - INFO - time for last 36 steps: 69.91s
+2026-11-18 18:46:02,578 - train - INFO - Epoch 172 Eval -> MSE: 228.165909 | R2: -394.687012 | PLCC: 0.993448 | SRCC: 0.989778
+2026-11-18 18:47:11,933 - train - INFO - epoch 173 step 36/183 loss 0.125055 lr 0.00000462
+2026-11-18 18:47:11,933 - train - INFO - time for last 36 steps: 69.35s
+2026-11-18 18:48:18,460 - train - INFO - epoch 173 step 72/183 loss 0.125084 lr 0.00000456
+2026-11-18 18:48:18,461 - train - INFO - time for last 36 steps: 66.53s
+2026-11-18 18:49:22,620 - train - INFO - epoch 173 step 108/183 loss 0.125069 lr 0.00000449
+2026-11-18 18:49:22,620 - train - INFO - time for last 36 steps: 64.16s
+2026-11-18 18:50:30,493 - train - INFO - epoch 173 step 144/183 loss 0.125066 lr 0.00000443
+2026-11-18 18:50:30,494 - train - INFO - time for last 36 steps: 67.87s
+2026-11-18 18:51:38,439 - train - INFO - epoch 173 step 180/183 loss 0.125061 lr 0.00000437
+2026-11-18 18:51:38,440 - train - INFO - time for last 36 steps: 67.95s
+2026-11-18 18:53:12,512 - train - INFO - Epoch 173 Eval -> MSE: 227.998932 | R2: -394.397461 | PLCC: 0.993835 | SRCC: 0.990432
+2026-11-18 18:54:24,040 - train - INFO - epoch 174 step 36/183 loss 0.125070 lr 0.00000430
+2026-11-18 18:54:24,041 - train - INFO - time for last 36 steps: 71.53s
+2026-11-18 18:55:33,308 - train - INFO - epoch 174 step 72/183 loss 0.125061 lr 0.00000424
+2026-11-18 18:55:33,309 - train - INFO - time for last 36 steps: 69.27s
+2026-11-18 18:56:43,187 - train - INFO - epoch 174 step 108/183 loss 0.125064 lr 0.00000418
+2026-11-18 18:56:43,188 - train - INFO - time for last 36 steps: 69.88s
+2026-11-18 18:57:55,186 - train - INFO - epoch 174 step 144/183 loss 0.125055 lr 0.00000412
+2026-11-18 18:57:55,186 - train - INFO - time for last 36 steps: 72.00s
+2026-11-18 18:59:01,502 - train - INFO - epoch 174 step 180/183 loss 0.125074 lr 0.00000405
+2026-11-18 18:59:01,503 - train - INFO - time for last 36 steps: 66.32s
+2026-11-18 19:00:31,799 - train - INFO - Epoch 174 Eval -> MSE: 227.888916 | R2: -394.206665 | PLCC: 0.993579 | SRCC: 0.989893
+2026-11-18 19:01:42,604 - train - INFO - epoch 175 step 36/183 loss 0.125065 lr 0.00000399
+2026-11-18 19:01:42,605 - train - INFO - time for last 36 steps: 70.80s
+2026-11-18 19:02:49,586 - train - INFO - epoch 175 step 72/183 loss 0.125068 lr 0.00000393
+2026-11-18 19:02:49,587 - train - INFO - time for last 36 steps: 66.98s
+2026-11-18 19:03:57,141 - train - INFO - epoch 175 step 108/183 loss 0.125039 lr 0.00000387
+2026-11-18 19:03:57,141 - train - INFO - time for last 36 steps: 67.55s
+2026-11-18 19:05:08,083 - train - INFO - epoch 175 step 144/183 loss 0.125089 lr 0.00000381
+2026-11-18 19:05:08,084 - train - INFO - time for last 36 steps: 70.94s
+2026-11-18 19:06:15,274 - train - INFO - epoch 175 step 180/183 loss 0.125077 lr 0.00000375
+2026-11-18 19:06:15,275 - train - INFO - time for last 36 steps: 67.19s
+2026-11-18 19:07:47,254 - train - INFO - Epoch 175 Eval -> MSE: 227.066406 | R2: -392.780273 | PLCC: 0.992662 | SRCC: 0.989863
+2026-11-18 19:08:57,422 - train - INFO - epoch 176 step 36/183 loss 0.125061 lr 0.00000369
+2026-11-18 19:08:57,423 - train - INFO - time for last 36 steps: 70.17s
+2026-11-18 19:10:05,330 - train - INFO - epoch 176 step 72/183 loss 0.125090 lr 0.00000363
+2026-11-18 19:10:05,332 - train - INFO - time for last 36 steps: 67.91s
+2026-11-18 19:11:17,370 - train - INFO - epoch 176 step 108/183 loss 0.125059 lr 0.00000358
+2026-11-18 19:11:17,371 - train - INFO - time for last 36 steps: 72.04s
+2026-11-18 19:12:23,977 - train - INFO - epoch 176 step 144/183 loss 0.125042 lr 0.00000352
+2026-11-18 19:12:23,978 - train - INFO - time for last 36 steps: 66.61s
+2026-11-18 19:13:31,947 - train - INFO - epoch 176 step 180/183 loss 0.125081 lr 0.00000346
+2026-11-18 19:13:31,948 - train - INFO - time for last 36 steps: 67.97s
+2026-11-18 19:15:03,612 - train - INFO - Epoch 176 Eval -> MSE: 227.673492 | R2: -393.833099 | PLCC: 0.993334 | SRCC: 0.990027
+2026-11-18 19:16:12,200 - train - INFO - epoch 177 step 36/183 loss 0.125091 lr 0.00000340
+2026-11-18 19:16:12,201 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 19:17:18,457 - train - INFO - epoch 177 step 72/183 loss 0.125066 lr 0.00000335
+2026-11-18 19:17:18,458 - train - INFO - time for last 36 steps: 66.26s
+2026-11-18 19:18:27,523 - train - INFO - epoch 177 step 108/183 loss 0.125050 lr 0.00000329
+2026-11-18 19:18:27,524 - train - INFO - time for last 36 steps: 69.07s
+2026-11-18 19:19:37,695 - train - INFO - epoch 177 step 144/183 loss 0.125056 lr 0.00000324
+2026-11-18 19:19:37,696 - train - INFO - time for last 36 steps: 70.17s
+2026-11-18 19:20:48,099 - train - INFO - epoch 177 step 180/183 loss 0.125064 lr 0.00000319
+2026-11-18 19:20:48,099 - train - INFO - time for last 36 steps: 70.40s
+2026-11-18 19:22:20,690 - train - INFO - Epoch 177 Eval -> MSE: 227.507980 | R2: -393.546051 | PLCC: 0.991803 | SRCC: 0.989666
+2026-11-18 19:23:32,458 - train - INFO - epoch 178 step 36/183 loss 0.125079 lr 0.00000313
+2026-11-18 19:23:32,458 - train - INFO - time for last 36 steps: 71.77s
+2026-11-18 19:24:40,751 - train - INFO - epoch 178 step 72/183 loss 0.125066 lr 0.00000307
+2026-11-18 19:24:40,752 - train - INFO - time for last 36 steps: 68.29s
+2026-11-18 19:25:51,816 - train - INFO - epoch 178 step 108/183 loss 0.125076 lr 0.00000302
+2026-11-18 19:25:51,817 - train - INFO - time for last 36 steps: 71.06s
+2026-11-18 19:27:00,988 - train - INFO - epoch 178 step 144/183 loss 0.125055 lr 0.00000297
+2026-11-18 19:27:00,989 - train - INFO - time for last 36 steps: 69.17s
+2026-11-18 19:28:06,493 - train - INFO - epoch 178 step 180/183 loss 0.125069 lr 0.00000292
+2026-11-18 19:28:06,493 - train - INFO - time for last 36 steps: 65.50s
+2026-11-18 19:29:37,260 - train - INFO - Epoch 178 Eval -> MSE: 226.926498 | R2: -392.537659 | PLCC: 0.994468 | SRCC: 0.991431
+sota model updated
+2026-11-18 19:30:46,494 - train - INFO - epoch 179 step 36/183 loss 0.125053 lr 0.00000286
+2026-11-18 19:30:46,495 - train - INFO - time for last 36 steps: 68.39s
+2026-11-18 19:31:57,432 - train - INFO - epoch 179 step 72/183 loss 0.125054 lr 0.00000281
+2026-11-18 19:31:57,433 - train - INFO - time for last 36 steps: 70.94s
+2026-11-18 19:33:05,782 - train - INFO - epoch 179 step 108/183 loss 0.125074 lr 0.00000276
+2026-11-18 19:33:05,783 - train - INFO - time for last 36 steps: 68.35s
+2026-11-18 19:34:12,908 - train - INFO - epoch 179 step 144/183 loss 0.125081 lr 0.00000271
+2026-11-18 19:34:12,908 - train - INFO - time for last 36 steps: 67.13s
+2026-11-18 19:35:23,644 - train - INFO - epoch 179 step 180/183 loss 0.125057 lr 0.00000266
+2026-11-18 19:35:23,645 - train - INFO - time for last 36 steps: 70.74s
+2026-11-18 19:36:56,513 - train - INFO - Epoch 179 Eval -> MSE: 226.908661 | R2: -392.506714 | PLCC: 0.991654 | SRCC: 0.988141
+2026-11-18 19:38:08,014 - train - INFO - epoch 180 step 36/183 loss 0.125061 lr 0.00000261
+2026-11-18 19:38:08,014 - train - INFO - time for last 36 steps: 71.50s
+2026-11-18 19:39:16,009 - train - INFO - epoch 180 step 72/183 loss 0.125061 lr 0.00000256
+2026-11-18 19:39:16,010 - train - INFO - time for last 36 steps: 68.00s
+2026-11-18 19:40:19,464 - train - INFO - epoch 180 step 108/183 loss 0.125069 lr 0.00000251
+2026-11-18 19:40:19,464 - train - INFO - time for last 36 steps: 63.45s
+2026-11-18 19:41:27,943 - train - INFO - epoch 180 step 144/183 loss 0.125085 lr 0.00000246
+2026-11-18 19:41:27,943 - train - INFO - time for last 36 steps: 68.48s
+2026-11-18 19:42:33,814 - train - INFO - epoch 180 step 180/183 loss 0.125051 lr 0.00000242
+2026-11-18 19:42:33,814 - train - INFO - time for last 36 steps: 65.87s
+2026-11-18 19:44:05,249 - train - INFO - Epoch 180 Eval -> MSE: 227.521118 | R2: -393.568817 | PLCC: 0.993984 | SRCC: 0.990441
+2026-11-18 19:45:16,010 - train - INFO - epoch 181 step 36/183 loss 0.125073 lr 0.00000237
+2026-11-18 19:45:16,010 - train - INFO - time for last 36 steps: 70.76s
+2026-11-18 19:46:27,805 - train - INFO - epoch 181 step 72/183 loss 0.125042 lr 0.00000232
+2026-11-18 19:46:27,806 - train - INFO - time for last 36 steps: 71.80s
+2026-11-18 19:47:37,822 - train - INFO - epoch 181 step 108/183 loss 0.125083 lr 0.00000227
+2026-11-18 19:47:37,822 - train - INFO - time for last 36 steps: 70.02s
+2026-11-18 19:48:49,905 - train - INFO - epoch 181 step 144/183 loss 0.125055 lr 0.00000223
+2026-11-18 19:48:49,906 - train - INFO - time for last 36 steps: 72.08s
+2026-11-18 19:49:56,772 - train - INFO - epoch 181 step 180/183 loss 0.125077 lr 0.00000218
+2026-11-18 19:49:56,773 - train - INFO - time for last 36 steps: 66.87s
+2026-11-18 19:51:30,475 - train - INFO - Epoch 181 Eval -> MSE: 227.181915 | R2: -392.980591 | PLCC: 0.993154 | SRCC: 0.989827
+2026-11-18 19:52:41,720 - train - INFO - epoch 182 step 36/183 loss 0.125075 lr 0.00000214
+2026-11-18 19:52:41,721 - train - INFO - time for last 36 steps: 71.24s
+2026-11-18 19:53:53,998 - train - INFO - epoch 182 step 72/183 loss 0.125061 lr 0.00000209
+2026-11-18 19:53:53,998 - train - INFO - time for last 36 steps: 72.28s
+2026-11-18 19:55:01,915 - train - INFO - epoch 182 step 108/183 loss 0.125069 lr 0.00000205
+2026-11-18 19:55:01,916 - train - INFO - time for last 36 steps: 67.92s
+2026-11-18 19:56:07,548 - train - INFO - epoch 182 step 144/183 loss 0.125056 lr 0.00000201
+2026-11-18 19:56:07,548 - train - INFO - time for last 36 steps: 65.63s
+2026-11-18 19:57:11,841 - train - INFO - epoch 182 step 180/183 loss 0.125050 lr 0.00000196
+2026-11-18 19:57:11,841 - train - INFO - time for last 36 steps: 64.29s
+2026-11-18 19:58:41,827 - train - INFO - Epoch 182 Eval -> MSE: 227.640091 | R2: -393.775146 | PLCC: 0.992958 | SRCC: 0.990087
+2026-11-18 19:59:53,918 - train - INFO - epoch 183 step 36/183 loss 0.125061 lr 0.00000192
+2026-11-18 19:59:53,918 - train - INFO - time for last 36 steps: 72.09s
+2026-11-18 20:01:02,329 - train - INFO - epoch 183 step 72/183 loss 0.125053 lr 0.00000187
+2026-11-18 20:01:02,330 - train - INFO - time for last 36 steps: 68.41s
+2026-11-18 20:02:11,868 - train - INFO - epoch 183 step 108/183 loss 0.125070 lr 0.00000183
+2026-11-18 20:02:11,869 - train - INFO - time for last 36 steps: 69.54s
+2026-11-18 20:03:16,903 - train - INFO - epoch 183 step 144/183 loss 0.125039 lr 0.00000179
+2026-11-18 20:03:16,904 - train - INFO - time for last 36 steps: 65.04s
+2026-11-18 20:04:28,195 - train - INFO - epoch 183 step 180/183 loss 0.125063 lr 0.00000175
+2026-11-18 20:04:28,196 - train - INFO - time for last 36 steps: 71.29s
+2026-11-18 20:05:59,569 - train - INFO - Epoch 183 Eval -> MSE: 227.312851 | R2: -393.207642 | PLCC: 0.992336 | SRCC: 0.989527
+2026-11-18 20:07:06,222 - train - INFO - epoch 184 step 36/183 loss 0.125057 lr 0.00000171
+2026-11-18 20:07:06,223 - train - INFO - time for last 36 steps: 66.65s
+2026-11-18 20:08:13,013 - train - INFO - epoch 184 step 72/183 loss 0.125071 lr 0.00000167
+2026-11-18 20:08:13,013 - train - INFO - time for last 36 steps: 66.79s
+2026-11-18 20:09:20,027 - train - INFO - epoch 184 step 108/183 loss 0.125065 lr 0.00000163
+2026-11-18 20:09:20,027 - train - INFO - time for last 36 steps: 67.01s
+2026-11-18 20:10:29,337 - train - INFO - epoch 184 step 144/183 loss 0.125043 lr 0.00000159
+2026-11-18 20:10:29,341 - train - INFO - time for last 36 steps: 69.31s
+2026-11-18 20:11:38,028 - train - INFO - epoch 184 step 180/183 loss 0.125069 lr 0.00000155
+2026-11-18 20:11:38,028 - train - INFO - time for last 36 steps: 68.69s
+2026-11-18 20:13:12,937 - train - INFO - Epoch 184 Eval -> MSE: 227.413651 | R2: -393.382477 | PLCC: 0.993015 | SRCC: 0.989699
+2026-11-18 20:14:20,720 - train - INFO - epoch 185 step 36/183 loss 0.125073 lr 0.00000151
+2026-11-18 20:14:20,721 - train - INFO - time for last 36 steps: 67.78s
+2026-11-18 20:15:35,924 - train - INFO - epoch 185 step 72/183 loss 0.125052 lr 0.00000148
+2026-11-18 20:15:35,924 - train - INFO - time for last 36 steps: 75.20s
+2026-11-18 20:16:41,695 - train - INFO - epoch 185 step 108/183 loss 0.125058 lr 0.00000144
+2026-11-18 20:16:41,695 - train - INFO - time for last 36 steps: 65.77s
+2026-11-18 20:17:50,707 - train - INFO - epoch 185 step 144/183 loss 0.125062 lr 0.00000140
+2026-11-18 20:17:50,708 - train - INFO - time for last 36 steps: 69.01s
+2026-11-18 20:18:59,116 - train - INFO - epoch 185 step 180/183 loss 0.125056 lr 0.00000137
+2026-11-18 20:18:59,117 - train - INFO - time for last 36 steps: 68.41s
+2026-11-18 20:20:28,729 - train - INFO - Epoch 185 Eval -> MSE: 227.247971 | R2: -393.095123 | PLCC: 0.993572 | SRCC: 0.990036
+2026-11-18 20:21:38,591 - train - INFO - epoch 186 step 36/183 loss 0.125068 lr 0.00000133
+2026-11-18 20:21:38,592 - train - INFO - time for last 36 steps: 69.86s
+2026-11-18 20:22:50,203 - train - INFO - epoch 186 step 72/183 loss 0.125045 lr 0.00000129
+2026-11-18 20:22:50,203 - train - INFO - time for last 36 steps: 71.61s
+2026-11-18 20:23:58,986 - train - INFO - epoch 186 step 108/183 loss 0.125069 lr 0.00000126
+2026-11-18 20:23:58,987 - train - INFO - time for last 36 steps: 68.78s
+2026-11-18 20:25:05,890 - train - INFO - epoch 186 step 144/183 loss 0.125054 lr 0.00000123
+2026-11-18 20:25:05,890 - train - INFO - time for last 36 steps: 66.90s
+2026-11-18 20:26:12,506 - train - INFO - epoch 186 step 180/183 loss 0.125049 lr 0.00000119
+2026-11-18 20:26:12,506 - train - INFO - time for last 36 steps: 66.62s
+2026-11-18 20:27:44,290 - train - INFO - Epoch 186 Eval -> MSE: 227.169937 | R2: -392.959808 | PLCC: 0.993306 | SRCC: 0.990245
+2026-11-18 20:29:00,576 - train - INFO - epoch 187 step 36/183 loss 0.125046 lr 0.00000116
+2026-11-18 20:29:00,576 - train - INFO - time for last 36 steps: 76.28s
+2026-11-18 20:30:09,590 - train - INFO - epoch 187 step 72/183 loss 0.125093 lr 0.00000112
+2026-11-18 20:30:09,591 - train - INFO - time for last 36 steps: 69.01s
+2026-11-18 20:31:18,880 - train - INFO - epoch 187 step 108/183 loss 0.125056 lr 0.00000109
+2026-11-18 20:31:18,881 - train - INFO - time for last 36 steps: 69.29s
+2026-11-18 20:32:25,465 - train - INFO - epoch 187 step 144/183 loss 0.125071 lr 0.00000106
+2026-11-18 20:32:25,465 - train - INFO - time for last 36 steps: 66.58s
+2026-11-18 20:33:30,266 - train - INFO - epoch 187 step 180/183 loss 0.125051 lr 0.00000103
+2026-11-18 20:33:30,267 - train - INFO - time for last 36 steps: 64.80s
+2026-11-18 20:35:01,373 - train - INFO - Epoch 187 Eval -> MSE: 227.129333 | R2: -392.889374 | PLCC: 0.993082 | SRCC: 0.990019
+2026-11-18 20:36:15,830 - train - INFO - epoch 188 step 36/183 loss 0.125062 lr 0.00000100
+2026-11-18 20:36:15,831 - train - INFO - time for last 36 steps: 74.46s
+2026-11-18 20:37:18,631 - train - INFO - epoch 188 step 72/183 loss 0.125095 lr 0.00000097
+2026-11-18 20:37:18,632 - train - INFO - time for last 36 steps: 62.80s
+2026-11-18 20:38:28,431 - train - INFO - epoch 188 step 108/183 loss 0.125049 lr 0.00000094
+2026-11-18 20:38:28,431 - train - INFO - time for last 36 steps: 69.80s
+2026-11-18 20:39:37,373 - train - INFO - epoch 188 step 144/183 loss 0.125057 lr 0.00000091
+2026-11-18 20:39:37,373 - train - INFO - time for last 36 steps: 68.94s
+2026-11-18 20:40:44,857 - train - INFO - epoch 188 step 180/183 loss 0.125044 lr 0.00000088
+2026-11-18 20:40:44,857 - train - INFO - time for last 36 steps: 67.48s
+2026-11-18 20:42:20,292 - train - INFO - Epoch 188 Eval -> MSE: 227.008072 | R2: -392.679108 | PLCC: 0.994198 | SRCC: 0.990662
+2026-11-18 20:43:31,711 - train - INFO - epoch 189 step 36/183 loss 0.125055 lr 0.00000085
+2026-11-18 20:43:31,711 - train - INFO - time for last 36 steps: 71.42s
+2026-11-18 20:44:43,490 - train - INFO - epoch 189 step 72/183 loss 0.125053 lr 0.00000082
+2026-11-18 20:44:43,490 - train - INFO - time for last 36 steps: 71.78s
+2026-11-18 20:45:54,000 - train - INFO - epoch 189 step 108/183 loss 0.125046 lr 0.00000079
+2026-11-18 20:45:54,000 - train - INFO - time for last 36 steps: 70.51s
+2026-11-18 20:46:59,922 - train - INFO - epoch 189 step 144/183 loss 0.125060 lr 0.00000076
+2026-11-18 20:46:59,922 - train - INFO - time for last 36 steps: 65.92s
+2026-11-18 20:48:01,705 - train - INFO - epoch 189 step 180/183 loss 0.125091 lr 0.00000074
+2026-11-18 20:48:01,705 - train - INFO - time for last 36 steps: 61.78s
+2026-11-18 20:49:33,070 - train - INFO - Epoch 189 Eval -> MSE: 227.256165 | R2: -393.109344 | PLCC: 0.994004 | SRCC: 0.990382
+2026-11-18 20:50:42,928 - train - INFO - epoch 190 step 36/183 loss 0.125090 lr 0.00000071
+2026-11-18 20:50:42,928 - train - INFO - time for last 36 steps: 69.86s
+2026-11-18 20:51:52,725 - train - INFO - epoch 190 step 72/183 loss 0.125044 lr 0.00000068
+2026-11-18 20:51:52,725 - train - INFO - time for last 36 steps: 69.80s
+2026-11-18 20:53:03,424 - train - INFO - epoch 190 step 108/183 loss 0.125067 lr 0.00000066
+2026-11-18 20:53:03,425 - train - INFO - time for last 36 steps: 70.70s
+2026-11-18 20:54:13,284 - train - INFO - epoch 190 step 144/183 loss 0.125067 lr 0.00000063
+2026-11-18 20:54:13,285 - train - INFO - time for last 36 steps: 69.86s
+2026-11-18 20:55:21,874 - train - INFO - epoch 190 step 180/183 loss 0.125053 lr 0.00000061
+2026-11-18 20:55:21,874 - train - INFO - time for last 36 steps: 68.59s
+2026-11-18 20:56:55,030 - train - INFO - Epoch 190 Eval -> MSE: 227.299835 | R2: -393.185089 | PLCC: 0.993613 | SRCC: 0.989652
+2026-11-18 20:58:03,087 - train - INFO - epoch 191 step 36/183 loss 0.125052 lr 0.00000058
+2026-11-18 20:58:03,087 - train - INFO - time for last 36 steps: 68.06s
+2026-11-18 20:59:10,737 - train - INFO - epoch 191 step 72/183 loss 0.125069 lr 0.00000056
+2026-11-18 20:59:10,737 - train - INFO - time for last 36 steps: 67.65s
+2026-11-18 21:00:19,308 - train - INFO - epoch 191 step 108/183 loss 0.125178 lr 0.00000054
+2026-11-18 21:00:19,309 - train - INFO - time for last 36 steps: 68.57s
+2026-11-18 21:01:24,268 - train - INFO - epoch 191 step 144/183 loss 0.125082 lr 0.00000052
+2026-11-18 21:01:24,268 - train - INFO - time for last 36 steps: 64.96s
+2026-11-18 21:02:31,464 - train - INFO - epoch 191 step 180/183 loss 0.125052 lr 0.00000049
+2026-11-18 21:02:31,465 - train - INFO - time for last 36 steps: 67.20s
+2026-11-18 21:04:04,791 - train - INFO - Epoch 191 Eval -> MSE: 227.106674 | R2: -392.850098 | PLCC: 0.993227 | SRCC: 0.989521
+2026-11-18 21:05:16,853 - train - INFO - epoch 192 step 36/183 loss 0.125063 lr 0.00000047
+2026-11-18 21:05:16,854 - train - INFO - time for last 36 steps: 72.06s
+2026-11-18 21:06:26,739 - train - INFO - epoch 192 step 72/183 loss 0.125072 lr 0.00000045
+2026-11-18 21:06:26,742 - train - INFO - time for last 36 steps: 69.89s
+2026-11-18 21:07:34,340 - train - INFO - epoch 192 step 108/183 loss 0.125064 lr 0.00000043
+2026-11-18 21:07:34,341 - train - INFO - time for last 36 steps: 67.60s
+2026-11-18 21:08:42,278 - train - INFO - epoch 192 step 144/183 loss 0.125043 lr 0.00000041
+2026-11-18 21:08:42,278 - train - INFO - time for last 36 steps: 67.94s
+2026-11-18 21:09:52,601 - train - INFO - epoch 192 step 180/183 loss 0.125084 lr 0.00000039
+2026-11-18 21:09:52,601 - train - INFO - time for last 36 steps: 70.32s
+2026-11-18 21:11:24,458 - train - INFO - Epoch 192 Eval -> MSE: 227.120529 | R2: -392.874146 | PLCC: 0.992617 | SRCC: 0.988637
+2026-11-18 21:12:35,158 - train - INFO - epoch 193 step 36/183 loss 0.125061 lr 0.00000037
+2026-11-18 21:12:35,159 - train - INFO - time for last 36 steps: 70.70s
+2026-11-18 21:13:40,955 - train - INFO - epoch 193 step 72/183 loss 0.125067 lr 0.00000035
+2026-11-18 21:13:40,956 - train - INFO - time for last 36 steps: 65.80s
+2026-11-18 21:14:44,295 - train - INFO - epoch 193 step 108/183 loss 0.125049 lr 0.00000033
+2026-11-18 21:14:44,296 - train - INFO - time for last 36 steps: 63.34s
+2026-11-18 21:15:56,227 - train - INFO - epoch 193 step 144/183 loss 0.125078 lr 0.00000032
+2026-11-18 21:15:56,227 - train - INFO - time for last 36 steps: 71.93s
+2026-11-18 21:17:02,692 - train - INFO - epoch 193 step 180/183 loss 0.125064 lr 0.00000030
+2026-11-18 21:17:02,692 - train - INFO - time for last 36 steps: 66.47s
+2026-11-18 21:18:36,411 - train - INFO - Epoch 193 Eval -> MSE: 226.996902 | R2: -392.659729 | PLCC: 0.993405 | SRCC: 0.990491
+2026-11-18 21:19:46,361 - train - INFO - epoch 194 step 36/183 loss 0.125046 lr 0.00000028
+2026-11-18 21:19:46,362 - train - INFO - time for last 36 steps: 69.95s
+2026-11-18 21:20:53,315 - train - INFO - epoch 194 step 72/183 loss 0.125050 lr 0.00000027
+2026-11-18 21:20:53,315 - train - INFO - time for last 36 steps: 66.95s
+2026-11-18 21:22:08,562 - train - INFO - epoch 194 step 108/183 loss 0.125041 lr 0.00000025
+2026-11-18 21:22:08,562 - train - INFO - time for last 36 steps: 75.25s
+2026-11-18 21:23:20,834 - train - INFO - epoch 194 step 144/183 loss 0.125080 lr 0.00000024
+2026-11-18 21:23:20,835 - train - INFO - time for last 36 steps: 72.27s
+2026-11-18 21:24:26,619 - train - INFO - epoch 194 step 180/183 loss 0.125075 lr 0.00000022
+2026-11-18 21:24:26,619 - train - INFO - time for last 36 steps: 65.78s
+2026-11-18 21:25:54,161 - train - INFO - Epoch 194 Eval -> MSE: 226.789856 | R2: -392.300690 | PLCC: 0.993209 | SRCC: 0.989761
+2026-11-18 21:26:59,724 - train - INFO - epoch 195 step 36/183 loss 0.125076 lr 0.00000021
+2026-11-18 21:26:59,725 - train - INFO - time for last 36 steps: 65.56s
+2026-11-18 21:28:06,640 - train - INFO - epoch 195 step 72/183 loss 0.125078 lr 0.00000019
+2026-11-18 21:28:06,641 - train - INFO - time for last 36 steps: 66.92s
+2026-11-18 21:29:15,830 - train - INFO - epoch 195 step 108/183 loss 0.125059 lr 0.00000018
+2026-11-18 21:29:15,831 - train - INFO - time for last 36 steps: 69.19s
+2026-11-18 21:30:25,069 - train - INFO - epoch 195 step 144/183 loss 0.125057 lr 0.00000017
+2026-11-18 21:30:25,069 - train - INFO - time for last 36 steps: 69.24s
+2026-11-18 21:31:31,297 - train - INFO - epoch 195 step 180/183 loss 0.125075 lr 0.00000015
+2026-11-18 21:31:31,298 - train - INFO - time for last 36 steps: 66.23s
+2026-11-18 21:33:07,098 - train - INFO - Epoch 195 Eval -> MSE: 226.812454 | R2: -392.339874 | PLCC: 0.993279 | SRCC: 0.990287
+2026-11-18 21:34:21,043 - train - INFO - epoch 196 step 36/183 loss 0.125047 lr 0.00000014
+2026-11-18 21:34:21,043 - train - INFO - time for last 36 steps: 73.94s
+2026-11-18 21:35:31,347 - train - INFO - epoch 196 step 72/183 loss 0.125101 lr 0.00000013
+2026-11-18 21:35:31,347 - train - INFO - time for last 36 steps: 70.30s
+2026-11-18 21:36:37,523 - train - INFO - epoch 196 step 108/183 loss 0.125031 lr 0.00000012
+2026-11-18 21:36:37,523 - train - INFO - time for last 36 steps: 66.18s
+2026-11-18 21:37:45,232 - train - INFO - epoch 196 step 144/183 loss 0.125096 lr 0.00000011
+2026-11-18 21:37:45,232 - train - INFO - time for last 36 steps: 67.71s
+2026-11-18 21:38:52,584 - train - INFO - epoch 196 step 180/183 loss 0.125057 lr 0.00000010
+2026-11-18 21:38:52,584 - train - INFO - time for last 36 steps: 67.35s
+2026-11-18 21:40:22,591 - train - INFO - Epoch 196 Eval -> MSE: 226.980225 | R2: -392.630829 | PLCC: 0.993481 | SRCC: 0.990224
+2026-11-18 21:41:28,493 - train - INFO - epoch 197 step 36/183 loss 0.125054 lr 0.00000009
+2026-11-18 21:41:28,494 - train - INFO - time for last 36 steps: 65.90s
+2026-11-18 21:42:39,819 - train - INFO - epoch 197 step 72/183 loss 0.125055 lr 0.00000008
+2026-11-18 21:42:39,819 - train - INFO - time for last 36 steps: 71.33s
+2026-11-18 21:43:48,213 - train - INFO - epoch 197 step 108/183 loss 0.125077 lr 0.00000007
+2026-11-18 21:43:48,214 - train - INFO - time for last 36 steps: 68.39s
+2026-11-18 21:44:56,500 - train - INFO - epoch 197 step 144/183 loss 0.125065 lr 0.00000006
+2026-11-18 21:44:56,500 - train - INFO - time for last 36 steps: 68.29s
+2026-11-18 21:46:06,468 - train - INFO - epoch 197 step 180/183 loss 0.125064 lr 0.00000006
+2026-11-18 21:46:06,468 - train - INFO - time for last 36 steps: 69.97s
+2026-11-18 21:47:39,892 - train - INFO - Epoch 197 Eval -> MSE: 227.114304 | R2: -392.863342 | PLCC: 0.994050 | SRCC: 0.990428
+2026-11-18 21:48:51,881 - train - INFO - epoch 198 step 36/183 loss 0.125040 lr 0.00000005
+2026-11-18 21:48:51,881 - train - INFO - time for last 36 steps: 71.99s
+2026-11-18 21:50:02,416 - train - INFO - epoch 198 step 72/183 loss 0.125044 lr 0.00000004
+2026-11-18 21:50:02,416 - train - INFO - time for last 36 steps: 70.53s
+2026-11-18 21:51:12,498 - train - INFO - epoch 198 step 108/183 loss 0.125053 lr 0.00000004
+2026-11-18 21:51:12,498 - train - INFO - time for last 36 steps: 70.08s
+2026-11-18 21:52:19,910 - train - INFO - epoch 198 step 144/183 loss 0.125068 lr 0.00000003
+2026-11-18 21:52:19,911 - train - INFO - time for last 36 steps: 67.41s
+2026-11-18 21:53:22,091 - train - INFO - epoch 198 step 180/183 loss 0.125100 lr 0.00000002
+2026-11-18 21:53:22,092 - train - INFO - time for last 36 steps: 62.18s
+2026-11-18 21:54:52,756 - train - INFO - Epoch 198 Eval -> MSE: 227.145966 | R2: -392.918243 | PLCC: 0.993915 | SRCC: 0.990338
+2026-11-18 21:56:04,596 - train - INFO - epoch 199 step 36/183 loss 0.125057 lr 0.00000002
+2026-11-18 21:56:04,597 - train - INFO - time for last 36 steps: 71.84s
+2026-11-18 21:57:11,153 - train - INFO - epoch 199 step 72/183 loss 0.125048 lr 0.00000002
+2026-11-18 21:57:11,154 - train - INFO - time for last 36 steps: 66.56s
+2026-11-18 21:58:23,461 - train - INFO - epoch 199 step 108/183 loss 0.125067 lr 0.00000001
+2026-11-18 21:58:23,461 - train - INFO - time for last 36 steps: 72.31s
+2026-11-18 21:59:33,240 - train - INFO - epoch 199 step 144/183 loss 0.125058 lr 0.00000001
+2026-11-18 21:59:33,241 - train - INFO - time for last 36 steps: 69.78s
+2026-11-18 22:00:42,854 - train - INFO - epoch 199 step 180/183 loss 0.125060 lr 0.00000001
+2026-11-18 22:00:42,854 - train - INFO - time for last 36 steps: 69.61s
+2026-11-18 22:02:17,217 - train - INFO - Epoch 199 Eval -> MSE: 227.107086 | R2: -392.850800 | PLCC: 0.992742 | SRCC: 0.989821
+2026-11-18 22:03:30,837 - train - INFO - epoch 200 step 36/183 loss 0.125086 lr 0.00000000
+2026-11-18 22:03:30,838 - train - INFO - time for last 36 steps: 73.62s
+2026-11-18 22:04:40,039 - train - INFO - epoch 200 step 72/183 loss 0.125040 lr 0.00000000
+2026-11-18 22:04:40,039 - train - INFO - time for last 36 steps: 69.20s
+2026-11-18 22:05:48,857 - train - INFO - epoch 200 step 108/183 loss 0.125063 lr 0.00000000
+2026-11-18 22:05:48,858 - train - INFO - time for last 36 steps: 68.82s
+2026-11-18 22:06:53,574 - train - INFO - epoch 200 step 144/183 loss 0.125065 lr 0.00000000
+2026-11-18 22:06:53,575 - train - INFO - time for last 36 steps: 64.72s
+2026-11-18 22:08:02,453 - train - INFO - epoch 200 step 180/183 loss 0.125056 lr 0.00000000
+2026-11-18 22:08:02,453 - train - INFO - time for last 36 steps: 68.88s
+2026-11-18 22:09:29,568 - train - INFO - Epoch 200 Eval -> MSE: 226.967361 | R2: -392.608490 | PLCC: 0.993375 | SRCC: 0.989316
