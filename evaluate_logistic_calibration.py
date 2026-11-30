@@ -95,7 +95,7 @@ def get_video_test_predictions(network, loader, csv_path, device):
 
 def main():
     parser = argparse.ArgumentParser(parents=[train_config.build_parser(), data_config.build_parser()])
-    parser.add_argument("--out_dir", type=str, default="./pred/logistic_calibration_results")
+    parser.add_argument("--out_dir", type=str, default="./pred/logistic_calibration_test_results")
     args = parser.parse_args()
     os.makedirs(args.out_dir, exist_ok=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
