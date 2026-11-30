@@ -142,7 +142,7 @@ def evaluate_mode(network, args, a, b, use_crop, device):
 
 def main():
     parser = argparse.ArgumentParser(parents=[train_config.build_parser(), data_config.build_parser()])
-    parser.add_argument("--out_dir", type=str, default="./pred/test_calibrated_results")
+    parser.add_argument("--out_dir", type=str, default="./pred/linear_calibration_test_results")
     args = parser.parse_args()
     os.makedirs(args.out_dir, exist_ok=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
