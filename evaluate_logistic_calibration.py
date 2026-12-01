@@ -69,7 +69,7 @@ def run_mode(network, args, device, use_crop, out_dir):
     tag = "with_crop" if use_crop else "without_crop"
     title_tag = "Yüz Kırpma Koordinatları Kullanılarak (With Crop File)" if use_crop else "Yüz Kırpma Koordinatları Kullanılmadan (Without Crop File)"
     tf = build_transform(input_size=args.image_size, aug="group1_test")
-    train_ds = TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file if use_crop else "", args.crop_ratio, args.sample, "group1_test"), tf)
+    train_ds = TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file if use_crop else None, args.crop_ratio, args.sample, None), tf)
     tr_true, tr_pred = get_train_predictions(network, DataLoader(train_ds, batch_size=args.batch_size, shuffle=False, num_workers=4), device)
     popt = fit_logistic(tr_pred, tr_true)
     b1, b2, b3, b4, b5 = (float(v) for v in popt)
@@ -80,7 +80,7 @@ def run_mode(network, args, device, use_crop, out_dir):
     phases = (1, 2, 3)
     raw_res, cal_res = {}, {}
     for phase in phases:
-        gen = DFGCFrameTestDataset(args.root_dir, f"label/test_set{phase}.txt", f"./crop/test_set{phase}_crop_frame.csv" if use_crop else "", args.crop_ratio, args.sample)
+        gen = DFGCFrameTestDataset(args.root_dir, f"label/test_set{phase}.txt", f"./crop/test_set{phase}_crop_frame.csv" if use_crop else None, args.crop_ratio, args.sample)
         loader = DataLoader(TransformSubset(gen, tf, with_path=True), batch_size=args.batch_size, shuffle=False, num_workers=4, collate_fn=test_collate)
         yt, yr = get_video_test_predictions(network, loader, f"label/test_set{phase}.csv", device)
         yc = np.clip(logistic_5param(yr, *popt), 1.0, 5.0)
@@ -93,7 +93,7 @@ def run_mode(network, args, device, use_crop, out_dir):
     for sec, rd, sv in (("--- HAM TAHMIN (RAW) ---", raw_res, s_raw), ("--- LOJISTIK KALIBRE EDILMIS (1-5 MOS) ---", cal_res, s_cal)):
         lines.extend(["\n" + sec, f"{'Metrik':<8} | {'Phase 1':<12} | {'Phase 2':<12} | {'Phase 3':<12} | {'Ortalama':<12}"])
         for m in ("MAE", "MSE", "R2", "PLCC", "SRCC"):
-            v1, v2, v3 = rd["m"][m], rd["m"][m], rd["m"][m]
+            v1, v2, v3 = rd[1]["m"][m], rd[2]["m"][m], rd[3]["m"][m]
             lines.append(f"{m:<8} | {v1:<12.6f} | {v2:<12.6f} | {v3:<12.6f} | {np.mean((v1, v2, v3)):<12.6f}")
         lines.append(f"Final Skor (S = (PLCC1+SRCC1+PLCC2+SRCC2+PLCC3+SRCC3)/6) : {sv:.6f}")
 

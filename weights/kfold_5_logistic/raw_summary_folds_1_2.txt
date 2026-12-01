@@ -1,0 +1,10 @@
+=========================================================================
+HAM TAHMIN (RAW) 5-FOLD CROSS-VALIDATION SONUCLARI
+=========================================================================
+Fold 1 (Epoch 159): MAE=14.583544, MSE=234.137349, R2=-398.617244, PLCC=0.991626, SRCC=0.985659
+Fold 2 (Epoch 181): MAE=14.264998, MSE=225.198003, R2=-359.183283, PLCC=0.989978, SRCC=0.986230
+
+--- Ham MAE Ozet Istatistikleri ---
+MAE Mean (Ortalama)      : 14.424271
+MAE Std (Standart Sapma) : 0.159273
+MAE (Mean +- Std)        : 14.424271 +- 0.159273

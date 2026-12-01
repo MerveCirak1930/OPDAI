@@ -84,7 +84,7 @@ def main():
     ens_models = [load_weights(build_network(args.image_size).to(device), os.path.join(args.kfold_dir, f"fold_{i}_best.pth"), device) for i in range(1, 6)]
 
     tf = build_transform(input_size=args.image_size, aug="group1_test")
-    tr_loader = DataLoader(TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file, args.crop_ratio, args.sample, "group1_test"), tf), batch_size=args.batch_size, shuffle=False, num_workers=4)
+    tr_loader = DataLoader(TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file, args.crop_ratio, args.sample, None), tf), batch_size=args.batch_size, shuffle=False, num_workers=4)
     yt_s, yp_s = predict_train(single_models, tr_loader, device)
     popt_s = fit_logistic(yp_s, yt_s)
     yt_e, yp_e = predict_train(ens_models, tr_loader, device)

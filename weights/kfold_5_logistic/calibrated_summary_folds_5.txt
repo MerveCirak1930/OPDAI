@@ -1,0 +1,9 @@
+=========================================================================
+KALIBRE EDILMIS (CALIBRATED 1-5 MOS) 5-FOLD CROSS-VALIDATION SONUCLARI
+=========================================================================
+Fold 5 (Epoch 125): MAE=0.034942, MSE=0.007684, R2=0.986628, PLCC=0.993298, SRCC=0.987297
+
+--- Kalibre Edilmis MAE Ozet Istatistikleri ---
+MAE Mean (Ortalama)      : 0.034942
+MAE Std (Standart Sapma) : 0.000000
+MAE (Mean +- Std)        : 0.034942 +- 0.000000
