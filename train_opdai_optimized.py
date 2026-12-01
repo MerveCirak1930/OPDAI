@@ -210,7 +210,7 @@ def main():
 
     criterion = LossList(args.loss_list, args.loss_weight, args.batch_size)
     optimizer = torch.optim.AdamW(net.parameters(), lr=args.lr, weight_decay=args.weight_decay, betas=tuple(args.betas))
-    scheduler = WarmupCosineSchedule(optimizer, warmup_steps=args.warmup * len(train_loader), total_steps=args.total_epoches * len(train_loader))
+    scheduler = WarmupCosineSchedule(optimizer, args.warmup * len(train_loader), args.total_epoches * len(train_loader), args.lr)
     scaler = torch.amp.GradScaler("cuda", enabled=True)
 
     best_score = -1.0
@@ -220,6 +220,7 @@ def main():
         net.train()
         total_loss = 0.0
         for imgs, mos in train_loader:
+            scheduler.apply()
             imgs, mos = imgs.to(device, non_blocking=True), mos.to(device, non_blocking=True)
             optimizer.zero_grad(set_to_none=True)
             with torch.amp.autocast("cuda", enabled=True):
@@ -227,7 +228,6 @@ def main():
             scaler.scale(loss).backward()
             scaler.step(optimizer)
             scaler.update()
-            scheduler.step()
             total_loss += float(loss.item())
 
         yt_val, yp_val = predict_video_eval(net, val_loader, device, use_tta=False)
