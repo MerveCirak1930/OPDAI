@@ -105,7 +105,7 @@ def main():
     models = load_models(ckpts, args.image_size, device)
     tf = build_transform(input_size=args.image_size, aug="test")
 
-    tr_ds = TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file, args.crop_ratio, 10, "test"), tf)
+    tr_ds = TransformSubset(DFGCFrameDataset(args.root_dir, "label/train_set.csv", args.crop_file, args.crop_ratio, 10, None), tf)
     tr_true, tr_pred = get_train_preds(models, DataLoader(tr_ds, batch_size=args.batch_size, shuffle=False, num_workers=4))
     a, b = np.polyfit(tr_pred, tr_true, deg=1)
     popt = fit_logistic(tr_pred, tr_true)

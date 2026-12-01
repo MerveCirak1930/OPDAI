@@ -1,0 +1,5 @@
+OPDAI MAKALE OPTIMIZASYONU (Without Crop (3 Kare + TTA)) — FINAL SKOR S: 0.602397
+===========================================================================
+Phase 1: MAE=0.5183 | MSE=0.4350 | R2=0.1962 | PLCC=0.4925 | SRCC=0.4715
+Phase 2: MAE=0.5438 | MSE=0.4806 | R2=0.3777 | PLCC=0.7024 | SRCC=0.6722
+Phase 3: MAE=0.5348 | MSE=0.4708 | R2=0.2822 | PLCC=0.6494 | SRCC=0.6263

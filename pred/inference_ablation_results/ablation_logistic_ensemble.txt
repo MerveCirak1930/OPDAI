@@ -1,0 +1,35 @@
+===============================================================================================
+CIKARIM (INFERENCE) ABLASYON ANALIZI — MODEL MODU: LOGISTIC_ENSEMBLE (LOGISTIC)
+===============================================================================================
+
+>>> 1) Baseline (10 Kare, TTA Yok)
+    Phase 1: PLCC=0.8115, SRCC=0.7645, MAE=0.3509
+    Phase 2: PLCC=0.9407, SRCC=0.9254, MAE=0.2212
+    Phase 3: PLCC=0.8833, SRCC=0.8140, MAE=0.3275
+    ORTALAMA -> MAE: 0.299892 | PLCC: 0.878524 | SRCC: 0.834644 | FINAL SKOR (S): 0.856584
+
+>>> 2) Sadece 3 Kare ([0.25, 0.5, 0.75], TTA Yok)
+    Phase 1: PLCC=0.8072, SRCC=0.7632, MAE=0.3542
+    Phase 2: PLCC=0.9373, SRCC=0.9239, MAE=0.2265
+    Phase 3: PLCC=0.8723, SRCC=0.8051, MAE=0.3400
+    ORTALAMA -> MAE: 0.306899 | PLCC: 0.872299 | SRCC: 0.830721 | FINAL SKOR (S): 0.851510
+
+>>> 3) Sadece TTA (10 Kare + H-Flip TTA)
+    Phase 1: PLCC=0.8131, SRCC=0.7662, MAE=0.3506
+    Phase 2: PLCC=0.9416, SRCC=0.9252, MAE=0.2198
+    Phase 3: PLCC=0.8847, SRCC=0.8194, MAE=0.3277
+    ORTALAMA -> MAE: 0.299390 | PLCC: 0.879785 | SRCC: 0.836902 | FINAL SKOR (S): 0.858343
+
+>>> 4) 3 Kare + TTA (OPDAI Tam Protokol)
+    Phase 1: PLCC=0.8094, SRCC=0.7658, MAE=0.3522
+    Phase 2: PLCC=0.9380, SRCC=0.9236, MAE=0.2252
+    Phase 3: PLCC=0.8744, SRCC=0.8025, MAE=0.3397
+    ORTALAMA -> MAE: 0.305711 | PLCC: 0.873920 | SRCC: 0.830640 | FINAL SKOR (S): 0.852280
+
+===============================================================================================
+Konfigürasyon                                  | MAE ↓     | PLCC ↑    | SRCC ↑    | Final S ↑  | Fark (ΔS)
+-----------------------------------------------------------------------------------------------
+1) Baseline (10 Kare, TTA Yok)                 | 0.2999    | 0.8785    | 0.8346    | 0.856584   | +0.000000
+2) Sadece 3 Kare ([0.25, 0.5, 0.75], TTA Yok)  | 0.3069    | 0.8723    | 0.8307    | 0.851510   | -0.005074
+3) Sadece TTA (10 Kare + H-Flip TTA)           | 0.2994    | 0.8798    | 0.8369    | 0.858343   | +0.001759
+4) 3 Kare + TTA (OPDAI Tam Protokol)           | 0.3057    | 0.8739    | 0.8306    | 0.852280   | -0.004304
