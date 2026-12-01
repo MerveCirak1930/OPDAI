@@ -1,0 +1,244 @@
+2026-12-01 19:33:01,357 - OPDAI Makale Optimizasyonlu Tekli Egitim Basladi | GPU Sayisi: 2
+2026-12-01 19:33:01,391 - Video Bolmesi: 600 Egitim Videosu / 100 Dogrulama Videosu
+2026-12-01 19:33:31,311 - Epoch 001/200 | Loss: 0.41630 | Val PLCC: 0.7087 | Val SRCC: 0.7113 | Val S: 0.7100
+2026-12-01 19:33:31,825 -   --> En iyi model guncellendi (Epoch 1, Val S=0.710016)
+2026-12-01 19:33:59,328 - Epoch 002/200 | Loss: 0.20347 | Val PLCC: 0.8233 | Val SRCC: 0.8680 | Val S: 0.8457
+2026-12-01 19:34:00,000 -   --> En iyi model guncellendi (Epoch 2, Val S=0.845675)
+2026-12-01 19:34:27,088 - Epoch 003/200 | Loss: 0.17221 | Val PLCC: 0.8637 | Val SRCC: 0.8748 | Val S: 0.8692
+2026-12-01 19:34:27,747 -   --> En iyi model guncellendi (Epoch 3, Val S=0.869238)
+2026-12-01 19:34:55,587 - Epoch 004/200 | Loss: 0.16495 | Val PLCC: 0.8870 | Val SRCC: 0.8914 | Val S: 0.8892
+2026-12-01 19:34:56,250 -   --> En iyi model guncellendi (Epoch 4, Val S=0.889225)
+2026-12-01 19:35:23,843 - Epoch 005/200 | Loss: 0.15555 | Val PLCC: 0.8859 | Val SRCC: 0.8926 | Val S: 0.8892
+2026-12-01 19:35:52,233 - Epoch 006/200 | Loss: 0.15241 | Val PLCC: 0.8847 | Val SRCC: 0.8841 | Val S: 0.8844
+2026-12-01 19:36:20,047 - Epoch 007/200 | Loss: 0.14720 | Val PLCC: 0.8957 | Val SRCC: 0.8895 | Val S: 0.8926
+2026-12-01 19:36:20,707 -   --> En iyi model guncellendi (Epoch 7, Val S=0.892601)
+2026-12-01 19:36:48,689 - Epoch 008/200 | Loss: 0.14549 | Val PLCC: 0.8911 | Val SRCC: 0.9018 | Val S: 0.8965
+2026-12-01 19:36:49,345 -   --> En iyi model guncellendi (Epoch 8, Val S=0.896462)
+2026-12-01 19:37:16,482 - Epoch 009/200 | Loss: 0.14948 | Val PLCC: 0.8903 | Val SRCC: 0.8914 | Val S: 0.8909
+2026-12-01 19:37:44,628 - Epoch 010/200 | Loss: 0.14744 | Val PLCC: 0.8933 | Val SRCC: 0.8812 | Val S: 0.8872
+2026-12-01 19:38:11,458 - Epoch 011/200 | Loss: 0.14549 | Val PLCC: 0.8962 | Val SRCC: 0.8865 | Val S: 0.8914
+2026-12-01 19:38:39,456 - Epoch 012/200 | Loss: 0.14469 | Val PLCC: 0.8944 | Val SRCC: 0.8825 | Val S: 0.8885
+2026-12-01 19:39:07,856 - Epoch 013/200 | Loss: 0.14627 | Val PLCC: 0.8926 | Val SRCC: 0.8784 | Val S: 0.8855
+2026-12-01 19:39:36,642 - Epoch 014/200 | Loss: 0.14322 | Val PLCC: 0.8886 | Val SRCC: 0.8781 | Val S: 0.8834
+2026-12-01 19:40:04,663 - Epoch 015/200 | Loss: 0.14203 | Val PLCC: 0.8990 | Val SRCC: 0.8976 | Val S: 0.8983
+2026-12-01 19:40:05,334 -   --> En iyi model guncellendi (Epoch 15, Val S=0.898313)
+2026-12-01 19:40:34,974 - Epoch 016/200 | Loss: 0.14086 | Val PLCC: 0.8921 | Val SRCC: 0.8872 | Val S: 0.8896
+2026-12-01 19:41:02,969 - Epoch 017/200 | Loss: 0.13987 | Val PLCC: 0.8934 | Val SRCC: 0.8901 | Val S: 0.8917
+2026-12-01 19:41:30,616 - Epoch 018/200 | Loss: 0.14621 | Val PLCC: 0.8044 | Val SRCC: 0.7970 | Val S: 0.8007
+2026-12-01 19:41:58,146 - Epoch 019/200 | Loss: 0.15160 | Val PLCC: 0.8555 | Val SRCC: 0.8792 | Val S: 0.8673
+2026-12-01 19:42:25,475 - Epoch 020/200 | Loss: 0.14300 | Val PLCC: 0.8487 | Val SRCC: 0.8517 | Val S: 0.8502
+2026-12-01 19:42:53,257 - Epoch 021/200 | Loss: 0.14429 | Val PLCC: 0.7991 | Val SRCC: 0.8189 | Val S: 0.8090
+2026-12-01 19:43:20,937 - Epoch 022/200 | Loss: 0.14507 | Val PLCC: 0.8422 | Val SRCC: 0.8091 | Val S: 0.8257
+2026-12-01 19:43:49,227 - Epoch 023/200 | Loss: 0.14687 | Val PLCC: 0.8608 | Val SRCC: 0.8683 | Val S: 0.8646
+2026-12-01 19:44:17,927 - Epoch 024/200 | Loss: 0.14104 | Val PLCC: 0.8626 | Val SRCC: 0.8637 | Val S: 0.8631
+2026-12-01 19:44:45,647 - Epoch 025/200 | Loss: 0.14263 | Val PLCC: 0.8415 | Val SRCC: 0.8452 | Val S: 0.8434
+2026-12-01 19:45:13,559 - Epoch 026/200 | Loss: 0.14032 | Val PLCC: 0.8371 | Val SRCC: 0.8218 | Val S: 0.8294
+2026-12-01 19:45:41,167 - Epoch 027/200 | Loss: 0.14209 | Val PLCC: 0.8466 | Val SRCC: 0.8576 | Val S: 0.8521
+2026-12-01 19:46:09,292 - Epoch 028/200 | Loss: 0.14039 | Val PLCC: 0.8519 | Val SRCC: 0.8445 | Val S: 0.8482
+2026-12-01 19:46:36,740 - Epoch 029/200 | Loss: 0.13943 | Val PLCC: 0.8444 | Val SRCC: 0.8595 | Val S: 0.8519
+2026-12-01 19:47:04,539 - Epoch 030/200 | Loss: 0.14080 | Val PLCC: 0.8139 | Val SRCC: 0.8198 | Val S: 0.8168
+2026-12-01 19:47:32,728 - Epoch 031/200 | Loss: 0.14202 | Val PLCC: 0.8626 | Val SRCC: 0.8694 | Val S: 0.8660
+2026-12-01 19:48:00,235 - Epoch 032/200 | Loss: 0.14017 | Val PLCC: 0.7818 | Val SRCC: 0.7899 | Val S: 0.7859
+2026-12-01 19:48:27,912 - Epoch 033/200 | Loss: 0.14075 | Val PLCC: 0.8258 | Val SRCC: 0.8313 | Val S: 0.8286
+2026-12-01 19:48:55,668 - Epoch 034/200 | Loss: 0.14244 | Val PLCC: 0.7899 | Val SRCC: 0.8179 | Val S: 0.8039
+2026-12-01 19:49:23,294 - Epoch 035/200 | Loss: 0.14417 | Val PLCC: 0.8310 | Val SRCC: 0.8253 | Val S: 0.8282
+2026-12-01 19:49:51,179 - Epoch 036/200 | Loss: 0.14333 | Val PLCC: 0.8078 | Val SRCC: 0.8344 | Val S: 0.8211
+2026-12-01 19:50:18,812 - Epoch 037/200 | Loss: 0.14005 | Val PLCC: 0.8465 | Val SRCC: 0.8547 | Val S: 0.8506
+2026-12-01 19:50:46,771 - Epoch 038/200 | Loss: 0.13745 | Val PLCC: 0.8515 | Val SRCC: 0.8476 | Val S: 0.8495
+2026-12-01 19:51:14,175 - Epoch 039/200 | Loss: 0.13453 | Val PLCC: 0.8367 | Val SRCC: 0.8481 | Val S: 0.8424
+2026-12-01 19:51:42,839 - Epoch 040/200 | Loss: 0.13832 | Val PLCC: 0.8327 | Val SRCC: 0.8313 | Val S: 0.8320
+2026-12-01 19:52:11,144 - Epoch 041/200 | Loss: 0.13828 | Val PLCC: 0.7999 | Val SRCC: 0.8309 | Val S: 0.8154
+2026-12-01 19:52:39,166 - Epoch 042/200 | Loss: 0.13560 | Val PLCC: 0.8205 | Val SRCC: 0.8276 | Val S: 0.8241
+2026-12-01 19:53:06,768 - Epoch 043/200 | Loss: 0.13442 | Val PLCC: 0.8260 | Val SRCC: 0.8162 | Val S: 0.8211
+2026-12-01 19:53:34,389 - Epoch 044/200 | Loss: 0.13438 | Val PLCC: 0.8165 | Val SRCC: 0.8097 | Val S: 0.8131
+2026-12-01 19:54:02,303 - Epoch 045/200 | Loss: 0.14404 | Val PLCC: 0.8367 | Val SRCC: 0.8380 | Val S: 0.8374
+2026-12-01 19:54:30,680 - Epoch 046/200 | Loss: 0.14063 | Val PLCC: 0.8143 | Val SRCC: 0.8298 | Val S: 0.8220
+2026-12-01 19:54:58,733 - Epoch 047/200 | Loss: 0.13956 | Val PLCC: 0.8424 | Val SRCC: 0.8549 | Val S: 0.8486
+2026-12-01 19:55:26,487 - Epoch 048/200 | Loss: 0.13563 | Val PLCC: 0.8019 | Val SRCC: 0.7848 | Val S: 0.7934
+2026-12-01 19:55:55,020 - Epoch 049/200 | Loss: 0.13595 | Val PLCC: 0.8292 | Val SRCC: 0.8229 | Val S: 0.8261
+2026-12-01 19:56:22,478 - Epoch 050/200 | Loss: 0.13688 | Val PLCC: 0.8317 | Val SRCC: 0.8372 | Val S: 0.8344
+2026-12-01 19:56:50,463 - Epoch 051/200 | Loss: 0.13250 | Val PLCC: 0.8173 | Val SRCC: 0.8199 | Val S: 0.8186
+2026-12-01 19:57:17,769 - Epoch 052/200 | Loss: 0.13365 | Val PLCC: 0.8043 | Val SRCC: 0.7815 | Val S: 0.7929
+2026-12-01 19:57:46,764 - Epoch 053/200 | Loss: 0.13593 | Val PLCC: 0.8342 | Val SRCC: 0.8376 | Val S: 0.8359
+2026-12-01 19:58:14,722 - Epoch 054/200 | Loss: 0.13561 | Val PLCC: 0.8341 | Val SRCC: 0.8397 | Val S: 0.8369
+2026-12-01 19:58:43,049 - Epoch 055/200 | Loss: 0.14005 | Val PLCC: 0.8181 | Val SRCC: 0.8127 | Val S: 0.8154
+2026-12-01 19:59:11,207 - Epoch 056/200 | Loss: 0.13553 | Val PLCC: 0.8131 | Val SRCC: 0.8054 | Val S: 0.8092
+2026-12-01 19:59:38,860 - Epoch 057/200 | Loss: 0.13428 | Val PLCC: 0.8199 | Val SRCC: 0.8225 | Val S: 0.8212
+2026-12-01 20:00:07,564 - Epoch 058/200 | Loss: 0.13305 | Val PLCC: 0.8264 | Val SRCC: 0.8216 | Val S: 0.8240
+2026-12-01 20:00:35,425 - Epoch 059/200 | Loss: 0.13282 | Val PLCC: 0.8139 | Val SRCC: 0.8251 | Val S: 0.8195
+2026-12-01 20:01:03,045 - Epoch 060/200 | Loss: 0.13283 | Val PLCC: 0.8296 | Val SRCC: 0.8257 | Val S: 0.8276
+2026-12-01 20:01:30,579 - Epoch 061/200 | Loss: 0.13340 | Val PLCC: 0.8174 | Val SRCC: 0.8065 | Val S: 0.8120
+2026-12-01 20:01:58,492 - Epoch 062/200 | Loss: 0.13591 | Val PLCC: 0.7872 | Val SRCC: 0.8080 | Val S: 0.7976
+2026-12-01 20:02:27,822 - Epoch 063/200 | Loss: 0.13405 | Val PLCC: 0.8058 | Val SRCC: 0.8113 | Val S: 0.8085
+2026-12-01 20:02:56,071 - Epoch 064/200 | Loss: 0.13420 | Val PLCC: 0.8420 | Val SRCC: 0.8488 | Val S: 0.8454
+2026-12-01 20:03:24,480 - Epoch 065/200 | Loss: 0.13462 | Val PLCC: 0.8062 | Val SRCC: 0.8295 | Val S: 0.8178
+2026-12-01 20:03:51,524 - Epoch 066/200 | Loss: 0.13213 | Val PLCC: 0.8296 | Val SRCC: 0.8521 | Val S: 0.8408
+2026-12-01 20:04:19,716 - Epoch 067/200 | Loss: 0.13136 | Val PLCC: 0.8219 | Val SRCC: 0.8290 | Val S: 0.8255
+2026-12-01 20:04:47,640 - Epoch 068/200 | Loss: 0.13111 | Val PLCC: 0.8198 | Val SRCC: 0.8322 | Val S: 0.8260
+2026-12-01 20:05:14,977 - Epoch 069/200 | Loss: 0.13180 | Val PLCC: 0.8142 | Val SRCC: 0.8215 | Val S: 0.8178
+2026-12-01 20:05:42,930 - Epoch 070/200 | Loss: 0.13170 | Val PLCC: 0.8166 | Val SRCC: 0.8072 | Val S: 0.8119
+2026-12-01 20:06:10,950 - Epoch 071/200 | Loss: 0.13264 | Val PLCC: 0.8317 | Val SRCC: 0.8282 | Val S: 0.8300
+2026-12-01 20:06:39,302 - Epoch 072/200 | Loss: 0.13141 | Val PLCC: 0.8071 | Val SRCC: 0.8116 | Val S: 0.8093
+2026-12-01 20:07:07,583 - Epoch 073/200 | Loss: 0.13188 | Val PLCC: 0.8133 | Val SRCC: 0.8065 | Val S: 0.8099
+2026-12-01 20:07:35,128 - Epoch 074/200 | Loss: 0.13474 | Val PLCC: 0.7942 | Val SRCC: 0.7803 | Val S: 0.7873
+2026-12-01 20:08:02,935 - Epoch 075/200 | Loss: 0.13477 | Val PLCC: 0.7734 | Val SRCC: 0.7644 | Val S: 0.7689
+2026-12-01 20:08:30,111 - Epoch 076/200 | Loss: 0.13325 | Val PLCC: 0.7867 | Val SRCC: 0.7955 | Val S: 0.7911
+2026-12-01 20:08:57,499 - Epoch 077/200 | Loss: 0.13286 | Val PLCC: 0.8076 | Val SRCC: 0.7988 | Val S: 0.8032
+2026-12-01 20:09:24,932 - Epoch 078/200 | Loss: 0.13126 | Val PLCC: 0.7928 | Val SRCC: 0.8062 | Val S: 0.7995
+2026-12-01 20:09:52,438 - Epoch 079/200 | Loss: 0.13125 | Val PLCC: 0.8021 | Val SRCC: 0.8015 | Val S: 0.8018
+2026-12-01 20:10:21,005 - Epoch 080/200 | Loss: 0.13150 | Val PLCC: 0.8097 | Val SRCC: 0.8026 | Val S: 0.8062
+2026-12-01 20:10:49,682 - Epoch 081/200 | Loss: 0.13325 | Val PLCC: 0.8029 | Val SRCC: 0.7870 | Val S: 0.7949
+2026-12-01 20:11:17,078 - Epoch 082/200 | Loss: 0.13215 | Val PLCC: 0.7865 | Val SRCC: 0.7916 | Val S: 0.7891
+2026-12-01 20:11:45,272 - Epoch 083/200 | Loss: 0.13112 | Val PLCC: 0.7961 | Val SRCC: 0.7999 | Val S: 0.7980
+2026-12-01 20:12:13,655 - Epoch 084/200 | Loss: 0.12969 | Val PLCC: 0.7956 | Val SRCC: 0.7979 | Val S: 0.7968
+2026-12-01 20:12:41,770 - Epoch 085/200 | Loss: 0.13108 | Val PLCC: 0.8027 | Val SRCC: 0.7943 | Val S: 0.7985
+2026-12-01 20:13:10,211 - Epoch 086/200 | Loss: 0.13177 | Val PLCC: 0.8275 | Val SRCC: 0.8258 | Val S: 0.8267
+2026-12-01 20:13:37,276 - Epoch 087/200 | Loss: 0.13183 | Val PLCC: 0.8254 | Val SRCC: 0.8231 | Val S: 0.8243
+2026-12-01 20:14:05,245 - Epoch 088/200 | Loss: 0.13047 | Val PLCC: 0.8385 | Val SRCC: 0.8236 | Val S: 0.8310
+2026-12-01 20:14:33,110 - Epoch 089/200 | Loss: 0.13009 | Val PLCC: 0.8442 | Val SRCC: 0.8345 | Val S: 0.8393
+2026-12-01 20:15:00,807 - Epoch 090/200 | Loss: 0.13050 | Val PLCC: 0.8223 | Val SRCC: 0.8275 | Val S: 0.8249
+2026-12-01 20:15:28,242 - Epoch 091/200 | Loss: 0.12947 | Val PLCC: 0.8183 | Val SRCC: 0.8235 | Val S: 0.8209
+2026-12-01 20:15:56,199 - Epoch 092/200 | Loss: 0.13194 | Val PLCC: 0.8348 | Val SRCC: 0.8304 | Val S: 0.8326
+2026-12-01 20:16:23,991 - Epoch 093/200 | Loss: 0.13143 | Val PLCC: 0.8198 | Val SRCC: 0.7977 | Val S: 0.8088
+2026-12-01 20:16:52,595 - Epoch 094/200 | Loss: 0.12978 | Val PLCC: 0.8312 | Val SRCC: 0.8281 | Val S: 0.8297
+2026-12-01 20:17:19,957 - Epoch 095/200 | Loss: 0.12968 | Val PLCC: 0.8142 | Val SRCC: 0.8072 | Val S: 0.8107
+2026-12-01 20:17:47,394 - Epoch 096/200 | Loss: 0.12903 | Val PLCC: 0.8296 | Val SRCC: 0.8198 | Val S: 0.8247
+2026-12-01 20:18:14,710 - Epoch 097/200 | Loss: 0.13015 | Val PLCC: 0.8275 | Val SRCC: 0.8155 | Val S: 0.8215
+2026-12-01 20:18:42,431 - Epoch 098/200 | Loss: 0.12982 | Val PLCC: 0.8206 | Val SRCC: 0.8123 | Val S: 0.8165
+2026-12-01 20:19:10,697 - Epoch 099/200 | Loss: 0.13113 | Val PLCC: 0.8101 | Val SRCC: 0.7972 | Val S: 0.8037
+2026-12-01 20:19:39,268 - Epoch 100/200 | Loss: 0.12932 | Val PLCC: 0.8233 | Val SRCC: 0.8013 | Val S: 0.8123
+2026-12-01 20:20:07,474 - Epoch 101/200 | Loss: 0.13143 | Val PLCC: 0.8152 | Val SRCC: 0.8101 | Val S: 0.8126
+2026-12-01 20:20:36,082 - Epoch 102/200 | Loss: 0.13088 | Val PLCC: 0.8218 | Val SRCC: 0.7981 | Val S: 0.8100
+2026-12-01 20:21:03,235 - Epoch 103/200 | Loss: 0.12882 | Val PLCC: 0.8215 | Val SRCC: 0.8096 | Val S: 0.8156
+2026-12-01 20:21:30,915 - Epoch 104/200 | Loss: 0.12856 | Val PLCC: 0.8073 | Val SRCC: 0.7933 | Val S: 0.8003
+2026-12-01 20:21:59,825 - Epoch 105/200 | Loss: 0.12845 | Val PLCC: 0.8197 | Val SRCC: 0.7976 | Val S: 0.8086
+2026-12-01 20:22:27,897 - Epoch 106/200 | Loss: 0.12817 | Val PLCC: 0.8245 | Val SRCC: 0.8129 | Val S: 0.8187
+2026-12-01 20:22:56,108 - Epoch 107/200 | Loss: 0.12789 | Val PLCC: 0.8253 | Val SRCC: 0.8166 | Val S: 0.8210
+2026-12-01 20:23:23,517 - Epoch 108/200 | Loss: 0.12808 | Val PLCC: 0.8148 | Val SRCC: 0.7983 | Val S: 0.8065
+2026-12-01 20:23:51,625 - Epoch 109/200 | Loss: 0.12891 | Val PLCC: 0.8099 | Val SRCC: 0.8024 | Val S: 0.8062
+2026-12-01 20:24:19,250 - Epoch 110/200 | Loss: 0.13100 | Val PLCC: 0.8096 | Val SRCC: 0.8043 | Val S: 0.8069
+2026-12-01 20:24:47,617 - Epoch 111/200 | Loss: 0.12920 | Val PLCC: 0.8178 | Val SRCC: 0.8231 | Val S: 0.8204
+2026-12-01 20:25:16,582 - Epoch 112/200 | Loss: 0.12845 | Val PLCC: 0.8026 | Val SRCC: 0.7987 | Val S: 0.8007
+2026-12-01 20:25:44,450 - Epoch 113/200 | Loss: 0.12901 | Val PLCC: 0.8143 | Val SRCC: 0.8018 | Val S: 0.8080
+2026-12-01 20:26:12,497 - Epoch 114/200 | Loss: 0.12781 | Val PLCC: 0.8203 | Val SRCC: 0.8136 | Val S: 0.8170
+2026-12-01 20:26:41,433 - Epoch 115/200 | Loss: 0.12809 | Val PLCC: 0.8199 | Val SRCC: 0.8092 | Val S: 0.8145
+2026-12-01 20:27:09,358 - Epoch 116/200 | Loss: 0.12860 | Val PLCC: 0.8170 | Val SRCC: 0.8009 | Val S: 0.8089
+2026-12-01 20:27:37,296 - Epoch 117/200 | Loss: 0.12837 | Val PLCC: 0.8150 | Val SRCC: 0.8010 | Val S: 0.8080
+2026-12-01 20:28:05,831 - Epoch 118/200 | Loss: 0.12806 | Val PLCC: 0.8157 | Val SRCC: 0.8033 | Val S: 0.8095
+2026-12-01 20:28:34,013 - Epoch 119/200 | Loss: 0.12843 | Val PLCC: 0.8177 | Val SRCC: 0.8031 | Val S: 0.8104
+2026-12-01 20:29:01,842 - Epoch 120/200 | Loss: 0.12796 | Val PLCC: 0.8128 | Val SRCC: 0.7962 | Val S: 0.8045
+2026-12-01 20:29:29,972 - Epoch 121/200 | Loss: 0.12786 | Val PLCC: 0.8163 | Val SRCC: 0.8004 | Val S: 0.8084
+2026-12-01 20:29:58,083 - Epoch 122/200 | Loss: 0.12759 | Val PLCC: 0.8168 | Val SRCC: 0.7980 | Val S: 0.8074
+2026-12-01 20:30:26,166 - Epoch 123/200 | Loss: 0.12735 | Val PLCC: 0.8165 | Val SRCC: 0.8048 | Val S: 0.8107
+2026-12-01 20:30:53,673 - Epoch 124/200 | Loss: 0.12714 | Val PLCC: 0.8203 | Val SRCC: 0.8052 | Val S: 0.8127
+2026-12-01 20:31:21,533 - Epoch 125/200 | Loss: 0.12727 | Val PLCC: 0.8092 | Val SRCC: 0.7871 | Val S: 0.7982
+2026-12-01 20:31:49,234 - Epoch 126/200 | Loss: 0.12759 | Val PLCC: 0.8104 | Val SRCC: 0.7836 | Val S: 0.7970
+2026-12-01 20:32:16,172 - Epoch 127/200 | Loss: 0.12742 | Val PLCC: 0.8130 | Val SRCC: 0.7966 | Val S: 0.8048
+2026-12-01 20:32:44,005 - Epoch 128/200 | Loss: 0.12751 | Val PLCC: 0.8126 | Val SRCC: 0.8037 | Val S: 0.8081
+2026-12-01 20:33:11,163 - Epoch 129/200 | Loss: 0.12800 | Val PLCC: 0.8091 | Val SRCC: 0.7971 | Val S: 0.8031
+2026-12-01 20:33:39,394 - Epoch 130/200 | Loss: 0.12757 | Val PLCC: 0.8041 | Val SRCC: 0.7927 | Val S: 0.7984
+2026-12-01 20:34:07,164 - Epoch 131/200 | Loss: 0.12790 | Val PLCC: 0.8060 | Val SRCC: 0.7842 | Val S: 0.7951
+2026-12-01 20:34:34,654 - Epoch 132/200 | Loss: 0.12701 | Val PLCC: 0.8114 | Val SRCC: 0.8037 | Val S: 0.8075
+2026-12-01 20:35:02,416 - Epoch 133/200 | Loss: 0.12736 | Val PLCC: 0.8122 | Val SRCC: 0.7967 | Val S: 0.8045
+2026-12-01 20:35:30,207 - Epoch 134/200 | Loss: 0.12721 | Val PLCC: 0.8111 | Val SRCC: 0.7952 | Val S: 0.8031
+2026-12-01 20:35:57,700 - Epoch 135/200 | Loss: 0.12697 | Val PLCC: 0.8052 | Val SRCC: 0.7862 | Val S: 0.7957
+2026-12-01 20:36:25,156 - Epoch 136/200 | Loss: 0.12932 | Val PLCC: 0.8175 | Val SRCC: 0.8012 | Val S: 0.8093
+2026-12-01 20:36:52,317 - Epoch 137/200 | Loss: 0.12913 | Val PLCC: 0.8110 | Val SRCC: 0.7978 | Val S: 0.8044
+2026-12-01 20:37:20,599 - Epoch 138/200 | Loss: 0.12805 | Val PLCC: 0.8169 | Val SRCC: 0.8062 | Val S: 0.8116
+2026-12-01 20:37:48,846 - Epoch 139/200 | Loss: 0.12825 | Val PLCC: 0.8150 | Val SRCC: 0.8189 | Val S: 0.8170
+2026-12-01 20:38:16,623 - Epoch 140/200 | Loss: 0.12727 | Val PLCC: 0.8091 | Val SRCC: 0.7967 | Val S: 0.8029
+2026-12-01 20:38:43,942 - Epoch 141/200 | Loss: 0.12722 | Val PLCC: 0.8095 | Val SRCC: 0.8001 | Val S: 0.8048
+2026-12-01 20:39:13,313 - Epoch 142/200 | Loss: 0.12745 | Val PLCC: 0.8154 | Val SRCC: 0.8036 | Val S: 0.8095
+2026-12-01 20:39:40,822 - Epoch 143/200 | Loss: 0.12681 | Val PLCC: 0.8128 | Val SRCC: 0.8003 | Val S: 0.8065
+2026-12-01 20:40:08,191 - Epoch 144/200 | Loss: 0.12749 | Val PLCC: 0.8172 | Val SRCC: 0.8071 | Val S: 0.8122
+2026-12-01 20:40:35,783 - Epoch 145/200 | Loss: 0.12672 | Val PLCC: 0.8204 | Val SRCC: 0.8118 | Val S: 0.8161
+2026-12-01 20:41:03,205 - Epoch 146/200 | Loss: 0.12686 | Val PLCC: 0.8197 | Val SRCC: 0.8100 | Val S: 0.8149
+2026-12-01 20:41:31,076 - Epoch 147/200 | Loss: 0.12650 | Val PLCC: 0.8216 | Val SRCC: 0.8091 | Val S: 0.8154
+2026-12-01 20:41:58,988 - Epoch 148/200 | Loss: 0.12732 | Val PLCC: 0.8131 | Val SRCC: 0.8104 | Val S: 0.8118
+2026-12-01 20:42:26,655 - Epoch 149/200 | Loss: 0.12669 | Val PLCC: 0.8158 | Val SRCC: 0.8061 | Val S: 0.8110
+2026-12-01 20:42:55,826 - Epoch 150/200 | Loss: 0.12755 | Val PLCC: 0.8146 | Val SRCC: 0.7944 | Val S: 0.8045
+2026-12-01 20:43:24,147 - Epoch 151/200 | Loss: 0.12667 | Val PLCC: 0.8179 | Val SRCC: 0.8020 | Val S: 0.8099
+2026-12-01 20:43:53,121 - Epoch 152/200 | Loss: 0.12692 | Val PLCC: 0.8150 | Val SRCC: 0.7983 | Val S: 0.8067
+2026-12-01 20:44:21,220 - Epoch 153/200 | Loss: 0.12806 | Val PLCC: 0.8126 | Val SRCC: 0.7991 | Val S: 0.8058
+2026-12-01 20:44:49,908 - Epoch 154/200 | Loss: 0.12672 | Val PLCC: 0.8138 | Val SRCC: 0.8134 | Val S: 0.8136
+2026-12-01 20:45:18,267 - Epoch 155/200 | Loss: 0.12665 | Val PLCC: 0.8175 | Val SRCC: 0.8086 | Val S: 0.8131
+2026-12-01 20:45:45,541 - Epoch 156/200 | Loss: 0.12646 | Val PLCC: 0.8153 | Val SRCC: 0.8108 | Val S: 0.8131
+2026-12-01 20:46:13,413 - Epoch 157/200 | Loss: 0.12700 | Val PLCC: 0.8174 | Val SRCC: 0.8134 | Val S: 0.8154
+2026-12-01 20:46:40,949 - Epoch 158/200 | Loss: 0.12670 | Val PLCC: 0.8169 | Val SRCC: 0.8129 | Val S: 0.8149
+2026-12-01 20:47:08,405 - Epoch 159/200 | Loss: 0.12658 | Val PLCC: 0.8197 | Val SRCC: 0.8128 | Val S: 0.8163
+2026-12-01 20:47:36,250 - Epoch 160/200 | Loss: 0.12660 | Val PLCC: 0.8172 | Val SRCC: 0.8069 | Val S: 0.8121
+2026-12-01 20:48:03,804 - Epoch 161/200 | Loss: 0.12703 | Val PLCC: 0.8151 | Val SRCC: 0.8019 | Val S: 0.8085
+2026-12-01 20:48:31,975 - Epoch 162/200 | Loss: 0.12648 | Val PLCC: 0.8157 | Val SRCC: 0.8091 | Val S: 0.8124
+2026-12-01 20:48:59,835 - Epoch 163/200 | Loss: 0.12663 | Val PLCC: 0.8146 | Val SRCC: 0.8044 | Val S: 0.8095
+2026-12-01 20:49:28,901 - Epoch 164/200 | Loss: 0.12676 | Val PLCC: 0.8140 | Val SRCC: 0.8026 | Val S: 0.8083
+2026-12-01 20:49:56,614 - Epoch 165/200 | Loss: 0.12628 | Val PLCC: 0.8170 | Val SRCC: 0.8047 | Val S: 0.8109
+2026-12-01 20:50:25,268 - Epoch 166/200 | Loss: 0.12637 | Val PLCC: 0.8174 | Val SRCC: 0.8082 | Val S: 0.8128
+2026-12-01 20:50:54,031 - Epoch 167/200 | Loss: 0.12677 | Val PLCC: 0.8163 | Val SRCC: 0.8073 | Val S: 0.8118
+2026-12-01 20:51:22,093 - Epoch 168/200 | Loss: 0.12638 | Val PLCC: 0.8158 | Val SRCC: 0.8082 | Val S: 0.8120
+2026-12-01 20:51:50,001 - Epoch 169/200 | Loss: 0.12623 | Val PLCC: 0.8172 | Val SRCC: 0.8045 | Val S: 0.8109
+2026-12-01 20:52:18,898 - Epoch 170/200 | Loss: 0.12632 | Val PLCC: 0.8171 | Val SRCC: 0.8049 | Val S: 0.8110
+2026-12-01 20:52:47,117 - Epoch 171/200 | Loss: 0.12671 | Val PLCC: 0.8215 | Val SRCC: 0.8102 | Val S: 0.8159
+2026-12-01 20:53:15,121 - Epoch 172/200 | Loss: 0.12677 | Val PLCC: 0.8200 | Val SRCC: 0.8098 | Val S: 0.8149
+2026-12-01 20:53:43,048 - Epoch 173/200 | Loss: 0.12645 | Val PLCC: 0.8193 | Val SRCC: 0.8095 | Val S: 0.8144
+2026-12-01 20:54:11,141 - Epoch 174/200 | Loss: 0.12685 | Val PLCC: 0.8187 | Val SRCC: 0.8050 | Val S: 0.8119
+2026-12-01 20:54:39,579 - Epoch 175/200 | Loss: 0.12619 | Val PLCC: 0.8176 | Val SRCC: 0.8041 | Val S: 0.8109
+2026-12-01 20:55:07,540 - Epoch 176/200 | Loss: 0.12632 | Val PLCC: 0.8179 | Val SRCC: 0.8054 | Val S: 0.8116
+2026-12-01 20:55:35,157 - Epoch 177/200 | Loss: 0.12617 | Val PLCC: 0.8173 | Val SRCC: 0.8027 | Val S: 0.8100
+2026-12-01 20:56:02,993 - Epoch 178/200 | Loss: 0.12646 | Val PLCC: 0.8165 | Val SRCC: 0.8012 | Val S: 0.8088
+2026-12-01 20:56:30,406 - Epoch 179/200 | Loss: 0.12607 | Val PLCC: 0.8170 | Val SRCC: 0.8028 | Val S: 0.8099
+2026-12-01 20:56:58,895 - Epoch 180/200 | Loss: 0.12681 | Val PLCC: 0.8170 | Val SRCC: 0.8014 | Val S: 0.8092
+2026-12-01 20:57:27,009 - Epoch 181/200 | Loss: 0.12696 | Val PLCC: 0.8167 | Val SRCC: 0.8006 | Val S: 0.8087
+2026-12-01 20:57:55,151 - Epoch 182/200 | Loss: 0.12634 | Val PLCC: 0.8175 | Val SRCC: 0.8019 | Val S: 0.8097
+2026-12-01 20:58:23,596 - Epoch 183/200 | Loss: 0.12743 | Val PLCC: 0.8179 | Val SRCC: 0.8022 | Val S: 0.8101
+2026-12-01 20:58:50,848 - Epoch 184/200 | Loss: 0.12694 | Val PLCC: 0.8173 | Val SRCC: 0.8014 | Val S: 0.8094
+2026-12-01 20:59:19,181 - Epoch 185/200 | Loss: 0.12696 | Val PLCC: 0.8170 | Val SRCC: 0.8017 | Val S: 0.8093
+2026-12-01 20:59:46,580 - Epoch 186/200 | Loss: 0.12597 | Val PLCC: 0.8173 | Val SRCC: 0.8038 | Val S: 0.8105
+2026-12-01 21:00:14,678 - Epoch 187/200 | Loss: 0.12666 | Val PLCC: 0.8177 | Val SRCC: 0.8038 | Val S: 0.8108
+2026-12-01 21:00:41,850 - Epoch 188/200 | Loss: 0.12659 | Val PLCC: 0.8179 | Val SRCC: 0.8039 | Val S: 0.8109
+2026-12-01 21:01:09,864 - Epoch 189/200 | Loss: 0.12658 | Val PLCC: 0.8177 | Val SRCC: 0.8037 | Val S: 0.8107
+2026-12-01 21:01:37,600 - Epoch 190/200 | Loss: 0.12649 | Val PLCC: 0.8172 | Val SRCC: 0.8020 | Val S: 0.8096
+2026-12-01 21:02:05,582 - Epoch 191/200 | Loss: 0.12620 | Val PLCC: 0.8171 | Val SRCC: 0.8022 | Val S: 0.8097
+2026-12-01 21:02:35,150 - Epoch 192/200 | Loss: 0.12643 | Val PLCC: 0.8172 | Val SRCC: 0.8029 | Val S: 0.8100
+2026-12-01 21:03:03,000 - Epoch 193/200 | Loss: 0.12626 | Val PLCC: 0.8173 | Val SRCC: 0.8028 | Val S: 0.8101
+2026-12-01 21:03:31,657 - Epoch 194/200 | Loss: 0.12665 | Val PLCC: 0.8173 | Val SRCC: 0.8028 | Val S: 0.8100
+2026-12-01 21:04:00,094 - Epoch 195/200 | Loss: 0.12648 | Val PLCC: 0.8172 | Val SRCC: 0.8028 | Val S: 0.8100
+2026-12-01 21:04:27,897 - Epoch 196/200 | Loss: 0.12634 | Val PLCC: 0.8171 | Val SRCC: 0.8034 | Val S: 0.8102
+2026-12-01 21:04:56,053 - Epoch 197/200 | Loss: 0.12610 | Val PLCC: 0.8171 | Val SRCC: 0.8034 | Val S: 0.8102
+2026-12-01 21:05:23,749 - Epoch 198/200 | Loss: 0.12663 | Val PLCC: 0.8170 | Val SRCC: 0.8034 | Val S: 0.8102
+2026-12-01 21:05:52,452 - Epoch 199/200 | Loss: 0.12641 | Val PLCC: 0.8170 | Val SRCC: 0.8034 | Val S: 0.8102
+2026-12-01 21:06:20,317 - Epoch 200/200 | Loss: 0.12643 | Val PLCC: 0.8170 | Val SRCC: 0.8034 | Val S: 0.8102
+2026-12-01 21:06:20,317 - 
+Egitim Tamamlandi! TTA ONCESI vs SONRASI dis test karsilastirmasi baslatiliyor...
+2026-12-01 21:11:28,685 - 
+===============================================================================================
+OPDAI MAKALE OPTIMIZASYONU (Best Epoch: 15) — 3-KARE + TTA ONCESI vs. SONRASI
+ONCESI: 10 Kare, TTA Yok | SONRASI: 3 Kare [0.25, 0.50, 0.75] + Deterministik 2 Yonlu H-Flip TTA
+===============================================================================================
+
+>>> LINEER KALIBRASYON SONUCLARI <<<
+Kapsam / Metrik          | ONCESI (10 Kare)   | SONRASI (3K+TTA)   | FARK (Delta)  
+----------------------------------------------------------------------------------
+Phase 1 Final Skor (S) | 0.824134           | 0.826479           | +0.002346
+Phase 2 Final Skor (S) | 0.927864           | 0.928022           | +0.000158
+Phase 3 Final Skor (S) | 0.859123           | 0.866793           | +0.007670
+----------------------------------------------------------------------------------
+Ortalama MAE             | 0.305582           | 0.308232           | +0.002650
+Ortalama MSE             | 0.154784           | 0.155074           | +0.000290
+Ortalama R2              | 0.752066           | 0.751671           | -0.000395
+Ortalama PLCC            | 0.884071           | 0.886317           | +0.002246
+Ortalama SRCC            | 0.856676           | 0.861213           | +0.004536
+GENEL FINAL SKOR (S)     | 0.870374           | 0.873765           | +0.003391
+
+>>> 5-PARAMETRELI LOJISTIK KALIBRASYON SONUCLARI <<<
+Kapsam / Metrik          | ONCESI (10 Kare)   | SONRASI (3K+TTA)   | FARK (Delta)  
+----------------------------------------------------------------------------------
+Phase 1 Final Skor (S) | 0.823851           | 0.826247           | +0.002395
+Phase 2 Final Skor (S) | 0.927426           | 0.927693           | +0.000268
+Phase 3 Final Skor (S) | 0.857776           | 0.865431           | +0.007655
+----------------------------------------------------------------------------------
+Ortalama MAE             | 0.309179           | 0.312407           | +0.003228
+Ortalama MSE             | 0.157087           | 0.157472           | +0.000385
+Ortalama R2              | 0.748516           | 0.747947           | -0.000569
+Ortalama PLCC            | 0.882692           | 0.885035           | +0.002343
+Ortalama SRCC            | 0.856676           | 0.861213           | +0.004536
+GENEL FINAL SKOR (S)     | 0.869684           | 0.873124           | +0.003440
