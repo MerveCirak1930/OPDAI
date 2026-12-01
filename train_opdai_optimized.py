@@ -210,7 +210,7 @@ def main():
 
     criterion = LossList(args.loss_list, args.loss_weight, args.batch_size)
     optimizer = torch.optim.AdamW(net.parameters(), lr=args.lr, weight_decay=args.weight_decay, betas=tuple(args.betas))
-    scheduler = WarmupCosineSchedule(optimizer, warmup_steps=args.warmup * len(train_loader), t_total=args.total_epoches * len(train_loader))
+    scheduler = WarmupCosineSchedule(optimizer, warmup_steps=args.warmup * len(train_loader), total_steps=args.total_epoches * len(train_loader))
     scaler = torch.amp.GradScaler("cuda", enabled=True)
 
     best_score = -1.0
