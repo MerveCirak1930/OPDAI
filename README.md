@@ -1,6 +1,6 @@
-# 3. Dal: `opdai-makale-optimizasyonu` (OPDAI Makale Protokolü — Tekli Eğitim ve 3-Kare + TTA Test Çıkarımı)
+# `opdai-makalesi- benchmark-optimizasyonu` (OPDAI Makale Protokolü — Tekli Eğitim ve 3-Kare + TTA Test Çıkarımı)
 
-Bu dal (`opdai-makale-optimizasyonu`), NetEase OPDAI ekibinin DFGC-VRA makalesinde (Bölüm 7.1) tarif ettiği tekli model eğitim ve test çıkarım protokolünü birebir uygular.
+Bu dal , NetEase OPDAI ekibinin DFGC-VRA makalesinde (Bölüm 7.1) tarif ettiği tekli model eğitim ve test çıkarım protokolünü birebir uygular.
 
 ## 3 Dallı Depo Yapısı
 1. **`main`**: Organizatörlerin MindSpore açık kaynak benchmark kodu (`0.8578`).
