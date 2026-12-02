@@ -108,6 +108,7 @@ def run_mode(network, args, device, use_crop, out_dir):
         yt, yc, md = cal_res[phase]["yt"], cal_res[phase]["yp"], cal_res[phase]["m"]
         ax.scatter(yt, yc, alpha=0.45, s=24, color="#16A085", edgecolors="black", linewidth=0.3, label="Test Videoları (Lojistik)")
         ax.plot([1.0, 5.0], [1.0, 5.0], color="#222222", linestyle="--", linewidth=1.4, label="İdeal Doğru (y = x)")
+        sl, ic = np.polyfit(yt, yc, 1); xs = np.linspace(1.0, 5.0, 100); ax.plot(xs, sl * xs + ic, color="#FF8C00", linewidth=1.6, label=f"Eğilim Doğrusu (y={sl:.2f}x+{ic:.2f})")
         ax.text(0.04, 0.96, f"MAE  : {md['MAE']:.4f}\nMSE  : {md['MSE']:.4f}\nR²   : {md['R2']:.4f}\nPLCC : {md['PLCC']:.4f}\nSRCC : {md['SRCC']:.4f}", transform=ax.transAxes, fontsize=9.5, va="top", family="monospace", bbox=dict(boxstyle="round,pad=0.4", facecolor="white", edgecolor="#CCCCCC", alpha=0.92))
         ax.set_xlim(0.8, 5.2); ax.set_ylim(0.8, 5.2); ax.set_xlabel("Gerçek Video MOS", fontweight="bold")
         if idx == 0: ax.set_ylabel("Lojistik Kalibre Tahmin MOS", fontweight="bold")
