@@ -1,0 +1,4 @@
+OPDAI OPT 10-FOLD LINEER VS LOJISTIK (3K+TTA)
+Lineer S   : 0.878252
+Lojistik S : 0.878575
+Fark       : +0.000324
