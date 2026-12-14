@@ -71,7 +71,7 @@ def plot_scatter_grid(results, title_prefix, out_png, is_crop=True):
 def plot_tta_comparison(tta_data, out_png):
     labels = ["Phase 1", "Phase 2", "Phase 3", "Genel Final (S)"]
     fig, axes = plt.subplots(1, 2, figsize=(15, 5.4), dpi=300)
-    for ax, (ck, ct) in zip(axes, (("LIN", "Lineer Kalibrasyon"), ("LOG", "5-Parametreli Lojistik Kalibrasyon"))):
+    for ax, (ck, ct) in zip(axes, (("LIN", "Lineer Kalibrasyon"), ("LOG", "Lojistik Kalibrasyon"))):
         bv = [0.5 * (tta_data["BEFORE"][ck][p]["PLCC"] + tta_data["BEFORE"][ck][p]["SRCC"]) for p in (1, 2, 3)]
         av = [0.5 * (tta_data["AFTER"][ck][p]["PLCC"] + tta_data["AFTER"][ck][p]["SRCC"]) for p in (1, 2, 3)]
         bv.append(float(np.mean(bv))); av.append(float(np.mean(av)))
