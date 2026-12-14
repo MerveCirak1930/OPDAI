@@ -40,6 +40,16 @@ $$S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \tex
 
 ---
 
+### C. Orijinal Yarışma Skoru ile Farkın Teknik Nedenleri
+
+Orijinal OPDAI yarışma raporunda paylaşılan liderlik tablosu skoru (~**0.892+**) ile bu çalışmada yalnızca resmi veri seti üzerinde elde edilen **0.8793** (5-Fold Lojistik Ensemble + 3K TTA) skoru arasındaki farkın temel nedenleri şunlardır:
+
+1. **Harici / Özel Eğitim Verilerinin Yokluğu:** Yarışma sırasında dereceye giren ekiplerin kullandığı ek veri artırma havuzları ve harici görüntü/video kalite değerlendirme (IQA/VQA) veri setleri açık kaynak olarak paylaşılmamıştır. Bu çalışmada tüm modeller **yalnızca yarışmanın 700 videoluk resmi eğitim seti** ile eğitilmiştir.
+2. **Çoklu Omurga (Multi-Backbone) Yerine Tek Omurga (`Swin-V2`) Kullanımı:** Orijinal yarışma çözümündeki farklı ölçek ve mimarilere sahip çoklu model toplulukları yerine, hesaplama verimliliği ve adil mimari kıyaslama amacıyla tek bir **Swin Transformer V2** omurgası üzerinde K-Fold çapraz doğrulama uygulanmıştır.
+3. **Çerçeve Dönüşümü (MindSpore → PyTorch) ve Hiperparametre Farklılıkları:** Orijinal MindSpore dağıtık eğitim ortamındaki batch istatistikleri, ağırlık başlatma (initialization) ve ön eğitim (pre-training) kontrol noktalarının birebir kamuya açık olmaması nedeniyle oluşan küçük optimizasyon farkları, **4PL Lojistik Kalibrasyon** ve **3K + TTA** stratejileriyle büyük ölçüde telafi edilmiştir.
+
+---
+
 ## 3. Proje Dizin Yapısı (`opdai-makale-optimizasyonu`)
 
 ```text
