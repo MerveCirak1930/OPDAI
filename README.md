@@ -60,8 +60,8 @@ pip install -r requirements.txt
 ### Çıkarım ve Kalibrasyon Değerlendirmesi
 ```bash
 # 5-Fold Lojistik Kalibrasyon & Ensemble değerlendirmesi:
-CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=4 python evaluate_kfold_logistic_ensemble.py
+python evaluate_kfold_logistic_ensemble.py
 
 # 3-Kare ve TTA ablasyon analizi:
-CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=4 python evaluate_inference_ablation.py
+python evaluate_inference_ablation.py
 ```
