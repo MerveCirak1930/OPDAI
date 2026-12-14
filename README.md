@@ -19,7 +19,7 @@ Bu depo, **DFGC-2023 Video Realism Assessment (DFGC-VRA)** yarışması birincis
 ## 2. Deneysel Sonuçlar (`Final Skor S`)
 
 Yarışma değerlendirme metriği:
-\[S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \text{PLCC}_3 + \text{SRCC}_3}{6}\]
+$$S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \text{PLCC}_3 + \text{SRCC}_3}{6}$$
 
 ### A. Ana Karşılaştırma Tablosu (3 Faz Ortalaması — With Crop, 3K+TTA)
 
